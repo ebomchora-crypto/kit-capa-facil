@@ -1,0 +1,16 @@
+// GET /api/status?id=...  -> diz se o Pix já foi pago
+const { cakto } = require("./_cakto");
+
+module.exports = async (req, res) => {
+  const id = String(req.query.id || "");
+  if (!/^[0-9a-f-]{36}$/i.test(id)) return res.status(400).json({ error: "id" });
+  try {
+    const r = await cakto(`/public_api/orders/${id}/`);
+    if (!r.ok) return res.status(502).json({ error: "status" });
+    res.setHeader("Cache-Control", "no-store");
+    return res.status(200).json({ status: r.body.status, amount: r.body.amount });
+  } catch (e) {
+    console.error(e);
+    return res.status(500).json({ error: "erro" });
+  }
+};
