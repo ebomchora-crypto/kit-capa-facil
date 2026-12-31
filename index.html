@@ -117,58 +117,46 @@ body.ckopen .dock{transform:translateY(140%)}
 @keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}}
 .ckh{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
 .ckh .logo{font-size:16px}.ckh .logo span{width:28px;height:28px;border-radius:8px}.ckh .logo svg{width:15px;height:15px}
-.secure{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--ok)}
-.secure svg{width:16px;height:16px}
 .x{width:40px;height:40px;border-radius:50%;border:0;background:var(--lilac);cursor:pointer;display:grid;place-items:center;color:var(--ink)}
 .x svg{width:18px;height:18px}
 .ckb{padding:18px}
-.prog{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--mute);margin:2px 2px 16px}
-.prog span{display:flex;align-items:center;gap:7px}
-.prog i{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--line);color:var(--mute);font-style:normal;font-size:12px}
-.prog .on{color:var(--ink)}.prog .on i{background:var(--ink);color:#fff}
-.prog .done i{background:var(--ok);color:#fff}
-.prog hr{flex:1;border:0;height:2px;background:var(--line);margin:0}
-.blk{background:#fff;border-radius:18px;padding:16px;box-shadow:0 0 0 1px var(--line);margin-bottom:12px}
-.prod{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;align-items:center;background:linear-gradient(135deg,#ffe8ef 0,#efe9ff 100%);box-shadow:none;padding:16px 18px;overflow:hidden}
-.prod img{width:92px}
-.prod b{display:block;font-size:16px;line-height:1.3}
-.prod .val{display:flex;align-items:baseline;gap:8px;margin-top:6px}
-.prod .val strong{font-size:28px;letter-spacing:-.03em;line-height:1}
-.prod .val span{font-size:12.5px;font-weight:700;color:var(--soft)}
-.prod ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;font-weight:700;color:var(--soft)}
-.prod li{display:flex;align-items:center;gap:4px}.prod li svg{width:14px;height:14px;color:var(--ok)}
-.blk h4{margin:0 0 12px;font-size:15px}
-.fld{position:relative;margin-bottom:12px}
-.fld label{display:block;font-size:13.5px;font-weight:700;margin-bottom:6px;color:var(--soft)}
-.fld input{width:100%;height:52px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px 0 44px;font:600 16px "Plus Jakarta Sans",sans-serif;color:var(--ink);background:#fff;transition:border-color .15s,box-shadow .15s}
+.prog{display:none!important}
+.pane{background:#fff}
+.ckh{border-bottom:0;padding:12px 16px 4px}
+.ckb{padding:4px 18px 18px}
+.prod{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;background:var(--lilac);margin-bottom:16px}
+.prod img{width:40px;flex:none}
+.prod div{flex:1;line-height:1.25}.prod b{display:block;font-size:15px}.prod small{color:var(--soft);font-size:12.5px;font-weight:600}
+.prod strong{font-size:18px;letter-spacing:-.02em;white-space:nowrap}
+.fld{position:relative;margin-bottom:10px}
+.fld label{display:block;font-size:13px;font-weight:700;margin-bottom:5px;color:var(--soft)}
+.fld input{width:100%;height:50px;border:1.5px solid #e4e1ee;border-radius:12px;padding:0 14px;font:600 16px "Plus Jakarta Sans",sans-serif;color:var(--ink);background:#fff;transition:border-color .15s,box-shadow .15s}
 .fld input:focus{outline:0;border-color:#7c6cf2;box-shadow:0 0 0 4px #7c6cf222}
 .fld input.bad{border-color:#e5486b;box-shadow:0 0 0 4px #e5486b1a}
-.fld svg{position:absolute;left:14px;bottom:16px;width:19px;height:19px;color:var(--mute)}
-.row2{display:block}
-.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#f1eef8;border-radius:14px;padding:5px}
+.row2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:10px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#f1eef8;border-radius:14px;padding:5px;margin-top:6px}
 .seg button{min-height:46px;border:0;border-radius:10px;background:none;font:700 15px "Plus Jakarta Sans",sans-serif;color:var(--soft);display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer}
 .seg button svg{width:18px;height:18px}
 .seg button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 4px 12px -6px #1f1d3640}
-.pm{margin-top:12px;display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--soft);font-weight:600;background:#f0fbf5;border-radius:12px;padding:12px}
-.pm svg{width:18px;height:18px;color:var(--ok);flex:none;margin-top:1px}
-.btn.dark{background:var(--ink);box-shadow:0 14px 30px -14px #1f1d36aa}
-.bumps h4{margin-bottom:10px}
-.bump{display:grid;grid-template-columns:22px 46px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px;border:1.5px solid var(--line);border-radius:14px;margin-top:10px;cursor:pointer;background:#fff;transition:border-color .15s,background .15s}
+.pm{margin:8px 2px 0;font-size:13px;color:var(--mute);font-weight:600}
+.btn.dark{background:var(--ink)}
+.bumps{margin-top:16px}
+.bh{font-size:13px;font-weight:700;color:var(--soft);margin:0 2px 6px}
+.bump{display:flex;gap:12px;align-items:center;padding:11px 12px;border:1.5px solid #e4e1ee;border-radius:12px;margin-top:8px;cursor:pointer;background:#fff;transition:border-color .15s,background .15s}
 .bump:has(input:checked){border-color:#7c6cf2;background:#f7f5ff}
-.bump input{width:20px;height:20px;margin:0;accent-color:#7c6cf2}
-.bump img,.bump .ic{width:46px;height:56px;border-radius:8px;object-fit:cover;object-position:top;box-shadow:0 4px 12px -6px #1f1d3666}
-.bump .ic{display:grid;place-items:center;background:linear-gradient(160deg,#ffe9a8,#ffc7d6)}
-.bump .ic svg{width:26px;height:26px;color:#e0567f}
-.bump b{display:block;font-size:14.5px;line-height:1.3}
-.bump small{display:block;font-size:12.5px;color:var(--soft);line-height:1.35;margin-top:2px}
-.bump em{font-style:normal;font-weight:800;font-size:13.5px;color:var(--ink);white-space:nowrap}
-.tot{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-weight:700;color:var(--soft)}
-.tot b{font-size:20px;color:var(--ink)}
-.cardf{margin-top:14px}
+.bump input{width:20px;height:20px;margin:0;flex:none;accent-color:#7c6cf2}
+.bump span{flex:1;line-height:1.3}
+.bump b{display:block;font-size:14.5px}
+.bump small{display:block;font-size:12.5px;color:var(--mute);font-weight:600}
+.bump em{font-style:normal;font-weight:800;font-size:14px;color:var(--ink);white-space:nowrap}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin:16px 2px 12px;font-weight:700;color:var(--soft)}
+.tot b{font-size:22px;color:var(--ink);letter-spacing:-.02em}
+.cardf{margin-top:12px}
 .cardf .row3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
 .cardf .brand{position:absolute;right:12px;bottom:15px;font:800 11px "Plus Jakarta Sans",sans-serif;letter-spacing:.4px;text-transform:uppercase;color:#5b50c9;background:#f1eef8;border-radius:6px;padding:4px 7px}
 .cardf .brand:empty{display:none}
 .cardf .fld input#cn{padding-right:78px;letter-spacing:.5px}
+.pixhow{text-align:center;font-size:13.5px;color:var(--soft);margin:12px 4px 0}
 .err .sw{background:none;border:0;padding:0;font:inherit;color:#5b50c9;text-decoration:underline;cursor:pointer}
 .meth{display:grid;gap:10px}
 .opt{display:flex;align-items:center;gap:12px;border:1.5px solid var(--line);border-radius:14px;padding:14px;cursor:pointer;text-decoration:none;color:var(--ink);background:#fff}
@@ -181,10 +169,7 @@ body.ckopen .dock{transform:translateY(140%)}
 .opt .ext{margin-left:auto;width:18px;height:18px;color:var(--mute)}
 .err{color:#d43a5f;font-size:14px;font-weight:600;min-height:0;margin:4px 2px 10px}
 .err:empty{display:none}
-.seals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
-.seals div{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;font-size:12px;font-weight:700;color:var(--soft);line-height:1.25}
-.seals svg{width:22px;height:22px;color:var(--ink)}
-.by{text-align:center;font-size:12px;color:var(--mute);margin-top:14px}
+.by{text-align:center;font-size:12px;color:var(--mute);margin-top:12px}
 .demo{background:#fff6d9;border:1px solid #f4dd8c;color:#6b5512;border-radius:12px;padding:10px 12px;font-size:13.5px;font-weight:600;margin-bottom:12px}
 /* pix */
 .pixtop{text-align:center;padding:4px 6px 2px}
@@ -202,9 +187,6 @@ body.ckopen .dock{transform:translateY(140%)}
 .stat{display:flex;align-items:center;gap:12px;background:#fff8e6;border:1px solid #f6e2a6;border-radius:14px;padding:13px 14px;font-weight:700;font-size:14.5px;color:#7a5b00}
 .spin{width:20px;height:20px;border-radius:50%;border:3px solid #f2d27a;border-top-color:#b98700;animation:sp 1s linear infinite;flex:none}
 @keyframes sp{to{transform:rotate(360deg)}}
-.how2{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:10px}
-.how2 li{display:flex;gap:12px;font-size:14.5px;color:var(--soft);font-weight:600}
-.how2 li i{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--lilac);color:var(--ink);font-style:normal;font-size:12.5px;font-weight:800;flex:none}
 .ghost{display:block;width:100%;margin-top:10px;min-height:48px;border-radius:14px;border:1.5px solid var(--line);background:#fff;font:700 15px "Plus Jakarta Sans",sans-serif;color:var(--ink);cursor:pointer}
 /* sucesso */
 .okv{text-align:center;padding:14px 6px 6px}
@@ -315,53 +297,41 @@ body.ckopen .dock{transform:translateY(140%)}
   <div class="pane">
     <div class="ckh">
       <span class="logo" id="cktitle"><span><svg><use href="#i-pencil"/></svg></span>Kit Capa Fácil</span>
-      <span class="secure"><svg><use href="#i-lock"/></svg>Pagamento seguro</span>
-      <button class="x" id="ckx" type="button" aria-label="Fechar"><svg><use href="#i-x"/></svg></button>
+            <button class="x" id="ckx" type="button" aria-label="Fechar"><svg><use href="#i-x"/></svg></button>
     </div>
     <div class="ckb">
       <div class="prog" id="prog"><span class="on" id="p1"><i>1</i>Seus dados</span><hr><span id="p2"><i>2</i>Pagamento</span></div>
       <div class="demo" id="demo" hidden>Prévia para revisão: nenhum pagamento de verdade é feito e nada é cobrado.</div>
 
-      <div class="blk prod" id="prod"><img src="img/f6-nb.webp" alt="" width="315" height="391"><div><b>Kit Capa Fácil</b><div class="val"><strong class="pr"></strong><span>pagamento único</span></div><ul><li><svg><use href="#i-tick"/></svg>314 capas com nome editável</li><li><svg><use href="#i-tick"/></svg>Acesso imediato</li><li><svg><use href="#i-tick"/></svg>Garantia de 7 dias</li></ul></div></div>
+      <div class="prod" id="prod"><img src="img/f6-nb.webp" alt="" width="315" height="391"><div><b>Kit Capa Fácil</b><small>314 capas com nome editável</small></div><strong class="pr"></strong></div>
 
       <form id="s1" novalidate>
-        <div class="blk">
-          <h4>Seus dados</h4>
-          <div class="fld"><label for="nm">Nome completo</label><input id="nm" autocomplete="name" placeholder="Maria Souza"><svg><use href="#i-user"/></svg></div>
-          <div class="fld"><label for="em">E-mail para receber o kit</label><input id="em" type="email" inputmode="email" autocomplete="email" placeholder="voce@email.com"><svg><use href="#i-mail"/></svg></div>
-          <div class="row2">
-            <div class="fld"><label for="ph">Celular</label><input id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 98765-4321"><svg><use href="#i-phone"/></svg></div>
-            <div class="fld"><label for="cpf">CPF</label><input id="cpf" inputmode="numeric" placeholder="000.000.000-00"><svg><use href="#i-id"/></svg></div>
+        <div class="fld"><label for="nm">Nome completo</label><input id="nm" autocomplete="name" placeholder="Maria Souza"></div>
+        <div class="fld"><label for="em">E-mail para receber o kit</label><input id="em" type="email" inputmode="email" autocomplete="email" placeholder="voce@email.com"></div>
+        <div class="row2">
+          <div class="fld"><label for="ph">Celular</label><input id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 98765-4321"></div>
+          <div class="fld"><label for="cpf">CPF</label><input id="cpf" inputmode="numeric" placeholder="000.000.000-00"></div>
+        </div>
+        <div class="seg" role="group" aria-label="Forma de pagamento"><button type="button" id="mPix" aria-pressed="true"><svg><use href="#i-pix"/></svg>Pix</button><button type="button" id="mCard" aria-pressed="false"><svg><use href="#i-card"/></svg>Cartão</button></div>
+        <p class="pm" id="pmPix">Aprovação na hora, o kit chega no seu e-mail.</p>
+        <p class="pm" id="pmCard" hidden>Crédito à vista. O cartão vai direto para a Cakto.</p>
+        <div class="cardf" id="cardf" hidden>
+          <div class="fld"><label for="cn">Número do cartão</label><input id="cn" inputmode="numeric" autocomplete="cc-number" placeholder="0000 0000 0000 0000" maxlength="23"><span class="brand" id="brand"></span></div>
+          <div class="fld"><label for="ch">Nome impresso no cartão</label><input id="ch" autocomplete="cc-name" placeholder="MARIA S SOUZA" style="text-transform:uppercase"></div>
+          <div class="row3">
+            <div class="fld"><label for="cx">Validade</label><input id="cx" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/AA" maxlength="5"></div>
+            <div class="fld"><label for="cv">CVV</label><input id="cv" inputmode="numeric" autocomplete="cc-csc" placeholder="123" maxlength="4"></div>
           </div>
         </div>
-        <div class="blk">
-          <h4>Forma de pagamento</h4>
-          <div class="seg" role="group" aria-label="Forma de pagamento"><button type="button" id="mPix" aria-pressed="true"><svg><use href="#i-pix"/></svg>Pix</button><button type="button" id="mCard" aria-pressed="false"><svg><use href="#i-card"/></svg>Cartão</button></div>
-          <div class="pm" id="pmPix"><svg><use href="#i-bolt"/></svg><span>Aprovação na hora. O kit chega no seu e-mail assim que você pagar.</span></div>
-          <div class="pm" id="pmCard" hidden><svg><use href="#i-lock"/></svg><span>Crédito à vista. Os dados do cartão vão criptografados direto para a Cakto e não ficam salvos na página.</span></div>
-          <div class="cardf" id="cardf" hidden>
-            <div class="fld"><label for="cn">Número do cartão</label><input id="cn" inputmode="numeric" autocomplete="cc-number" placeholder="0000 0000 0000 0000" maxlength="23"><svg><use href="#i-card"/></svg><span class="brand" id="brand"></span></div>
-            <div class="fld"><label for="ch">Nome impresso no cartão</label><input id="ch" autocomplete="cc-name" placeholder="MARIA S SOUZA" style="text-transform:uppercase"><svg><use href="#i-user"/></svg></div>
-            <div class="row3">
-              <div class="fld"><label for="cx">Validade</label><input id="cx" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/AA" maxlength="5"><svg><use href="#i-cal"/></svg></div>
-              <div class="fld"><label for="cv">CVV</label><input id="cv" inputmode="numeric" autocomplete="cc-csc" placeholder="123" maxlength="4"><svg><use href="#i-lock"/></svg></div>
-            </div>
-          </div>
+        <div class="bumps" id="bumps">
+          <p class="bh">Quer levar junto?</p>
+          <label class="bump" for="bEtq"><input type="checkbox" id="bEtq"><span><b>Etiquetas e horário escolar</b><small>12 folhas de etiquetas com o nome</small></span><em>+ R$ 6,90</em></label>
+          <label class="bump" for="bAtv"><input type="checkbox" id="bAtv"><span><b>350 atividades sem telas</b><small>para fazer em casa com as crianças</small></span><em>+ R$ 7,90</em></label>
         </div>
-        <div class="blk bumps" id="bumps">
-          <h4>Se quiser, leve junto</h4>
-          <label class="bump" for="bEtq"><input type="checkbox" id="bEtq"><img src="img/etq-m.webp" alt="" width="440" height="622"><span><b>Etiquetas e Horário Escolar</b><small>12 folhas de etiquetas com o nome e 3 horários de aulas para preencher</small></span><em>+ R$ 6,90</em></label>
-          <label class="bump" for="bAtv"><input type="checkbox" id="bAtv"><i class="ic"><svg><use href="#i-sun"/></svg></i><span><b>350 atividades sem telas</b><small>brincadeiras para fazer em casa nas férias que restam e nos fins de semana</small></span><em>+ R$ 7,90</em></label>
-          <div class="tot"><span>Total</span><b id="tot"></b></div>
-        </div>
+        <div class="tot"><span>Total</span><b id="tot"></b></div>
         <p class="err" id="e1" role="alert"></p>
         <button class="btn full" id="go" type="submit"><svg><use href="#i-lock"/></svg><span id="golbl">Gerar Pix de <span class="pr"></span></span></button>
-        <div class="seals">
-          <div><svg><use href="#i-lock"/></svg>Compra 100% segura</div>
-          <div><svg><use href="#i-id"/></svg>Dados protegidos</div>
-          <div><svg><use href="#i-shield"/></svg>Garantia de 7 dias</div>
-        </div>
-        <p class="by">Pagamento processado pela Cakto</p>
+        <p class="by">Pagamento seguro pela Cakto · garantia de 7 dias</p>
       </form>
 
       <div id="s2" hidden>
@@ -373,14 +343,7 @@ body.ckopen .dock{transform:translateY(140%)}
           <div class="code" id="code"></div>
         </div>
         <div class="stat" id="stat"><span class="spin"></span><div>Aguardando pagamento<br><small style="font-weight:600">A tela muda sozinha quando o Pix for pago.</small></div></div>
-        <div class="blk" style="margin-top:12px">
-          <h4>Como pagar</h4>
-          <ol class="how2">
-            <li><i>1</i>Abra o app do seu banco e entre na área Pix.</li>
-            <li><i>2</i>Escolha ler QR Code ou Pix copia e cola.</li>
-            <li><i>3</i>Confira o valor e confirme. O código vale por 1 hora.</li>
-          </ol>
-        </div>
+        <p class="pixhow">No app do banco, escolha Pix, leia o QR Code ou cole o código. Ele vale por 1 hora.</p>
         <button class="ghost" id="check" type="button">Já paguei</button>
         <button class="ghost" id="sim" type="button" hidden>Simular pagamento aprovado (só na prévia)</button>
       </div>
