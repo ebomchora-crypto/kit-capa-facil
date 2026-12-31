@@ -232,6 +232,12 @@ body.ckopen .dock{transform:translateY(140%)}
 .pm{margin-top:12px;display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--soft);font-weight:600;background:#f0fbf5;border-radius:12px;padding:12px}
 .pm svg{width:18px;height:18px;color:var(--ok);flex:none;margin-top:1px}
 .btn.dark{background:var(--ink);box-shadow:0 14px 30px -14px #1f1d36aa}
+.cardf{margin-top:14px}
+.cardf .row3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.cardf .brand{position:absolute;right:12px;bottom:15px;font:800 11px "Plus Jakarta Sans",sans-serif;letter-spacing:.4px;text-transform:uppercase;color:#5b50c9;background:#f1eef8;border-radius:6px;padding:4px 7px}
+.cardf .brand:empty{display:none}
+.cardf .fld input#cn{padding-right:78px;letter-spacing:.5px}
+.err .sw{background:none;border:0;padding:0;font:inherit;color:#5b50c9;text-decoration:underline;cursor:pointer}
 .meth{display:grid;gap:10px}
 .opt{display:flex;align-items:center;gap:12px;border:1.5px solid var(--line);border-radius:14px;padding:14px;cursor:pointer;text-decoration:none;color:var(--ink);background:#fff}
 .opt.sel{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
@@ -325,6 +331,7 @@ body.ckopen .dock{transform:translateY(140%)}
   <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4.5 20.5c1.2-3.8 4-5.5 7.5-5.5s6.3 1.7 7.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 18h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
   <symbol id="i-id" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8.5" cy="11" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6 15.5c.6-1.2 1.5-1.8 2.5-1.8s1.9.6 2.5 1.8M14 10h4M14 13.5h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
   <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M7 15h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
   <symbol id="i-pix" viewBox="0 0 24 24"><path d="M12 3.2l3.3 3.3-3.3 3.3-3.3-3.3L12 3.2zM12 14.2l3.3 3.3-3.3 3.3-3.3-3.3 3.3-3.3zM3.2 12l3.3-3.3 3.3 3.3-3.3 3.3L3.2 12zM14.2 12l3.3-3.3 3.3 3.3-3.3 3.3-3.3-3.3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
@@ -496,11 +503,18 @@ body.ckopen .dock{transform:translateY(140%)}
           <h4>Forma de pagamento</h4>
           <div class="seg" role="group" aria-label="Forma de pagamento"><button type="button" id="mPix" aria-pressed="true"><svg><use href="#i-pix"/></svg>Pix</button><button type="button" id="mCard" aria-pressed="false"><svg><use href="#i-card"/></svg>Cartão</button></div>
           <div class="pm" id="pmPix"><svg><use href="#i-bolt"/></svg><span>Aprovação na hora. O kit chega no seu e-mail assim que você pagar.</span></div>
-          <div class="pm" id="pmCard" hidden><svg><use href="#i-lock"/></svg><span>No cartão, o pagamento é feito no checkout seguro da Kiwify, em até 12x. Ele abre numa nova aba.</span></div>
+          <div class="pm" id="pmCard" hidden><svg><use href="#i-lock"/></svg><span>Crédito à vista. Os dados do cartão vão criptografados direto para a Cakto e não ficam salvos na página.</span></div>
+          <div class="cardf" id="cardf" hidden>
+            <div class="fld"><label for="cn">Número do cartão</label><input id="cn" inputmode="numeric" autocomplete="cc-number" placeholder="0000 0000 0000 0000" maxlength="23"><svg><use href="#i-card"/></svg><span class="brand" id="brand"></span></div>
+            <div class="fld"><label for="ch">Nome impresso no cartão</label><input id="ch" autocomplete="cc-name" placeholder="MARIA S SOUZA" style="text-transform:uppercase"><svg><use href="#i-user"/></svg></div>
+            <div class="row3">
+              <div class="fld"><label for="cx">Validade</label><input id="cx" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/AA" maxlength="5"><svg><use href="#i-cal"/></svg></div>
+              <div class="fld"><label for="cv">CVV</label><input id="cv" inputmode="numeric" autocomplete="cc-csc" placeholder="123" maxlength="4"><svg><use href="#i-lock"/></svg></div>
+            </div>
+          </div>
         </div>
         <p class="err" id="e1" role="alert"></p>
         <button class="btn full" id="go" type="submit"><svg><use href="#i-lock"/></svg><span id="golbl">Gerar Pix de <span class="pr"></span></span></button>
-        <a class="btn full dark" id="card" href="#" target="_blank" rel="noopener" hidden><svg><use href="#i-card"/></svg>Pagar com cartão<svg><use href="#i-ext"/></svg></a>
         <div class="seals">
           <div><svg><use href="#i-lock"/></svg>Compra 100% segura</div>
           <div><svg><use href="#i-id"/></svg>Dados protegidos</div>
@@ -548,7 +562,6 @@ const DEMO=location.hostname!==LIVE_HOST;
 const CONFIG={
   price:12.90,
   api:DEMO?null:"/api",
-  cardUrl:"https://pay.kiwify.com.br/N0rlZnC",
   pixelId:""
 };
 const $=id=>document.getElementById(id);
@@ -573,7 +586,7 @@ lb.addEventListener("click",e=>{if(e.target===lb)lb.classList.remove("on")});
 /* faq */
 const FAQ=[
  ["Preciso de Canva ou de algum programa?","Não. O nome é digitado direto no PDF. No computador abre no navegador ou no Adobe Acrobat Reader. No celular, use o app gratuito Adobe Acrobat Reader."],
- ["Como recebo o kit?","Assim que o pagamento é aprovado, o link para baixar chega no e-mail que você informou. No Pix, a própria página também mostra o botão para baixar."],
+ ["Como recebo o kit?","Assim que o pagamento é aprovado, o link para baixar chega no e-mail que você informou. A própria página também mostra o botão para baixar assim que o pagamento é aprovado."],
  ["Posso imprimir quantas vezes quiser?","Sim. Imprima para todos os cadernos, para cada filho e de novo no ano que vem, para uso da sua família."],
  ["Qual o tamanho das capas?","Folha A4, o tamanho comum de impressora. Serve para caderno universitário e, recortando a margem, para caderno pequeno."],
  ["Tem personagem de desenho famoso?","Não. Todos os bichinhos e personagens foram desenhados para o kit, então você usa sem preocupação."],
@@ -593,12 +606,12 @@ const val={value:CONFIG.price,currency:"BRL",content_name:"Kit Capa Fácil"};
 /* utm */
 const qs=new URLSearchParams(location.search),utm={};
 ["utm_source","utm_medium","utm_campaign","utm_term","utm_content","sck"].forEach(k=>{if(qs.get(k))utm[k]=qs.get(k)});
-const cu=new URL(CONFIG.cardUrl);Object.entries(utm).forEach(([k,v])=>cu.searchParams.set(k,v));$("card").href=cu.toString();
 
 /* checkout */
-const ck=$("ck");let order=null,timer=null,opened=false;
+const ck=$("ck");let order=null,timer=null,opened=false,mode="pix";
+const setLbl=()=>{$("golbl").innerHTML=(mode==="card"?'Pagar <span class="pr">':'Gerar Pix de <span class="pr">')+"R$ "+brl(CONFIG.price)+"</span>"+(mode==="card"?" no cartão":"")};
 const show=n=>{$("s1").hidden=n!==1;$("s2").hidden=n!==2;$("s3").hidden=n!==3;$("p1").className=n===1?"on":"done";$("p2").className=n===1?"":n===2?"on":"done";$("prog").hidden=n===3;$("prod").hidden=n!==1;$("demo").hidden=!DEMO||n!==1;ck.querySelector(".pane").scrollTop=0};
-const open=()=>{ck.classList.add("on");document.body.classList.add("ckopen");document.body.style.overflow="hidden";if(!opened){fbq("track","InitiateCheckout",val);opened=true}if(!order)setTimeout(()=>$("nm").focus({preventScroll:true}),260)};
+const open=()=>{if(CONFIG.api)loadSdk().catch(()=>{});ck.classList.add("on");document.body.classList.add("ckopen");document.body.style.overflow="hidden";if(!opened){fbq("track","InitiateCheckout",val);opened=true}if(!order)setTimeout(()=>$("nm").focus({preventScroll:true}),260)};
 const close=()=>{ck.classList.remove("on");document.body.classList.remove("ckopen");document.body.style.overflow=""};
 document.querySelectorAll(".buy").forEach(b=>b.addEventListener("click",open));
 $("ckx").addEventListener("click",close);
@@ -625,6 +638,7 @@ $("s1").addEventListener("submit",async e=>{
   if(d.phone.length<10)return fail("ph","Confira o celular com DDD.");
   if(!cpfOk(d.cpf))return fail("cpf","Esse CPF não parece certo. Pode conferir?");
   $("mail").textContent=d.email;
+  if(mode==="card")return payCard(d);
   const go=$("go");go.disabled=true;$("golbl").textContent="Gerando seu Pix…";
   try{
     if(!CONFIG.api){await new Promise(r=>setTimeout(r,700));order={id:"previa",qrCode:"00020126580014BR.GOV.BCB.PIX0136PREVIA-KIT-CAPA-FACIL-SEM-COBRANCA5204000053039865406"+CONFIG.price.toFixed(2)+"5802BR6304ABCD"}}
@@ -637,14 +651,53 @@ $("s1").addEventListener("submit",async e=>{
     drawQR(order.qrCode);show(2);fbq("track","AddPaymentInfo",val);
     if(CONFIG.api)timer=setInterval(poll,4000);
   }catch(err){
-    $("e1").innerHTML='Não conseguimos gerar o Pix agora. Tente de novo em instantes ou <a href="'+$("card").href+'" target="_blank" rel="noopener">pague com cartão</a>.';
-  }finally{go.disabled=false;$("golbl").innerHTML='Gerar Pix de <span class="pr">R$ '+brl(CONFIG.price)+'</span>'}
+    $("e1").innerHTML='Não conseguimos gerar o Pix agora. Tente de novo em instantes ou <button type="button" class="sw" data-m="card">pague no cartão</button>.';
+  }finally{go.disabled=false;setLbl()}
 });
 $("copy").addEventListener("click",async()=>{const s=$("copy").querySelector("span");try{await navigator.clipboard.writeText(order.qrCode);s.textContent="Código copiado!"}catch(e){const r=document.createRange();r.selectNodeContents($("code"));getSelection().removeAllRanges();getSelection().addRange(r);s.textContent="Código selecionado, é só copiar"}setTimeout(()=>s.textContent="Copiar código Pix",2600)});
 $("check").addEventListener("click",async()=>{const b=$("check");b.textContent="Conferindo…";await poll();setTimeout(()=>b.textContent="Já paguei",1200)});
 $("sim").addEventListener("click",()=>paid("#"));
-const setM=card=>{$("mPix").setAttribute("aria-pressed",!card);$("mCard").setAttribute("aria-pressed",card);$("pmPix").hidden=card;$("pmCard").hidden=!card;$("go").hidden=card;$("card").hidden=!card;$("e1").textContent=""};
+const setM=card=>{mode=card?"card":"pix";$("mPix").setAttribute("aria-pressed",!card);$("mCard").setAttribute("aria-pressed",card);$("pmPix").hidden=card;$("pmCard").hidden=!card;$("cardf").hidden=!card;$("e1").textContent="";setLbl();if(card){loadSdk();setTimeout(()=>$("cn").focus({preventScroll:false}),60)}};
 $("mPix").addEventListener("click",()=>setM(false));$("mCard").addEventListener("click",()=>setM(true));
+$("e1").addEventListener("click",e=>{const b=e.target.closest(".sw");if(b)setM(b.dataset.m==="card")});
+
+/* cartão: o número é trocado por um token no navegador pelo SDK da Cakto; só o token vai para o servidor */
+const brandOf=n=>/^3[47]/.test(n)?"amex":/^(4011|4312|4389|4514|4573|5041|5066|5067|509|6277|6362|6363|650|6516|6550)/.test(n)?"elo":/^(606282|3841)/.test(n)?"hiper":/^4/.test(n)?"visa":/^(5[1-5]|2[2-7])/.test(n)?"master":"";
+const luhn=n=>{let s=0,a=false;for(let i=n.length-1;i>=0;i--){let d=+n[i];if(a){d*=2;if(d>9)d-=9}s+=d;a=!a}return n.length>=13&&s%10===0};
+mask($("cn"),d=>{d=d.slice(0,19);const b=brandOf(d);$("brand").textContent=b==="master"?"Mastercard":b;return b==="amex"?d.replace(/^(\d{4})(\d{0,6})(\d{0,5}).*/,(m,a,c,e)=>[a,c,e].filter(Boolean).join(" ")):d.replace(/(\d{4})(?=\d)/g,"$1 ")});
+mask($("cx"),d=>{d=d.slice(0,4);if(d.length===1&&+d>1)d="0"+d;return d.length>2?d.slice(0,2)+"/"+d.slice(2):d});
+mask($("cv"),d=>d.slice(0,4));
+$("ch").addEventListener("input",()=>$("ch").classList.remove("bad"));
+let sdk=null,sdkP=null;
+const loadSdk=()=>{if(!CONFIG.api)return Promise.resolve(null);if(sdkP)return sdkP;sdkP=(async()=>{const c=await (await fetch(CONFIG.api+"/config")).json();if(!c.sdkClientId)throw new Error("sem client_id");await new Promise((ok,no)=>{const t=document.createElement("script");t.src="https://cakto-sdk.pages.dev/cakto-sdk.min.js";t.onload=ok;t.onerror=no;document.head.appendChild(t)});sdk=new Cakto.CaktoSDK({client_id:c.sdkClientId});try{await sdk.initAntifraud()}catch(e){}return sdk})();sdkP.catch(()=>{sdkP=null});return sdkP};
+const clearCard=()=>{["cn","cx","cv"].forEach(i=>$(i).value="");$("brand").textContent=""};
+async function payCard(d){
+  const cn=only($("cn").value),ch=$("ch").value.trim(),cx=only($("cx").value),cv=only($("cv").value);
+  const mm=+cx.slice(0,2),yy=+cx.slice(2,4),now=new Date(),cy=now.getFullYear()%100,cm=now.getMonth()+1;
+  if(!luhn(cn))return fail("cn","Confira o número do cartão.");
+  if(ch.split(/\s+/).length<2)return fail("ch","Escreva o nome como está no cartão.");
+  if(cx.length!==4||mm<1||mm>12||yy<cy||(yy===cy&&mm<cm))return fail("cx","Confira a validade do cartão.");
+  if(cv.length<3||(brandOf(cn)==="amex"?cv.length!==4:cv.length!==3))return fail("cv","Confira o código de segurança.");
+  const go=$("go");go.disabled=true;$("golbl").textContent="Processando pagamento…";fbq("track","AddPaymentInfo",val);
+  try{
+    if(!CONFIG.api){await new Promise(r=>setTimeout(r,900));clearCard();order={id:"previa"};paid("#");return}
+    const s=await loadSdk();
+    const {cardToken}=await s.createToken({holderName:ch.toUpperCase(),cardNumber:cn,cvv:cv,expMonth:cx.slice(0,2),expYear:cx.slice(2,4)});
+    clearCard();
+    await s.completeAntifraudProfile();
+    const ref=s.getAntifraudReference();
+    const key=crypto.randomUUID?crypto.randomUUID():String(Date.now());
+    const r=await fetch(CONFIG.api+"/card",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...d,utm,fingerprint:fp,key,cardToken,antifraud:ref})});
+    if(!r.ok)throw new Error(r.status);
+    const j=await r.json();order={id:j.id};
+    if(j.status==="paid")return paid(j.download);
+    if(j.status==="declined"||j.status==="refused"){$("e1").innerHTML='O banco não aprovou este cartão. Confira os dados, tente outro cartão ou <button type="button" class="sw" data-m="pix">pague com Pix</button>.';return}
+    $("e1").textContent="Seu pagamento está em análise. Esta tela muda sozinha quando for aprovado.";timer=setInterval(poll,4000);
+  }catch(err){
+    clearCard();
+    $("e1").innerHTML='Não conseguimos processar o cartão agora. Digite os dados de novo ou <button type="button" class="sw" data-m="pix">pague com Pix</button>.';
+  }finally{go.disabled=false;setLbl()}
+}
 }
 </script>
 </body>
