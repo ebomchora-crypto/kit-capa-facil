@@ -1,6 +1,6 @@
 // GET /api/status?id=...  -> diz se o Pix já foi pago
 const { cakto } = require("./_cakto");
-const { downloadUrl } = require("./_customer");
+const { downloadFor } = require("./_offers");
 
 module.exports = async (req, res) => {
   const id = String(req.query.id || "");
@@ -16,7 +16,7 @@ module.exports = async (req, res) => {
     return res.status(200).json({
       status: r.body.status,
       amount: r.body.amount,
-      download: paid ? downloadUrl() : undefined,
+      download: paid ? downloadFor(r.body) : undefined,
     });
   } catch (e) {
     console.error(e);

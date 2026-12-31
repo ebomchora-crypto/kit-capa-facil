@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kit Capa Fácil</title>
-<meta name="claude:search" content="Página de vendas do Kit Capa Fácil, um kit digital com 314 capas de caderno para imprimir em casa com o nome da criança. Tem cadernos de exemplo, galeria por estilo, catálogo completo, bônus, preço, garantia, perguntas frequentes e um checkout Pix dentro da própria página. Visual claro em rosa, lilás e azul-marinho.">
+<meta name="claude:search" content="Página de vendas do Kit Capa Fácil, um kit digital com 314 capas de caderno para imprimir em casa com o nome da criança. Tem cadernos de exemplo, galeria por estilo, catálogo completo, preço, garantia, perguntas frequentes e um checkout com Pix, cartão e dois order bumps dentro da própria página. Visual claro em rosa, lilás e azul-marinho.">
 <meta name="description" content="Capa de caderno não precisa pesar no orçamento. Baixe, digite o nome do seu filho e imprima em casa: 314 capas prontas por R$ 12,90.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -242,6 +242,18 @@ body.ckopen .dock{transform:translateY(140%)}
 .pm{margin-top:12px;display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--soft);font-weight:600;background:#f0fbf5;border-radius:12px;padding:12px}
 .pm svg{width:18px;height:18px;color:var(--ok);flex:none;margin-top:1px}
 .btn.dark{background:var(--ink);box-shadow:0 14px 30px -14px #1f1d36aa}
+.bumps h4{margin-bottom:10px}
+.bump{display:grid;grid-template-columns:22px 46px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px;border:1.5px solid var(--line);border-radius:14px;margin-top:10px;cursor:pointer;background:#fff;transition:border-color .15s,background .15s}
+.bump:has(input:checked){border-color:#7c6cf2;background:#f7f5ff}
+.bump input{width:20px;height:20px;margin:0;accent-color:#7c6cf2}
+.bump img,.bump .ic{width:46px;height:56px;border-radius:8px;object-fit:cover;object-position:top;box-shadow:0 4px 12px -6px #1f1d3666}
+.bump .ic{display:grid;place-items:center;background:linear-gradient(160deg,#ffe9a8,#ffc7d6)}
+.bump .ic svg{width:26px;height:26px;color:#e0567f}
+.bump b{display:block;font-size:14.5px;line-height:1.3}
+.bump small{display:block;font-size:12.5px;color:var(--soft);line-height:1.35;margin-top:2px}
+.bump em{font-style:normal;font-weight:800;font-size:13.5px;color:var(--ink);white-space:nowrap}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-weight:700;color:var(--soft)}
+.tot b{font-size:20px;color:var(--ink)}
 .cardf{margin-top:14px}
 .cardf .row3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
 .cardf .brand{position:absolute;right:12px;bottom:15px;font:800 11px "Plus Jakarta Sans",sans-serif;letter-spacing:.4px;text-transform:uppercase;color:#5b50c9;background:#f1eef8;border-radius:6px;padding:4px 7px}
@@ -342,6 +354,7 @@ body.ckopen .dock{transform:translateY(140%)}
   <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 18h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
   <symbol id="i-id" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8.5" cy="11" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6 15.5c.6-1.2 1.5-1.8 2.5-1.8s1.9.6 2.5 1.8M14 10h4M14 13.5h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
   <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
   <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M7 15h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
   <symbol id="i-pix" viewBox="0 0 24 24"><path d="M12 3.2l3.3 3.3-3.3 3.3-3.3-3.3L12 3.2zM12 14.2l3.3 3.3-3.3 3.3-3.3-3.3 3.3-3.3zM3.2 12l3.3-3.3 3.3 3.3-3.3 3.3L3.2 12zM14.2 12l3.3-3.3 3.3 3.3-3.3 3.3-3.3-3.3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
@@ -371,7 +384,7 @@ body.ckopen .dock{transform:translateY(140%)}
       <ul class="ticks">
         <li><svg><use href="#i-check"/></svg>Bichinhos, aesthetic, gamer e capas por matéria</li>
         <li><svg><use href="#i-check"/></svg>Do maternal ao ensino médio</li>
-        <li><svg><use href="#i-check"/></svg>Etiquetas e horário de aulas de bônus</li>
+        <li><svg><use href="#i-check"/></svg>Nome, matéria e turma digitados no PDF</li>
       </ul>
       <div class="buy-wrap">
         <button class="btn buy" type="button">Quero o kit <span class="px pr"></span></button>
@@ -444,13 +457,7 @@ body.ckopen .dock{transform:translateY(140%)}
   <div class="cat" id="cat"></div>
 </div></section>
 
-<section class="bonus" id="bonus"><div class="w">
-  <div class="head"><h2>E ainda vem de presente</h2></div>
-  <div class="bon">
-    <article><img src="img/etq.webp" alt="Folha de etiquetas com o nome Maria Clara" width="640" height="906" loading="lazy"><div><span class="free">Bônus 1 · incluso</span><h3>Etiquetas escolares</h3><p>12 folhas com 14 etiquetas cada, nos bichinhos das capas. Você digita o nome uma vez e a folha inteira se preenche.</p></div></article>
-    <article><img src="img/hor.webp" alt="Horário de aulas com o nome Maria Clara" width="640" height="906" loading="lazy"><div><span class="free">Bônus 2 · incluso</span><h3>Horário de aulas</h3><p>3 modelos de horário semanal para preencher, colar na geladeira ou na primeira página do caderno.</p></div></article>
-  </div>
-</div></section>
+
 
 
 
@@ -462,8 +469,7 @@ body.ckopen .dock{transform:translateY(140%)}
       <ul>
         <li><svg><use href="#i-check"/></svg><div>314 capas com nome editável<small>bichinhos, nome em destaque, colorir, aesthetic e adolescentes</small></div></li>
         <li><svg><use href="#i-check"/></svg><div>80 capas por matéria<small>20 matérias em 4 estilos</small></div></li>
-        <li><svg><use href="#i-check"/></svg><div>Bônus: 12 folhas de etiquetas</div></li>
-        <li><svg><use href="#i-check"/></svg><div>Bônus: 3 horários de aulas</div></li>
+        <li><svg><use href="#i-check"/></svg><div>Catálogo de cada coleção<small>para escolher as capas com calma</small></div></li>
         <li><svg><use href="#i-check"/></svg><div>Imprima quantas vezes quiser</div></li>
       </ul>
       <div class="amt"><b class="pr"></b><span>à vista</span></div>
@@ -493,7 +499,7 @@ body.ckopen .dock{transform:translateY(140%)}
 
 <footer><div class="w">Kit Capa Fácil · Produto digital. Nenhum item físico é enviado.<br>Os personagens são desenhos originais do kit.</div></footer>
 
-<div class="dock" id="dock"><img src="img/f6.webp" alt="" width="640" height="906"><div><b class="pr"></b><small>314 capas + bônus</small></div><button class="btn buy" type="button">Quero o kit</button></div>
+<div class="dock" id="dock"><img src="img/f6.webp" alt="" width="640" height="906"><div><b class="pr"></b><small>314 capas prontas</small></div><button class="btn buy" type="button">Quero o kit</button></div>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Catálogo ampliado"><button type="button" id="lbx" aria-label="Fechar">×</button><img id="lbi" alt=""></div>
 
 <!-- ===== checkout ===== -->
@@ -508,7 +514,7 @@ body.ckopen .dock{transform:translateY(140%)}
       <div class="prog" id="prog"><span class="on" id="p1"><i>1</i>Seus dados</span><hr><span id="p2"><i>2</i>Pagamento</span></div>
       <div class="demo" id="demo" hidden>Prévia para revisão: nenhum pagamento de verdade é feito e nada é cobrado.</div>
 
-      <div class="blk prod" id="prod"><img src="img/nb-ck.webp" alt="" width="581" height="725"><div><b>Kit Capa Fácil</b><div class="val"><strong class="pr"></strong><span>pagamento único</span></div><ul><li><svg><use href="#i-tick"/></svg>314 capas + 2 bônus</li><li><svg><use href="#i-tick"/></svg>Acesso imediato</li><li><svg><use href="#i-tick"/></svg>Garantia de 7 dias</li></ul></div></div>
+      <div class="blk prod" id="prod"><img src="img/nb-ck.webp" alt="" width="581" height="725"><div><b>Kit Capa Fácil</b><div class="val"><strong class="pr"></strong><span>pagamento único</span></div><ul><li><svg><use href="#i-tick"/></svg>314 capas com nome editável</li><li><svg><use href="#i-tick"/></svg>Acesso imediato</li><li><svg><use href="#i-tick"/></svg>Garantia de 7 dias</li></ul></div></div>
 
       <form id="s1" novalidate>
         <div class="blk">
@@ -534,6 +540,12 @@ body.ckopen .dock{transform:translateY(140%)}
             </div>
           </div>
         </div>
+        <div class="blk bumps" id="bumps">
+          <h4>Se quiser, leve junto</h4>
+          <label class="bump" for="bEtq"><input type="checkbox" id="bEtq"><img src="img/etq.webp" alt="" width="640" height="906"><span><b>Etiquetas e Horário Escolar</b><small>12 folhas de etiquetas com o nome e 3 horários de aulas para preencher</small></span><em>+ R$ 6,90</em></label>
+          <label class="bump" for="bAtv"><input type="checkbox" id="bAtv"><i class="ic"><svg><use href="#i-sun"/></svg></i><span><b>350 atividades sem telas</b><small>brincadeiras para fazer em casa nas férias que restam e nos fins de semana</small></span><em>+ R$ 7,90</em></label>
+          <div class="tot"><span>Total</span><b id="tot"></b></div>
+        </div>
         <p class="err" id="e1" role="alert"></p>
         <button class="btn full" id="go" type="submit"><svg><use href="#i-lock"/></svg><span id="golbl">Gerar Pix de <span class="pr"></span></span></button>
         <div class="seals">
@@ -548,7 +560,7 @@ body.ckopen .dock{transform:translateY(140%)}
         <div class="pixtop"><span class="chip"><svg><use href="#i-tick"/></svg>Pix gerado</span><h3>Falta só pagar</h3><p>Pague no app do seu banco para liberar o kit.</p></div>
         <div class="qrbox">
           <div class="qrf"><div class="qr" id="qr"></div></div>
-          <div class="qamt">Valor<b class="pr"></b></div>
+          <div class="qamt">Valor<b class="totv"></b></div>
           <button class="btn full copy" id="copy" type="button"><svg><use href="#i-copy"/></svg><span>Copiar código Pix</span></button>
           <div class="code" id="code"></div>
         </div>
@@ -582,6 +594,7 @@ const LIVE_HOST="kit-capa-facil.vercel.app";
 const DEMO=location.hostname!==LIVE_HOST;
 const CONFIG={
   price:12.90,
+  bumps:{etq:6.90,atv:7.90},
   api:DEMO?null:"/api",
   pixelId:""
 };
@@ -623,6 +636,9 @@ const io=new IntersectionObserver(es=>$("dock").classList.toggle("on",!es[0].isI
 let fbq=()=>{};
 if(CONFIG.pixelId&&!DEMO){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');window.fbq('init',CONFIG.pixelId);window.fbq('track','PageView');fbq=(...a)=>window.fbq(...a)}
 const val={value:CONFIG.price,currency:"BRL",content_name:"Kit Capa Fácil"};
+const picked=()=>({etq:$("bEtq").checked,atv:$("bAtv").checked});
+const total=()=>{const b=picked();return Math.round((CONFIG.price+(b.etq?CONFIG.bumps.etq:0)+(b.atv?CONFIG.bumps.atv:0))*100)/100};
+const showTot=()=>{const t="R$ "+brl(total());$("tot").textContent=t;document.querySelectorAll(".totv").forEach(e=>e.textContent=t);val.value=total()};
 
 /* utm */
 const qs=new URLSearchParams(location.search),utm={};
@@ -630,9 +646,10 @@ const qs=new URLSearchParams(location.search),utm={};
 
 /* checkout */
 const ck=$("ck");let order=null,timer=null,opened=false,mode="pix";
-const setLbl=()=>{$("golbl").innerHTML=(mode==="card"?'Pagar <span class="pr">':'Gerar Pix de <span class="pr">')+"R$ "+brl(CONFIG.price)+"</span>"+(mode==="card"?" no cartão":"")};
+const setLbl=()=>{$("golbl").innerHTML=(mode==="card"?"Pagar ":"Gerar Pix de ")+"R$ "+brl(total())+(mode==="card"?" no cartão":"")};
+["bEtq","bAtv"].forEach(i=>$(i).addEventListener("change",()=>{showTot();setLbl()}));
 const show=n=>{$("s1").hidden=n!==1;$("s2").hidden=n!==2;$("s3").hidden=n!==3;$("p1").className=n===1?"on":"done";$("p2").className=n===1?"":n===2?"on":"done";$("prog").hidden=n===3;$("prod").hidden=n!==1;$("demo").hidden=!DEMO||n!==1;ck.querySelector(".pane").scrollTop=0};
-const open=()=>{if(CONFIG.api)loadSdk().catch(()=>{});ck.classList.add("on");document.body.classList.add("ckopen");document.body.style.overflow="hidden";if(!opened){fbq("track","InitiateCheckout",val);opened=true}if(!order)setTimeout(()=>$("nm").focus({preventScroll:true}),260)};
+const open=()=>{showTot();setLbl();if(CONFIG.api)loadSdk().catch(()=>{});ck.classList.add("on");document.body.classList.add("ckopen");document.body.style.overflow="hidden";if(!opened){fbq("track","InitiateCheckout",val);opened=true}if(!order)setTimeout(()=>$("nm").focus({preventScroll:true}),260)};
 const close=()=>{ck.classList.remove("on");document.body.classList.remove("ckopen");document.body.style.overflow=""};
 document.querySelectorAll(".buy").forEach(b=>b.addEventListener("click",open));
 $("ckx").addEventListener("click",close);
@@ -662,10 +679,10 @@ $("s1").addEventListener("submit",async e=>{
   if(mode==="card")return payCard(d);
   const go=$("go");go.disabled=true;$("golbl").textContent="Gerando seu Pix…";
   try{
-    if(!CONFIG.api){await new Promise(r=>setTimeout(r,700));order={id:"previa",qrCode:"00020126580014BR.GOV.BCB.PIX0136PREVIA-KIT-CAPA-FACIL-SEM-COBRANCA5204000053039865406"+CONFIG.price.toFixed(2)+"5802BR6304ABCD"}}
+    if(!CONFIG.api){await new Promise(r=>setTimeout(r,700));order={id:"previa",qrCode:"00020126580014BR.GOV.BCB.PIX0136PREVIA-KIT-CAPA-FACIL-SEM-COBRANCA5204000053039865406"+total().toFixed(2)+"5802BR6304ABCD"}}
     else{
       const key=crypto.randomUUID?crypto.randomUUID():String(Date.now());
-      const r=await fetch(CONFIG.api+"/pix",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...d,utm,fingerprint:fp,key})});
+      const r=await fetch(CONFIG.api+"/pix",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...d,utm,fingerprint:fp,key,bumps:picked()})});
       if(!r.ok)throw new Error(r.status);
       order=await r.json();
     }
@@ -708,7 +725,7 @@ async function payCard(d){
     await s.completeAntifraudProfile();
     const ref=s.getAntifraudReference();
     const key=crypto.randomUUID?crypto.randomUUID():String(Date.now());
-    const r=await fetch(CONFIG.api+"/card",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...d,utm,fingerprint:fp,key,cardToken,antifraud:ref})});
+    const r=await fetch(CONFIG.api+"/card",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...d,utm,fingerprint:fp,key,cardToken,antifraud:ref,bumps:picked()})});
     if(!r.ok)throw new Error(r.status);
     const j=await r.json();order={id:j.id};
     if(j.status==="paid")return paid(j.download);

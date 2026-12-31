@@ -24,6 +24,5 @@ function metadataFrom(b) {
 }
 
 const parse = (req) => (typeof req.body === "string" ? JSON.parse(req.body) : req.body || {});
-const downloadUrl = () => process.env.DOWNLOAD_URL || "/arquivos/22beeb6638e49efd/";
 
-module.exports = { customerFrom, metadataFrom, parse, downloadUrl };
+module.exports = { customerFrom, metadataFrom, parse };

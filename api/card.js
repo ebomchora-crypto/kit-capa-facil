@@ -3,13 +3,15 @@
 // O número do cartão e o CVV nunca chegam aqui.
 const { randomUUID } = require("node:crypto");
 const { cakto } = require("./_cakto");
-const { customerFrom, metadataFrom, parse, downloadUrl } = require("./_customer");
+const { pick } = require("./_offers");
+const { customerFrom, metadataFrom, parse } = require("./_customer");
 
 module.exports = async (req, res) => {
   if (req.method !== "POST") return res.status(405).json({ error: "método" });
   try {
     const b = parse(req);
     const customer = customerFrom(req, b);
+    const offer = pick(b);
     const cardToken = String(b.cardToken || "").slice(0, 300);
     const ref = String(b.antifraud || "").slice(0, 200);
     if (!customer || !cardToken || !ref) return res.status(400).json({ error: "dados" });
@@ -20,7 +22,7 @@ module.exports = async (req, res) => {
       body: JSON.stringify({
         paymentMethod: "credit_card",
         customer,
-        items: [{ offerId: process.env.CAKTO_OFFER_ID }],
+        items: [{ offerId: offer.id() }],
         card: { token: cardToken },
         installments: 1,
         metadata: metadataFrom(b),
@@ -36,7 +38,7 @@ module.exports = async (req, res) => {
     return res.status(200).json({
       id: r.body.id,
       status,
-      download: status === "paid" ? downloadUrl() : undefined,
+      download: status === "paid" ? offer.download : undefined,
     });
   } catch (e) {
     console.error(e);

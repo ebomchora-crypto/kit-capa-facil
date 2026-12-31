@@ -1,6 +1,7 @@
 // POST /api/pix -> cria a cobrança Pix na Cakto e devolve o copia-e-cola
 const { randomUUID } = require("node:crypto");
 const { cakto } = require("./_cakto");
+const { pick } = require("./_offers");
 const { customerFrom, metadataFrom, parse } = require("./_customer");
 
 module.exports = async (req, res) => {
@@ -8,6 +9,7 @@ module.exports = async (req, res) => {
   try {
     const b = parse(req);
     const customer = customerFrom(req, b);
+    const offer = pick(b);
     if (!customer) return res.status(400).json({ error: "dados" });
 
     const r = await cakto("/public_api/payments/", {
@@ -16,7 +18,7 @@ module.exports = async (req, res) => {
       body: JSON.stringify({
         paymentMethod: "pix",
         customer,
-        items: [{ offerId: process.env.CAKTO_OFFER_ID }],
+        items: [{ offerId: offer.id() }],
         metadata: metadataFrom(b),
       }),
     });
