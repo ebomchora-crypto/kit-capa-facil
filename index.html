@@ -283,7 +283,8 @@ body.ckopen .dock{transform:translateY(140%)}
   .hero .w{grid-template-columns:minmax(0,1fr);gap:8px}
   .hero .shot{order:2;margin:6px -6px 10px}
   .hero .txt{display:contents}
-  .hero .t-a{order:1}.hero .t-b{order:3}
+  .hero .t-a{order:1}.hero .t-b{order:3;display:flex;flex-direction:column}
+  .hero .buy-wrap{order:-2}.hero .under{order:-1;margin:12px 0 22px}
   .how .grid,.box{grid-template-columns:minmax(0,1fr)}
   .box .l{padding:26px 26px 6px}
   .box .r{padding:26px}
@@ -298,13 +299,14 @@ body.ckopen .dock{transform:translateY(140%)}
   body{font-size:16px}
   .ck.on{align-items:stretch}
   .pane{max-width:none;max-height:none;height:100%;border-radius:0}
+  #go,#card{position:sticky;bottom:12px;z-index:3}
   .who{grid-template-columns:minmax(0,1fr)}
   .bon article{grid-template-columns:minmax(0,100px) minmax(0,1fr);padding:20px;gap:18px}
   .guar .w{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}
   .tag{font-size:12.5px;padding:8px 11px}
   .tag.t1{left:0;bottom:6%}
   .mq .trk{gap:18px;animation-duration:30s}
-  .mq figure{width:52vw}
+  .mq figure{width:40vw}
   @keyframes mq{to{transform:translateX(calc(-50% - 9px))}}
   .buy-wrap .btn{width:100%}
   .trust{gap:8px 16px}
