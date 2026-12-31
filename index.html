@@ -41,151 +41,66 @@ section{padding:84px 0}
 .fine{font-size:14px;color:var(--mute)}
 .ic{width:20px;height:20px;flex:none}
 
-/* barra de topo */
-.top{background:var(--lilac);color:var(--soft);font-size:13.5px;font-weight:600;text-align:center;padding:8px 16px}
-.top b{color:var(--ink)}
-nav{position:sticky;top:0;z-index:30;background:#ffffffe8;backdrop-filter:saturate(1.6) blur(10px);border-bottom:1px solid var(--line)}
-nav .w{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
-.logo span{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--pink);color:#fff}
-.logo svg{width:19px;height:19px}
-nav .btn{min-height:44px;padding:0 18px;font-size:15px;border-radius:12px;box-shadow:none}
-
-/* hero */
-.hero{padding:40px 0 64px;background:radial-gradient(900px 520px at 85% 30%,#ffe3ec 0,transparent 65%),radial-gradient(700px 500px at 0% 100%,#ece6ff 0,transparent 60%)}
-.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center}
-.hero h1{margin:18px 0 18px}
-.hero .lead{margin-bottom:26px}
-.ticks{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:11px}
-.ticks li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
-.ticks svg{width:22px;height:22px;flex:none;color:var(--ok);margin-top:1px}
-.buy-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
-.under{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:14px;font-weight:600;color:var(--mute)}.under svg{width:16px;height:16px;color:var(--ok)}
-.price-inline{line-height:1.25}
-.price-inline b{font-size:26px;letter-spacing:-.02em}
-.price-inline small{display:block;color:var(--mute);font-size:13.5px;font-weight:600}
-.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;color:var(--soft);font-size:14px;font-weight:600}
-.trust span{display:flex;align-items:center;gap:7px}
-.trust svg{width:18px;height:18px;color:var(--ink)}
-.shot{position:relative}
-.shot img{width:100%;filter:drop-shadow(0 30px 40px #2b1f5a1c)}
-.tag{position:absolute;background:#fff;border-radius:14px;padding:10px 14px;font-weight:700;font-size:14px;box-shadow:0 14px 34px -14px #1f1d3640;display:flex;align-items:center;gap:8px}
-.tag.t1{left:-4px;bottom:12%}
-.tag.t2{right:2%;top:4%}
-.tag em{font-style:normal;display:grid;place-items:center;width:26px;height:26px;border-radius:8px;background:var(--mint);color:var(--ok)}
-.tag em svg{width:16px;height:16px}
-
-/* números */
-.nums{border-block:1px solid var(--line);padding:28px 0;background:#fff}
-.nums .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.nums div{text-align:center}
-.nums b{display:block;font-size:clamp(28px,8vw,36px);letter-spacing:-.03em;line-height:1}
-.nums span{color:var(--soft);font-size:14.5px;font-weight:600}
-
-/* carrossel infinito */
-.mq{position:relative;overflow:hidden;padding:30px 0 46px;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.mq .trk{display:flex;gap:28px;width:max-content;animation:mq 38s linear infinite}
+/* ===== landing ===== */
+section{padding:56px 0}
+.tbar{background:var(--ink);color:#fff;font-size:13px;font-weight:600;overflow:hidden;white-space:nowrap;height:36px;display:flex;align-items:center}
+.tbar .tk{display:flex;gap:28px;width:max-content;animation:tk 34s linear infinite;padding-left:28px}
+.tbar span{display:inline-flex;align-items:center;gap:7px;opacity:.92}
+.tbar svg{width:14px;height:14px;color:#8ff0c4}
+@keyframes tk{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tbar .tk{animation:none}}
+.brand{display:flex;justify-content:center;padding:16px 0 4px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:17px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.logo span{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--pink);color:#fff}
+.logo svg{width:17px;height:17px}
+.hero{padding:18px 0 40px;text-align:center}
+.hero h1{margin:4px 0 14px}
+.hero .sub{font-size:18px;color:var(--soft);line-height:1.5;max-width:22em;margin:0 auto}
+.hero .shot{margin:22px -8px 18px}
+.hero .btn{width:100%}
+.hero .micro{margin-top:12px;font-size:13.5px;color:var(--mute);font-weight:600}
+.lead{font-size:17px;color:var(--soft);line-height:1.55}
+.sec-h{text-align:center;margin-bottom:22px}
+.sec-h p{margin-top:8px;color:var(--soft);font-size:16px}
+.dor .card{background:var(--blush);border-radius:22px;padding:26px 22px}
+.dor h2{margin-bottom:12px}
+.dor p+p{margin-top:12px}
+.capas{padding-bottom:40px}
+.mq{position:relative;overflow:hidden;padding:18px 0 34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq .trk{display:flex;gap:18px;width:max-content;animation:mq 34s linear infinite}
 .mq:hover .trk{animation-play-state:paused}
-.mq figure{margin:0;flex:none;width:clamp(200px,22vw,270px)}
-.mq img{width:100%;aspect-ratio:595/842;object-fit:cover;border-radius:16px;box-shadow:0 28px 40px -22px #2b1f5a70,0 10px 16px -10px #2b1f5a40,0 0 0 1px #1f1d360a;transform:rotate(var(--rt,0deg))}
-.mq figcaption{margin-top:14px;text-align:center;font-size:14px;font-weight:700;color:var(--soft)}
-@keyframes mq{to{transform:translateX(calc(-50% - 14px))}}
+.mq figure{margin:0;flex:none;width:min(40vw,180px);transform:rotate(var(--rt))}
+.mq img{border-radius:14px;box-shadow:0 18px 30px -14px #1f1d3666,0 2px 6px #1f1d3618}
+.mq figcaption{text-align:center;font-size:13px;font-weight:700;color:var(--soft);margin-top:10px}
+@keyframes mq{to{transform:translateX(calc(-50% - 9px))}}
 @media (prefers-reduced-motion:reduce){.mq{overflow-x:auto}}
-/* galeria */
-.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 6px;margin:0 -2px 22px}
-.tabs::-webkit-scrollbar{display:none}
-.tabs button{flex:none;min-height:46px;padding:0 18px;border-radius:99px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font:700 15px "Plus Jakarta Sans",sans-serif;cursor:pointer;transition:all .15s}
-.tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
-.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 26px;scrollbar-width:none}
-.rail::-webkit-scrollbar{display:none}
-.card{flex:0 0 clamp(210px,24%,270px);scroll-snap-align:start;margin:0}
-.card img{width:100%;aspect-ratio:595/842;object-fit:cover;border-radius:14px;box-shadow:0 18px 34px -20px #1f1d3666,0 0 0 1px #1f1d360d;background:var(--lilac);transition:transform .25s}
-.card:hover img{transform:translateY(-4px)}
-.card figcaption{margin-top:10px;font-size:14px;font-weight:600;color:var(--soft)}
-.railnav{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.arrows{display:flex;gap:10px}
-.arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;color:var(--ink)}
-.arrows svg{width:20px;height:20px}
-
-/* como funciona */
-.how{background:var(--lilac)}
-.dor{padding:72px 0 8px}
-.dor .w{max-width:760px;text-align:center}
-.dor p{color:var(--soft);font-size:18px;margin-top:14px}
-.dor .dk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px;text-align:left}
-.dor .dk div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:4px;box-shadow:0 10px 30px -22px #1f1d3655}
-.dor .dk svg{width:24px;height:24px;color:var(--pink);margin-bottom:6px}
-.dor .dk b{font-size:16px}
-.dor .dk span{font-size:14px;color:var(--soft)}
-.dor{padding:56px 0 0}.dor .w{text-align:left}.dor .dk{grid-template-columns:1fr}.dor .dk div{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:10px}.dor .dk svg{margin:0}.dor .dk span{flex-basis:100%;padding-left:34px}
-.how .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
-.ba{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:center}
-.ba img{border-radius:12px;box-shadow:0 18px 34px -20px #1f1d3677}
-.ba .arrow{width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--pink);box-shadow:0 8px 20px -10px #1f1d3644}
-.ba .arrow svg{width:22px;height:22px}
-.ba small{display:block;text-align:center;font-weight:700;font-size:13.5px;color:var(--soft);margin-top:10px}
-.steps{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:14px}
-.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;background:#fff;border-radius:18px;padding:18px}
-.steps li b{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--ink);color:#fff;font-size:18px}
-.steps li p{color:var(--soft);font-size:15.5px;margin-top:3px}
-
-/* catálogo */
-.cat{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
-.cat button{padding:0;border:0;background:none;cursor:zoom-in;text-align:left;font:inherit;color:inherit}
-.cat img{border-radius:14px;box-shadow:0 0 0 1px var(--line),0 16px 30px -22px #1f1d3666;aspect-ratio:595/842;object-fit:cover;width:100%;background:#fff}
-.cat span{display:block;margin-top:9px;font-weight:700;font-size:14.5px}
-.cat small{color:var(--mute);font-weight:600}
-
-/* bônus */
-.bonus{background:var(--mint)}
-.bon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.bon article{background:#fff;border-radius:24px;padding:26px;display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:24px;align-items:center}
-.bon img{border-radius:10px;box-shadow:0 14px 26px -16px #1f1d3677;transform:rotate(-3deg)}
-.free{display:inline-block;font-size:13px;font-weight:800;color:var(--ok);background:#d6f4e5;border-radius:8px;padding:4px 10px;margin-bottom:10px}
-.bon p{color:var(--soft);font-size:15.5px;margin-top:6px}
-
-/* para quem */
-.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.who div{border:1.5px solid var(--line);border-radius:20px;padding:24px}
-.who svg{width:30px;height:30px;color:var(--pink);margin-bottom:14px}
-.who p{color:var(--soft);font-size:15.5px;margin-top:6px}
-
-/* oferta */
-.offer{background:linear-gradient(180deg,#fff 0,var(--blush) 100%)}
-.box{max-width:960px;margin:0 auto;background:#fff;border-radius:28px;box-shadow:0 40px 80px -40px #1f1d3655,0 0 0 1px var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:hidden}
-.box .l{background:var(--lilac);padding:34px;display:grid;place-items:center}
-.box .r{padding:38px 36px}
-.box ul{list-style:none;padding:0;margin:20px 0 24px;display:grid;gap:12px}
-.box li{display:flex;gap:12px;font-weight:600}
-.box li svg{width:22px;height:22px;color:var(--ok);flex:none}
-.box li small{display:block;color:var(--mute);font-weight:600;font-size:13.5px}
-.amt{display:flex;align-items:flex-end;gap:10px;margin-bottom:6px}
-.amt b{font-size:58px;line-height:.9;letter-spacing:-.04em}
-.amt span{font-weight:700;color:var(--soft);padding-bottom:6px}
-.per{color:var(--soft);font-weight:600;margin-bottom:22px}
-.pays{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.pays span{display:flex;align-items:center;gap:6px;border:1.5px solid var(--line);border-radius:10px;padding:6px 10px;font-size:13px;font-weight:700;color:var(--soft)}
-.pays svg{width:16px;height:16px}
-
-/* garantia */
-.guar .w{max-width:880px;display:grid;grid-template-columns:140px minmax(0,1fr);gap:34px;align-items:center}
-.seal{width:140px;height:140px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;text-align:center;font-weight:700;font-size:14px;line-height:1.2;box-shadow:0 0 0 8px var(--lilac)}
-.seal b{display:block;font-size:46px;line-height:1;color:var(--hi)}
-.guar p{color:var(--soft);margin-top:12px;font-size:17px}
-
-/* faq */
-.faq{background:var(--lilac)}
-.faq .w{max-width:820px}
-.faq details{background:#fff;border-radius:16px;margin-bottom:12px;padding:0 22px}
-.faq summary{list-style:none;cursor:pointer;font-weight:700;font-size:17px;padding:20px 30px 20px 0;position:relative}
+.como{background:var(--lilac)}
+.ba{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin-bottom:22px}
+.ba img{border-radius:12px;box-shadow:0 14px 26px -14px #1f1d3666}
+.ba small{display:block;text-align:center;font-weight:700;font-size:13px;color:var(--soft);margin-top:8px}
+.ba .ar svg{width:22px;height:22px;color:var(--pink)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.steps li{display:flex;gap:12px;align-items:center;background:#fff;border-radius:14px;padding:13px 14px;font-weight:600;font-size:15.5px}
+.steps b{display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;font-size:14px}
+.offer .box{background:#fff;border-radius:24px;box-shadow:0 30px 60px -36px #1f1d3666,0 0 0 1px var(--line);padding:22px}
+.offer .box img{max-width:220px;margin:0 auto 14px}
+.offer ul{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:10px}
+.offer li{display:flex;gap:10px;align-items:flex-start;font-weight:600;font-size:15.5px}
+.offer li svg{width:20px;height:20px;color:var(--ok);flex:none;margin-top:2px}
+.offer li small{display:block;font-weight:500;color:var(--mute);font-size:13.5px}
+.amt{display:flex;align-items:baseline;justify-content:center;gap:8px;border-top:1px dashed var(--line);padding-top:16px}
+.amt b{font-size:46px;letter-spacing:-.03em;line-height:1}
+.amt span{color:var(--soft);font-weight:600}
+.per{text-align:center;color:var(--soft);font-size:14.5px;margin:6px 0 16px}
+.guar{display:flex;gap:12px;align-items:center;margin-top:16px;background:var(--mint);border-radius:14px;padding:13px 14px;font-size:14.5px;color:#245c45;font-weight:600}
+.guar svg{width:26px;height:26px;color:var(--ok);flex:none}
+.faq details{border-bottom:1px solid var(--line);padding:0 2px}
+.faq summary{list-style:none;cursor:pointer;font-weight:700;font-size:16px;padding:16px 28px 16px 0;position:relative}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";position:absolute;right:0;top:50%;width:12px;height:12px;border-right:2.5px solid var(--pink);border-bottom:2.5px solid var(--pink);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq summary::after{content:"";position:absolute;right:4px;top:50%;width:10px;height:10px;border-right:2.4px solid var(--pink);border-bottom:2.4px solid var(--pink);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
 .faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
-.faq details p{color:var(--soft);padding-bottom:20px}
-
-.final{text-align:center}
-.final .shot{max-width:620px;margin:30px auto 30px}
-footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);font-size:14px;text-align:center}
+.faq details p{color:var(--soft);padding-bottom:16px;font-size:15.5px}
+footer{padding:26px 20px 112px;color:var(--mute);font-size:13px;text-align:center}
 
 /* barra fixa celular */
 .dock{position:fixed;left:max(12px,calc(50% - 228px));right:max(12px,calc(50% - 228px));bottom:calc(12px + env(safe-area-inset-bottom));z-index:35;display:none;gap:12px;align-items:center;padding:8px 8px 8px 10px;background:#ffffffeb;backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-radius:22px;box-shadow:0 18px 40px -16px #1f1d3666,0 0 0 1px #1f1d3610;transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.9,.3,1)}
@@ -194,12 +109,6 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
 .dock div{line-height:1.15;flex:none}.dock b{font-size:18px;letter-spacing:-.02em}.dock small{display:block;color:var(--mute);font-weight:600;font-size:12px}
 .dock .btn{flex:1;min-height:52px;font-size:16.5px;border-radius:16px;padding:0 16px}
 body.ckopen .dock{transform:translateY(140%)}
-
-/* lightbox */
-.lb{position:fixed;inset:0;z-index:60;background:#14122acc;display:none;place-items:center;padding:20px}
-.lb.on{display:grid}
-.lb img{max-height:88vh;width:auto;border-radius:12px;box-shadow:0 30px 60px #0008}
-.lb button{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;font-size:24px;cursor:pointer}
 
 /* ===== checkout ===== */
 .ck{position:fixed;inset:0;z-index:50;display:none;background:#14122a99;backdrop-filter:blur(3px)}
@@ -305,42 +214,10 @@ body.ckopen .dock{transform:translateY(140%)}
 .okv p{color:var(--soft);margin-top:8px}
 .okv .btn{margin-top:20px}
 [hidden]{display:none!important}
-
-
-  section{padding:64px 0}
-  .hero{padding:26px 0 56px}
-  .hero .w{grid-template-columns:minmax(0,1fr);gap:8px}
-  .hero .shot{order:2;margin:6px -6px 10px}
-  .hero .txt{display:contents}
-  .hero .t-a{order:1}.hero .t-b{order:3;display:flex;flex-direction:column}
-  .hero .buy-wrap{order:-2}.hero .under{order:-1;margin:12px 0 22px}
-  .how .grid,.box{grid-template-columns:minmax(0,1fr)}
-  .box .l{padding:26px 26px 6px}
-  .box .r{padding:26px}
-  .nums .w{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}
-  .who{grid-template-columns:repeat(2,minmax(0,1fr))}.cat{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.cat span{font-size:13px}.cat small{display:block}
-  .bon{grid-template-columns:minmax(0,1fr)}
-  
-  .dock{display:flex}
-  nav .btn{display:none}
-
-
-  body{font-size:16px}
-  .ck.on{align-items:stretch}
-  .pane{max-width:480px;max-height:none;height:100%;border-radius:0}
-  #go,#card{position:sticky;bottom:12px;z-index:3}
-  .who{grid-template-columns:minmax(0,1fr)}
-  .bon article{grid-template-columns:minmax(0,100px) minmax(0,1fr);padding:20px;gap:18px}
-  .guar .w{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}
-  .tag{font-size:12.5px;padding:8px 11px}
-  .tag.t1{left:0;bottom:6%}
-  .mq .trk{gap:18px;animation-duration:30s}
-  .mq figure{width:min(40vw,190px)}
-  @keyframes mq{to{transform:translateX(calc(-50% - 9px))}}
-  .buy-wrap .btn{width:100%}
-  .trust{gap:8px 16px}
-  .amt b{font-size:52px}
-
+.dock{display:flex}
+.ck.on{align-items:stretch}
+.pane{max-width:480px;max-height:none;height:100%;border-radius:0}
+#go{position:sticky;bottom:12px;z-index:3}
 </style>
 </head>
 <body>
@@ -371,138 +248,68 @@ body.ckopen .dock{transform:translateY(140%)}
   <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20l1-4.5L15.5 5a2.1 2.1 0 013 3L8 18.5 4 20zM13.5 7l3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
 </svg>
 
-<div class="top">Volta às aulas 2027 · você recebe <b>na hora</b>, no seu e-mail</div>
-<nav><div class="w"><a class="logo" href="#topo"><span><svg><use href="#i-pencil"/></svg></span>Kit Capa Fácil</a><button class="btn buy" type="button">Quero minhas capas</button></div></nav>
+<div class="tbar" aria-label="Volta às aulas 2027"><div class="tk"><span><svg><use href="#i-tick"/></svg>Acesso na hora no seu e-mail</span><span><svg><use href="#i-tick"/></svg>Pix ou cartão aqui mesmo, sem sair da página</span><span><svg><use href="#i-tick"/></svg>Garantia de 7 dias</span><span><svg><use href="#i-tick"/></svg>314 capas com o nome do seu filho</span><span aria-hidden="true"></span><span aria-hidden="true"><svg><use href="#i-tick"/></svg>Acesso na hora no seu e-mail</span><span aria-hidden="true"><svg><use href="#i-tick"/></svg>Pix ou cartão aqui mesmo, sem sair da página</span><span aria-hidden="true"><svg><use href="#i-tick"/></svg>Garantia de 7 dias</span><span aria-hidden="true"><svg><use href="#i-tick"/></svg>314 capas com o nome do seu filho</span></div></div>
+<div class="brand"><a class="logo" href="#topo"><span><svg><use href="#i-pencil"/></svg></span>Kit Capa Fácil</a></div>
 
 <header class="hero" id="topo"><div class="w">
-  <div class="txt">
-    <div class="t-a">
-      <span class="kicker"><i></i>Para a correria da volta às aulas</span>
-      <h1>Capa de caderno não precisa <span class="mark">pesar no orçamento</span></h1>
-    </div>
-    <div class="t-b">
-      <p class="lead">Você baixa, digita o nome do seu filho e imprime em casa. São 314 capas prontas, uma para cada caderno, sem Canva e sem programa.</p>
-      <ul class="ticks">
-        <li><svg><use href="#i-check"/></svg>Bichinhos, aesthetic, gamer e capas por matéria</li>
-        <li><svg><use href="#i-check"/></svg>Do maternal ao ensino médio</li>
-        <li><svg><use href="#i-check"/></svg>Nome, matéria e turma digitados no PDF</li>
-      </ul>
-      <div class="buy-wrap">
-        <button class="btn buy" type="button">Quero minhas capas<svg><use href="#i-arrow"/></svg></button>
-      </div>
-      <p class="under"><svg><use href="#i-bolt"/></svg>Paga uma vez só. Chega no seu e-mail em minutos.</p>
-      <div class="trust">
-        <span><svg><use href="#i-shield"/></svg>Garantia de 7 dias</span>
-        <span><svg><use href="#i-mail"/></svg>Chega no e-mail</span>
-        <span><svg><use href="#i-lock"/></svg>Compra segura</span>
-      </div>
-    </div>
-  </div>
-  <div class="shot">
-    <img src="img/hero-m.webp" alt="Três cadernos encapados com as capas do kit, com os nomes Laura, Maria Clara e Pedro, e uma folha de etiquetas" width="960" height="728" fetchpriority="high">
-    <div class="tag t1"><em><svg><use href="#i-tick"/></svg></em>Nome digitado no PDF</div>
-    <div class="tag t2"><em><svg><use href="#i-tick"/></svg></em>Folha A4</div>
-  </div>
+  <h1>Capa de caderno não precisa <span class="mark">pesar no orçamento</span></h1>
+  <p class="sub">Você baixa, digita o nome do seu filho e imprime em casa.</p>
+  <div class="shot"><img src="img/hero-m.webp" alt="Três cadernos encapados com as capas do kit, com os nomes Laura, Maria Clara e Pedro" width="960" height="728" fetchpriority="high"></div>
+  <button class="btn buy" type="button">Quero minhas capas<svg><use href="#i-arrow"/></svg></button>
+  <p class="micro">314 capas prontas · Pix ou cartão aqui mesmo · garantia de 7 dias</p>
 </div></header>
 
-<div class="nums"><div class="w">
-  <div><b>314</b><span>capas prontas</span></div>
-  <div><b>63</b><span>personagens originais</span></div>
-  <div><b>20</b><span>matérias</span></div>
-  <div><b>4</b><span>estilos por matéria</span></div>
-</div></div>
-
-<section class="dor"><div class="w">
+<section class="dor" style="padding-top:8px"><div class="w"><div class="card">
   <h2>A lista de material já pesa o bastante</h2>
-  <p>Caderno, mochila, estojo, uniforme. Quando chega a hora de encapar, personalizar cada capa na papelaria sai caro, ainda mais com vários cadernos ou mais de um filho. E fazer tudo à mão leva a noite inteira.</p>
-  <p>O Kit Capa Fácil existe para tirar isso da sua lista. Você escolhe com seu filho as capas de que ele mais gosta, digita o nome uma vez e imprime quantas precisar.</p>
-  <div class="dk">
-    <div><svg><use href="#i-heart"/></svg><b>Seu filho escolhe</b><span>bichinhos, gamer, aesthetic ou por matéria</span></div>
-    <div><svg><use href="#i-printer"/></svg><b>Você imprime em casa</b><span>ou na papelaria, em folha A4</span></div>
-    <div><svg><use href="#i-book"/></svg><b>Serve para o ano todo</b><span>e para o próximo, se quiser</span></div>
-  </div>
-</div></section>
+  <p class="lead">Personalizar capa na papelaria sai caro quando são vários cadernos. E fazer tudo à mão leva a noite inteira.</p>
+  <p class="lead">Com o kit, você escolhe com seu filho, digita o nome uma vez e imprime quantas precisar.</p>
+</div></div></section>
 
-<section id="capas" style="padding-bottom:40px"><div class="w">
-  <div class="head center" style="text-align:center">
-    <h2>Escolha com seu filho as capas que ele mais gosta</h2>
-    <p class="lead center">Capas reais do kit, com nomes de exemplo.</p>
-  </div>
+<section class="capas" id="capas"><div class="w">
+  <div class="sec-h"><h2>Escolha as capas com seu filho</h2><p>Capas reais do kit, com nomes de exemplo.</p></div>
 </div>
 <div class="mq" aria-label="Exemplos de capas do kit"><div class="trk" id="trk"></div></div>
 </section>
 
-<section class="how" id="como"><div class="w"><div class="grid">
-  <div>
-    <div class="ba">
-      <div><img src="img/blank21-m.webp" alt="Capa do robô com os campos vazios" width="440" height="622" loading="lazy"><small>Como vem</small></div>
-      <div class="arrow"><svg><use href="#i-arrow"/></svg></div>
-      <div><img src="img/f21-m.webp" alt="A mesma capa com o nome Theo, Ciências e 1º ano A" width="440" height="622" loading="lazy"><small>Depois de digitar</small></div>
-    </div>
+<section class="como" id="como"><div class="w">
+  <div class="sec-h"><h2>Pronto em três passos</h2></div>
+  <div class="ba">
+    <div><img src="img/blank21-m.webp" alt="Capa do robô com os campos vazios" width="440" height="622" loading="lazy"><small>Como vem</small></div>
+    <div class="ar"><svg><use href="#i-arrow"/></svg></div>
+    <div><img src="img/f21-m.webp" alt="A mesma capa com o nome Theo, Ciências e 1º ano A" width="440" height="622" loading="lazy"><small>Depois de digitar</small></div>
   </div>
-  <div>
-    <h2>Baixe, digite o nome e imprima em casa</h2>
-    <ol class="steps">
-      <li><b>1</b><div><h3>Receba no e-mail</h3><p>Assim que o pagamento é aprovado, o link para baixar o kit chega no seu e-mail.</p></div></li>
-      <li><b>2</b><div><h3>Digite o nome</h3><p>Abra o PDF no celular ou no computador e escreva o nome, a matéria e a turma. O texto já fica centralizado, sem você ajustar nada.</p></div></li>
-      <li><b>3</b><div><h3>Imprima e encape</h3><p>Imprima em folha A4, em casa ou na papelaria, e encape com plástico transparente.</p></div></li>
-    </ol>
-  </div>
-</div></div></section>
-
-<section id="todas"><div class="w">
-  <div class="head">
-    <h2>As 314 capas, uma por uma</h2>
-    <p class="lead">Um catálogo de cada coleção vem junto no kit. Toque para ver maior.</p>
-  </div>
-  <div class="cat" id="cat"></div>
+  <ol class="steps">
+    <li><b>1</b>Receba o PDF no seu e-mail na hora</li>
+    <li><b>2</b>Digite o nome, a matéria e a turma</li>
+    <li><b>3</b>Imprima em A4 e encape</li>
+  </ol>
 </div></section>
-
-
-
-
 
 <section class="offer" id="preco"><div class="w">
-  <div class="head center" style="text-align:center"><h2>Tudo o que vem no Kit Capa Fácil</h2></div>
+  <div class="sec-h"><h2>Tudo o que vem no kit</h2></div>
   <div class="box">
-    <div class="l"><img src="img/nb-mat-m.webp" alt="Caderno com a capa de Matemática e o nome Pedro" width="560" height="696" loading="lazy"></div>
-    <div class="r">
-      <ul>
-        <li><svg><use href="#i-check"/></svg><div>314 capas com nome editável<small>bichinhos, nome em destaque, colorir, aesthetic e adolescentes</small></div></li>
-        <li><svg><use href="#i-check"/></svg><div>80 capas por matéria<small>20 matérias em 4 estilos</small></div></li>
-        <li><svg><use href="#i-check"/></svg><div>Catálogo de cada coleção<small>para escolher as capas com calma</small></div></li>
-        <li><svg><use href="#i-check"/></svg><div>Imprima quantas vezes quiser</div></li>
-      </ul>
-      <div class="amt"><b class="pr"></b><span>à vista</span></div>
-      <p class="per">Você paga uma vez só. Dá menos de 5 centavos por capa, e pode imprimir de novo sempre que precisar.</p>
-      <button class="btn full buy" type="button">Quero o kit agora<svg><use href="#i-arrow"/></svg></button>
-      <div class="pays"><span><svg><use href="#i-pix"/></svg>Pix na hora</span><span><svg><use href="#i-card"/></svg>Cartão</span><span><svg><use href="#i-mail"/></svg>Acesso por e-mail</span></div>
-    </div>
+    <img src="img/nb-mat-m.webp" alt="Caderno com a capa de Matemática e o nome Pedro" width="560" height="696" loading="lazy">
+    <ul>
+      <li><svg><use href="#i-tick"/></svg><div>314 capas com nome editável<small>bichinhos, nome em destaque, colorir, aesthetic e adolescentes</small></div></li>
+      <li><svg><use href="#i-tick"/></svg><div>80 capas por matéria<small>20 matérias em 4 estilos</small></div></li>
+      <li><svg><use href="#i-tick"/></svg><div>Do maternal ao ensino médio</div></li>
+      <li><svg><use href="#i-tick"/></svg><div>Imprima quantas vezes quiser</div></li>
+    </ul>
+    <div class="amt"><b class="pr"></b><span>pagamento único</span></div>
+    <p class="per">Dá menos de 5 centavos por capa.</p>
+    <button class="btn full buy" type="button">Quero minhas capas<svg><use href="#i-arrow"/></svg></button>
+    <div class="guar"><svg><use href="#i-shield"/></svg><span>Garantia de 7 dias. Se não servir para vocês, o dinheiro volta, sem precisar explicar.</span></div>
   </div>
 </div></section>
 
-<section class="guar"><div class="w">
-  <div class="seal"><div><b>7</b>dias de<br>garantia</div></div>
-  <div><h2>Se não servir para vocês, o dinheiro volta</h2><p>Você tem 7 dias para olhar todas as capas com calma, junto com seu filho. Se achar que o kit não é para vocês, é só pedir o reembolso e devolvemos o valor, sem precisar explicar nada.</p></div>
-</div></section>
-
-<section class="faq" id="duvidas"><div class="w">
-  <div class="head"><h2>Perguntas frequentes</h2></div>
+<section class="faq" id="duvidas" style="padding-top:8px"><div class="w">
+  <div class="sec-h"><h2>Dúvidas</h2></div>
   <div id="faq"></div>
 </div></section>
 
-<section class="final"><div class="w">
-  <h2>Cadernos encapados e com nome, sem pesar no orçamento</h2>
-  <div class="shot"><img src="img/nb-gamer-m.webp" alt="Caderno com capa gamer e o nome Gabriel" width="560" height="693" loading="lazy" style="max-width:340px;margin:0 auto"></div>
-  <button class="btn buy" type="button">Quero o Kit Capa Fácil · <span class="pr"></span></button>
-  <p class="fine" style="margin-top:14px">Garantia de 7 dias · Acesso na hora no seu e-mail</p>
-</div></section>
-
-<footer><div class="w">Kit Capa Fácil · Produto digital. Nenhum item físico é enviado.<br>Os personagens são desenhos originais do kit.</div></footer>
+<footer>Kit Capa Fácil · Produto digital, nenhum item físico é enviado.<br>Os personagens são desenhos originais do kit.</footer>
 
 <div class="dock" id="dock"><img src="img/f6-t.webp" alt="" width="400" height="566"><div><b class="pr"></b><small>314 capas prontas</small></div><button class="btn buy" type="button">Quero o kit</button></div>
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Catálogo ampliado"><button type="button" id="lbx" aria-label="Fechar">×</button><img id="lbi" alt=""></div>
-
 <!-- ===== checkout ===== -->
 <div class="ck" id="ck" role="dialog" aria-modal="true" aria-labelledby="cktitle">
   <div class="pane">
@@ -610,23 +417,13 @@ const rot=[-2,1.5,-1,2,-1.5,1];
 const one=SIX.map((c,i)=>`<figure style="--rt:${rot[i]}deg"><img src="img/${c[0]}-t.webp" alt="Capa ${c[1]}" width="400" height="566" decoding="async"><figcaption>${c[1]}</figcaption></figure>`).join("");
 $("trk").innerHTML=one+one.replace(/alt="[^"]*"/g,'alt="" aria-hidden="true"');
 
-/* catálogo */
-const CAT=[["cat4","Bichinhos e personagens","63 capas"],["cat69","Nome em destaque","63 capas"],["cat245","Por matéria","80 capas"],["cat134","Para colorir","42 capas"],["cat177","Aesthetic","38 capas"],["cat216","Adolescentes","28 capas"]];
-$("cat").innerHTML=CAT.map(c=>`<button type="button" data-src="img/${c[0]}.webp"><img src="img/${c[0]}-t.webp" alt="Catálogo ${c[1]}" width="360" height="510" loading="lazy" decoding="async"><span>${c[1]} <small>· ${c[2]}</small></span></button>`).join("");
-const lb=$("lb");
-$("cat").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$("lbi").src=b.dataset.src;lb.classList.add("on")});
-$("lbx").addEventListener("click",()=>lb.classList.remove("on"));
-lb.addEventListener("click",e=>{if(e.target===lb)lb.classList.remove("on")});
-
 /* faq */
 const FAQ=[
- ["Preciso de Canva ou de algum programa?","Não. O nome é digitado direto no PDF. No computador abre no navegador ou no Adobe Acrobat Reader. No celular, use o app gratuito Adobe Acrobat Reader."],
- ["Como recebo o kit?","Assim que o pagamento é aprovado, o link para baixar chega no e-mail que você informou. A própria página também mostra o botão para baixar assim que o pagamento é aprovado."],
- ["Posso imprimir quantas vezes quiser?","Sim. Imprima para todos os cadernos, para cada filho e de novo no ano que vem, para uso da sua família."],
- ["Qual o tamanho das capas?","Folha A4, o tamanho comum de impressora. Serve para caderno universitário e, recortando a margem, para caderno pequeno."],
- ["Tem personagem de desenho famoso?","Não. Todos os bichinhos e personagens foram desenhados para o kit, então você usa sem preocupação."],
- ["Que papel devo usar?","Sulfite comum já fica bonito. Papel fotográfico ou couché deixa as cores mais vivas. Depois é só encapar com plástico transparente."],
- ["E se eu não gostar?","Você tem 7 dias de garantia. Peça o reembolso e devolvemos o valor pago."]
+ ["Preciso de Canva ou de algum programa?","Não. O nome é digitado direto no PDF. No celular, use o app gratuito Adobe Acrobat Reader. No computador, abre no navegador."],
+ ["Como recebo o kit?","Assim que o pagamento é aprovado, o link para baixar chega no seu e-mail. A própria página também mostra o botão para baixar."],
+ ["Posso imprimir quantas vezes quiser?","Sim. Para todos os cadernos, para cada filho e de novo no ano que vem, para uso da sua família."],
+ ["Tem personagem de desenho famoso?","Não. Todos os bichinhos e personagens foram desenhados para o kit."],
+ ["E se eu não gostar?","Você tem 7 dias de garantia. É só pedir o reembolso e devolvemos o valor pago."]
 ];
 $("faq").innerHTML=FAQ.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
 
@@ -655,7 +452,7 @@ const close=()=>{ck.classList.remove("on");document.body.classList.remove("ckope
 document.querySelectorAll(".buy").forEach(b=>b.addEventListener("click",open));
 $("ckx").addEventListener("click",close);
 ck.addEventListener("click",e=>{if(e.target===ck)close()});
-addEventListener("keydown",e=>{if(e.key==="Escape"){close();lb.classList.remove("on")}});
+addEventListener("keydown",e=>{if(e.key==="Escape")close()});
 
 const only=s=>s.replace(/\D/g,"");
 const mask=(el,f)=>el.addEventListener("input",()=>{el.value=f(only(el.value));el.classList.remove("bad")});
