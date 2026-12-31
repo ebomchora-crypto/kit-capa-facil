@@ -108,7 +108,7 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px;border-radius:12px;box-sh
 .steps li p{color:var(--soft);font-size:15.5px;margin-top:3px}
 
 /* catálogo */
-.cat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cat{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
 .cat button{padding:0;border:0;background:none;cursor:zoom-in;text-align:left;font:inherit;color:inherit}
 .cat img{border-radius:14px;box-shadow:0 0 0 1px var(--line),0 16px 30px -22px #1f1d3666;aspect-ratio:595/842;object-fit:cover;width:100%;background:#fff}
 .cat span{display:block;margin-top:9px;font-weight:700;font-size:14.5px}
@@ -264,7 +264,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
   .box .l{padding:26px 26px 6px}
   .box .r{padding:26px}
   .nums .w{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}
-  .who,.cat{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .who{grid-template-columns:repeat(2,minmax(0,1fr))}.cat{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.cat span{font-size:13px}.cat small{display:block}
   .bon{grid-template-columns:minmax(0,1fr)}
   .card{flex-basis:62%}
   .dock{display:flex}
@@ -318,7 +318,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
   <div class="txt">
     <div class="t-a">
       <span class="kicker"><i></i>Kit digital para imprimir em casa</span>
-      <h1>Os cadernos com o <span class="mark">nome do seu filho</span>, prontos ainda hoje</h1>
+      <h1>Os cadernos com o <span class="mark">nome do seu filho,</span> prontos ainda hoje</h1>
     </div>
     <div class="t-b">
       <p class="lead">314 capas lindas para você digitar o nome no próprio PDF, imprimir e encapar. Sem Canva, sem programa e sem gastar com capa personalizada.</p>
@@ -462,7 +462,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
       <div class="prog" id="prog"><span class="on" id="p1"><i>1</i>Seus dados</span><hr><span id="p2"><i>2</i>Pagamento</span></div>
       <div class="demo" id="demo" hidden>Prévia para revisão: nenhum Pix de verdade é gerado e nada é cobrado.</div>
 
-      <div class="blk prod"><img src="img/f6.webp" alt="" width="640" height="906"><div><b>Kit Capa Fácil: 314 capas + bônus</b><small><svg><use href="#i-bolt"/></svg>Acesso imediato no e-mail</small></div><div class="val pr"></div></div>
+      <div class="blk prod" id="prod"><img src="img/f6.webp" alt="" width="640" height="906"><div><b>Kit Capa Fácil: 314 capas + bônus</b><small><svg><use href="#i-bolt"/></svg>Acesso imediato no e-mail</small></div><div class="val pr"></div></div>
 
       <form id="s1" novalidate>
         <div class="blk">
@@ -485,8 +485,8 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
         <button class="btn full" id="go" type="submit"><svg><use href="#i-lock"/></svg><span id="golbl">Gerar Pix de <span class="pr"></span></span></button>
         <div class="seals">
           <div><svg><use href="#i-lock"/></svg>Compra 100% segura</div>
-          <div><svg><use href="#i-shield"/></svg>Dados protegidos</div>
-          <div><svg><use href="#i-check"/></svg>Garantia de 7 dias</div>
+          <div><svg><use href="#i-id"/></svg>Dados protegidos</div>
+          <div><svg><use href="#i-shield"/></svg>Garantia de 7 dias</div>
         </div>
         <p class="by">Pagamento processado pela Cakto</p>
       </form>
@@ -590,7 +590,7 @@ const cu=new URL(CONFIG.cardUrl);Object.entries(utm).forEach(([k,v])=>cu.searchP
 
 /* checkout */
 const ck=$("ck");let order=null,timer=null,opened=false;
-const show=n=>{$("s1").hidden=n!==1;$("s2").hidden=n!==2;$("s3").hidden=n!==3;$("p1").className=n===1?"on":"done";$("p2").className=n===1?"":n===2?"on":"done";$("prog").hidden=n===3;ck.querySelector(".pane").scrollTop=0};
+const show=n=>{$("s1").hidden=n!==1;$("s2").hidden=n!==2;$("s3").hidden=n!==3;$("p1").className=n===1?"on":"done";$("p2").className=n===1?"":n===2?"on":"done";$("prog").hidden=n===3;$("prod").hidden=n!==1;$("demo").hidden=!DEMO||n!==1;ck.querySelector(".pane").scrollTop=0};
 const open=()=>{ck.classList.add("on");document.body.style.overflow="hidden";if(!opened){fbq("track","InitiateCheckout",val);opened=true}if(!order)setTimeout(()=>$("nm").focus({preventScroll:true}),260)};
 const close=()=>{ck.classList.remove("on");document.body.style.overflow=""};
 document.querySelectorAll(".buy").forEach(b=>b.addEventListener("click",open));
