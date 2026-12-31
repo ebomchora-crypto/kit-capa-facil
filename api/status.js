@@ -11,7 +11,12 @@ module.exports = async (req, res) => {
       return res.status(r.status === 404 ? 404 : 502).json({ error: "status" });
     }
     res.setHeader("Cache-Control", "no-store");
-    return res.status(200).json({ status: r.body.status, amount: r.body.amount });
+    const paid = r.body.status === "paid";
+    return res.status(200).json({
+      status: r.body.status,
+      amount: r.body.amount,
+      download: paid ? process.env.DOWNLOAD_URL || "/arquivos/22beeb6638e49efd/" : undefined,
+    });
   } catch (e) {
     console.error(e);
     return res.status(500).json({ error: "erro" });

@@ -2,426 +2,641 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kit Capa Fácil</title>
-<meta name="claude:search" content="Página de vendas do Kit Capa Fácil, um kit digital de capas de caderno para imprimir em casa com o nome da criança. Mostra uma galeria das capas, como funciona, o que vem no kit, bônus, preço, garantia e perguntas frequentes. Visual pastel e calmo, com pagamento por Pix dentro da própria página.">
-<meta name="description" content="314 capas de caderno para imprimir em casa com o nome do seu filho. Você digita o nome no próprio PDF e imprime.">
+<meta name="claude:search" content="Página de vendas do Kit Capa Fácil, um kit digital com 314 capas de caderno para imprimir em casa com o nome da criança. Tem cadernos de exemplo, galeria por estilo, catálogo completo, bônus, preço, garantia, perguntas frequentes e um checkout Pix dentro da própria página. Visual claro em rosa, lilás e azul-marinho.">
+<meta name="description" content="314 capas de caderno para imprimir em casa com o nome do seu filho. Digite o nome no PDF, imprima e encape. R$ 12,90, acesso na hora.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fffcf9;--ink:#2e2a3d;--soft:#6b6680;--blush:#fdeef2;--sky:#eaf3fc;--mint:#e8f6ef;--lilac:#f1edfb;--line:#ece6ef;--btn:#d4537a;--btnh:#bf4369;--card:#fff}
+:root{--ink:#1f1d36;--soft:#5d5a73;--mute:#8d8aa3;--line:#ebe8f2;--bg:#fff;--lilac:#f5f2ff;--blush:#fff2f5;--sky:#eef6ff;--mint:#ecf9f2;--pink:#ff4f7b;--pinkd:#e83a67;--hi:#ffe27a;--ok:#14a36b;--r:20px}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip;color-scheme:light}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,sans-serif;overflow-x:clip;color-scheme:light;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}
-h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.08;margin:0 0 .4em;font-weight:800}
-h1{font-size:clamp(34px,7vw,52px)}
-h2{font-size:clamp(28px,5vw,40px)}
-h3{font-size:21px;font-weight:700}
-p{margin:0 0 1em}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-section{padding:64px 0}
-.lead{font-size:19px;color:var(--soft);max-width:34em}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border:0;border-radius:999px;background:var(--btn);color:#fff;font:800 18px Nunito,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 8px 22px -10px #d4537a99;transition:background .2s,transform .2s}
-.btn:hover{background:var(--btnh)}.btn:active{transform:scale(.98)}
-.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #8a7be6;outline-offset:3px}
-.btn.wide{width:100%}
-.note{font-size:14px;color:var(--soft);margin-top:12px}
-.lock{display:inline-flex;gap:6px;align-items:center}
+h1,h2,h3{margin:0;letter-spacing:-.025em;line-height:1.08;font-weight:800}
+h1{font-size:clamp(34px,5.6vw,58px)}
+h2{font-size:clamp(28px,4vw,42px)}
+h3{font-size:19px;letter-spacing:-.01em;line-height:1.25;font-weight:700}
+p{margin:0}
+.w{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+.mark{background:linear-gradient(transparent 62%,var(--hi) 62%,var(--hi) 92%,transparent 92%);padding:0 .06em}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--pinkd);background:var(--blush);border-radius:99px;padding:7px 14px}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--pink)}
+.lead{font-size:18px;color:var(--soft);max-width:36em}
+.head{max-width:720px;margin-bottom:40px}
+.head p{margin-top:14px}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:0 32px;border:0;border-radius:16px;background:var(--pink);color:#fff;font:800 18px/1 "Plus Jakarta Sans",sans-serif;cursor:pointer;text-decoration:none;box-shadow:0 14px 30px -14px #ff4f7bcc,inset 0 -3px 0 #0000001f;transition:transform .15s,background .15s}
+.btn:hover{background:var(--pinkd)}.btn:active{transform:translateY(1px)}
+.btn svg{width:20px;height:20px}
+.btn.full{width:100%}
+:focus-visible{outline:3px solid #7c6cf2;outline-offset:3px}
+.fine{font-size:14px;color:var(--mute)}
+.ic{width:20px;height:20px;flex:none}
 
-/* topo */
-header{padding:18px 0}
-header .wrap{display:flex;justify-content:space-between;align-items:center}
-.logo{font:800 22px "Baloo 2",sans-serif;color:var(--ink);text-decoration:none}
-.logo span{color:var(--btn)}
-header a.mini{font-weight:700;color:var(--btn);text-decoration:none;font-size:15px}
+/* barra de topo */
+.top{background:var(--ink);color:#fff;font-size:14px;font-weight:600;text-align:center;padding:9px 16px}
+.top b{color:var(--hi)}
+nav{position:sticky;top:0;z-index:30;background:#ffffffe8;backdrop-filter:saturate(1.6) blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.logo span{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--pink);color:#fff}
+.logo svg{width:19px;height:19px}
+nav .btn{min-height:44px;padding:0 18px;font-size:15px;border-radius:12px;box-shadow:none}
 
 /* hero */
-.hero{background:linear-gradient(180deg,var(--blush),var(--bg));padding:24px 0 56px}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
-.ticks{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:8px}
-.ticks li{display:flex;gap:10px;align-items:flex-start}
-.ticks li::before{content:"";flex:none;width:22px;height:22px;margin-top:3px;border-radius:50%;background:#bfe6d2 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%231f7a52' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
-.fan{position:relative;height:min(520px,110vw);max-width:460px;margin:0 auto;width:100%}
-.fan img{position:absolute;width:56%;border-radius:14px;box-shadow:0 18px 40px -18px #2e2a3d55;background:#fff}
-.fan img:nth-child(1){left:2%;top:10%;transform:rotate(-8deg)}
-.fan img:nth-child(2){right:2%;top:10%;transform:rotate(8deg)}
-.fan img:nth-child(3){left:22%;top:0;z-index:2}
+.hero{padding:44px 0 72px;background:radial-gradient(900px 520px at 85% 30%,#ffe3ec 0,transparent 65%),radial-gradient(700px 500px at 0% 100%,#ece6ff 0,transparent 60%)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center}
+.hero h1{margin:18px 0 18px}
+.hero .lead{margin-bottom:26px}
+.ticks{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:11px}
+.ticks li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+.ticks svg{width:22px;height:22px;flex:none;color:var(--ok);margin-top:1px}
+.buy-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
+.price-inline{line-height:1.25}
+.price-inline b{font-size:26px;letter-spacing:-.02em}
+.price-inline small{display:block;color:var(--mute);font-size:13.5px;font-weight:600}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;color:var(--soft);font-size:14px;font-weight:600}
+.trust span{display:flex;align-items:center;gap:7px}
+.trust svg{width:18px;height:18px;color:var(--ink)}
+.shot{position:relative}
+.shot img{width:100%;filter:drop-shadow(0 30px 40px #2b1f5a1c)}
+.tag{position:absolute;background:#fff;border-radius:14px;padding:10px 14px;font-weight:700;font-size:14px;box-shadow:0 14px 34px -14px #1f1d3640;display:flex;align-items:center;gap:8px}
+.tag.t1{left:-4px;bottom:12%}
+.tag.t2{right:2%;top:4%}
+.tag em{font-style:normal;display:grid;place-items:center;width:26px;height:26px;border-radius:8px;background:var(--mint);color:var(--ok)}
+.tag em svg{width:16px;height:16px}
+
+/* números */
+.nums{border-block:1px solid var(--line);padding:28px 0;background:#fff}
+.nums .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.nums div{text-align:center}
+.nums b{display:block;font-size:clamp(30px,4vw,40px);letter-spacing:-.03em;line-height:1}
+.nums span{color:var(--soft);font-size:14.5px;font-weight:600}
 
 /* galeria */
-.gal{background:var(--bg)}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 26px}
-.chips button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font:700 15px Nunito,sans-serif;cursor:pointer}
-.chips button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.grid figure{margin:0}
-.grid img{border-radius:12px;box-shadow:0 10px 26px -16px #2e2a3d66;aspect-ratio:595/842;object-fit:cover;background:#fff}
-.grid figcaption{font-size:14px;color:var(--soft);margin-top:8px}
-.ba{margin-top:56px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:22px;align-items:center;background:var(--lilac);border-radius:24px;padding:28px}
-.ba img{border-radius:12px;box-shadow:0 10px 26px -16px #2e2a3d66}
-.ba small{display:block;text-align:center;font-weight:700;color:var(--soft);margin-top:8px}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 6px;margin:0 -2px 22px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;min-height:46px;padding:0 18px;border-radius:99px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font:700 15px "Plus Jakarta Sans",sans-serif;cursor:pointer;transition:all .15s}
+.tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 26px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.card{flex:0 0 clamp(210px,24%,270px);scroll-snap-align:start;margin:0}
+.card img{width:100%;aspect-ratio:595/842;object-fit:cover;border-radius:14px;box-shadow:0 18px 34px -20px #1f1d3666,0 0 0 1px #1f1d360d;background:var(--lilac);transition:transform .25s}
+.card:hover img{transform:translateY(-4px)}
+.card figcaption{margin-top:10px;font-size:14px;font-weight:600;color:var(--soft)}
+.railnav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;color:var(--ink)}
+.arrows svg{width:20px;height:20px}
 
-/* passos */
-.steps{background:var(--sky)}
-.steps ol{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:s}
-.steps li{background:#fff;border-radius:20px;padding:24px;counter-increment:s}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--ink);color:#fff;font:800 19px "Baloo 2",sans-serif;margin-bottom:14px}
-.steps li p{color:var(--soft);margin:0;font-size:16px}
+/* como funciona */
+.how{background:var(--lilac)}
+.how .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:center}
+.ba img{border-radius:12px;box-shadow:0 18px 34px -20px #1f1d3677}
+.ba .arrow{width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--pink);box-shadow:0 8px 20px -10px #1f1d3644}
+.ba .arrow svg{width:22px;height:22px}
+.ba small{display:block;text-align:center;font-weight:700;font-size:13.5px;color:var(--soft);margin-top:10px}
+.steps{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;background:#fff;border-radius:18px;padding:18px}
+.steps li b{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--ink);color:#fff;font-size:18px}
+.steps li p{color:var(--soft);font-size:15.5px;margin-top:3px}
 
-/* conteúdo */
-.rows{margin-top:28px;display:grid;gap:14px;max-width:760px}
-.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 3em;gap:14px;align-items:center}
-.row b{font-weight:700}
-.bar{height:14px;border-radius:99px;background:var(--line);overflow:hidden}
-.bar i{display:block;height:100%;border-radius:99px;background:var(--c)}
-.row span{text-align:right;font:800 20px "Baloo 2",sans-serif}
-.total{display:flex;align-items:baseline;gap:12px;margin-top:22px;padding-top:18px;border-top:2px dashed var(--line);max-width:760px}
-.total strong{font:800 52px/1 "Baloo 2",sans-serif}
-.extras{color:var(--soft);margin-top:14px;max-width:44em}
+/* catálogo */
+.cat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cat button{padding:0;border:0;background:none;cursor:zoom-in;text-align:left;font:inherit;color:inherit}
+.cat img{border-radius:14px;box-shadow:0 0 0 1px var(--line),0 16px 30px -22px #1f1d3666;aspect-ratio:595/842;object-fit:cover;width:100%;background:#fff}
+.cat span{display:block;margin-top:9px;font-weight:700;font-size:14.5px}
+.cat small{color:var(--mute);font-weight:600}
 
 /* bônus */
 .bonus{background:var(--mint)}
-.bon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:26px}
-.bon article{background:#fff;border-radius:22px;padding:22px;display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:20px;align-items:center}
-.bon img{border-radius:10px;box-shadow:0 8px 20px -14px #2e2a3d77}
-.tag{display:inline-block;font-size:13px;font-weight:800;color:#1f7a52;background:#cdeedd;border-radius:99px;padding:3px 12px;margin-bottom:8px}
-.bon p{color:var(--soft);font-size:16px;margin:0}
+.bon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.bon article{background:#fff;border-radius:24px;padding:26px;display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:24px;align-items:center}
+.bon img{border-radius:10px;box-shadow:0 14px 26px -16px #1f1d3677;transform:rotate(-3deg)}
+.free{display:inline-block;font-size:13px;font-weight:800;color:var(--ok);background:#d6f4e5;border-radius:8px;padding:4px 10px;margin-bottom:10px}
+.bon p{color:var(--soft);font-size:15.5px;margin-top:6px}
 
-/* preço */
-.price{text-align:center}
-.pbox{max-width:520px;margin:26px auto 0;background:#fff;border:1.5px solid var(--line);border-radius:28px;padding:34px 28px;box-shadow:0 24px 60px -36px #2e2a3d55}
-.pbox ul{list-style:none;padding:0;margin:0 0 22px;text-align:left;display:grid;gap:10px}
-.pbox li{display:flex;gap:10px}
-.pbox li::before{content:"✓";color:#1f7a52;font-weight:800}
-.amount{font:800 64px/1 "Baloo 2",sans-serif;margin:8px 0 4px}
-.amount small{font-size:26px;vertical-align:top;margin-right:4px}
-.per{color:var(--soft);margin-bottom:22px}
-.pay{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--soft);margin-top:14px}
+/* para quem */
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.who div{border:1.5px solid var(--line);border-radius:20px;padding:24px}
+.who svg{width:30px;height:30px;color:var(--pink);margin-bottom:14px}
+.who p{color:var(--soft);font-size:15.5px;margin-top:6px}
+
+/* oferta */
+.offer{background:linear-gradient(180deg,#fff 0,var(--blush) 100%)}
+.box{max-width:960px;margin:0 auto;background:#fff;border-radius:28px;box-shadow:0 40px 80px -40px #1f1d3655,0 0 0 1px var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:hidden}
+.box .l{background:var(--lilac);padding:34px;display:grid;place-items:center}
+.box .r{padding:38px 36px}
+.box ul{list-style:none;padding:0;margin:20px 0 24px;display:grid;gap:12px}
+.box li{display:flex;gap:12px;font-weight:600}
+.box li svg{width:22px;height:22px;color:var(--ok);flex:none}
+.box li small{display:block;color:var(--mute);font-weight:600;font-size:13.5px}
+.amt{display:flex;align-items:flex-end;gap:10px;margin-bottom:6px}
+.amt b{font-size:58px;line-height:.9;letter-spacing:-.04em}
+.amt span{font-weight:700;color:var(--soft);padding-bottom:6px}
+.per{color:var(--soft);font-weight:600;margin-bottom:22px}
+.pays{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pays span{display:flex;align-items:center;gap:6px;border:1.5px solid var(--line);border-radius:10px;padding:6px 10px;font-size:13px;font-weight:700;color:var(--soft)}
+.pays svg{width:16px;height:16px}
 
 /* garantia */
-.guar{background:var(--blush)}
-.guar .wrap{display:grid;grid-template-columns:120px minmax(0,1fr);gap:28px;align-items:center;max-width:860px}
-.seal{width:120px;height:120px;border-radius:50%;background:#fff;display:grid;place-items:center;text-align:center;font:800 15px/1.1 "Baloo 2",sans-serif;color:var(--btn);border:3px dashed #f2b8c9}
-.seal b{display:block;font-size:42px;color:var(--ink)}
+.guar .w{max-width:880px;display:grid;grid-template-columns:140px minmax(0,1fr);gap:34px;align-items:center}
+.seal{width:140px;height:140px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;text-align:center;font-weight:700;font-size:14px;line-height:1.2;box-shadow:0 0 0 8px var(--lilac)}
+.seal b{display:block;font-size:46px;line-height:1;color:var(--hi)}
+.guar p{color:var(--soft);margin-top:12px;font-size:17px}
 
 /* faq */
-.faq details{border-bottom:1.5px solid var(--line);padding:6px 0;max-width:760px}
-.faq summary{cursor:pointer;list-style:none;font-weight:800;font-size:18px;padding:14px 36px 14px 0;position:relative;min-height:44px}
+.faq{background:var(--lilac)}
+.faq .w{max-width:820px}
+.faq details{background:#fff;border-radius:16px;margin-bottom:12px;padding:0 22px}
+.faq summary{list-style:none;cursor:pointer;font-weight:700;font-size:17px;padding:20px 30px 20px 0;position:relative}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:4px;top:8px;font:700 26px Nunito,sans-serif;color:var(--btn)}
-.faq details[open] summary::after{content:"–"}
-.faq details p{color:var(--soft);margin:0 0 16px}
+.faq summary::after{content:"";position:absolute;right:0;top:50%;width:12px;height:12px;border-right:2.5px solid var(--pink);border-bottom:2.5px solid var(--pink);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq details p{color:var(--soft);padding-bottom:20px}
 
-.end{text-align:center;background:linear-gradient(180deg,var(--bg),var(--sky))}
-footer{padding:28px 0 100px;text-align:center;font-size:14px;color:var(--soft)}
+.final{text-align:center}
+.final .shot{max-width:620px;margin:30px auto 30px}
+footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);font-size:14px;text-align:center}
 
-/* barra fixa no celular */
-.dock{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fffcf9ee;backdrop-filter:blur(8px);border-top:1px solid var(--line);display:none;align-items:center;gap:14px;z-index:20;transform:translateY(110%);transition:transform .3s}
+/* barra fixa celular */
+.dock{position:fixed;inset:auto 0 0 0;z-index:35;display:none;gap:14px;align-items:center;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -10px 30px -18px #1f1d3655;transform:translateY(110%);transition:transform .3s}
 .dock.on{transform:none}
-.dock div{font-size:14px;line-height:1.25}.dock b{font-size:18px}
-.dock .btn{flex:1;min-height:50px;font-size:17px}
+.dock div{line-height:1.2}.dock b{font-size:20px;letter-spacing:-.02em}.dock small{display:block;color:var(--mute);font-weight:600;font-size:12.5px}
+.dock .btn{flex:1;min-height:54px;font-size:17px}
 
-/* checkout na página */
-.ov{position:fixed;inset:0;background:#2e2a3d66;z-index:40;display:none;align-items:flex-end;justify-content:center}
-.ov.on{display:flex}
-.sheet{background:#fff;width:100%;max-width:480px;max-height:94vh;overflow:auto;border-radius:26px 26px 0 0;padding:22px 22px calc(26px + env(safe-area-inset-bottom));animation:up .28s ease-out}
-@media(min-width:700px){.ov{align-items:center}.sheet{border-radius:26px}}
-@keyframes up{from{transform:translateY(40px);opacity:0}}
-.sh{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
-.x{width:44px;height:44px;border-radius:50%;border:0;background:var(--blush);font-size:22px;cursor:pointer;color:var(--ink)}
-.sum{display:flex;gap:14px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:12px;margin-bottom:18px}
-.sum img{width:54px;border-radius:8px}
-.sum div{flex:1;font-size:15px;line-height:1.3}
-.sum strong{font:800 22px "Baloo 2",sans-serif}
-label{display:block;font-weight:700;font-size:15px;margin:12px 0 6px}
-input{width:100%;min-height:52px;border:1.5px solid var(--line);border-radius:14px;padding:0 16px;font:600 16px Nunito,sans-serif;color:var(--ink);background:#fff}
-input:focus{border-color:#8a7be6;outline:none}
-.err{color:#b33a5c;font-size:14px;min-height:20px;margin:8px 0 0}
-.hint{font-size:13px;color:var(--soft);margin:4px 0 0}
-.qr{display:grid;place-items:center;margin:8px auto 14px;width:232px;height:232px;border-radius:18px;border:1.5px solid var(--line);padding:12px;background:#fff}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:60;background:#14122acc;display:none;place-items:center;padding:20px}
+.lb.on{display:grid}
+.lb img{max-height:88vh;width:auto;border-radius:12px;box-shadow:0 30px 60px #0008}
+.lb button{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;font-size:24px;cursor:pointer}
+
+/* ===== checkout ===== */
+.ck{position:fixed;inset:0;z-index:50;display:none;background:#14122a99;backdrop-filter:blur(3px)}
+.ck.on{display:flex;align-items:center;justify-content:center}
+.pane{background:#f7f6fb;width:100%;max-width:460px;max-height:min(94vh,900px);overflow:auto;border-radius:24px;box-shadow:0 40px 90px -30px #000a;animation:pop .25s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}}
+.ckh{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.ckh .logo{font-size:16px}.ckh .logo span{width:28px;height:28px;border-radius:8px}.ckh .logo svg{width:15px;height:15px}
+.secure{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--ok)}
+.secure svg{width:16px;height:16px}
+.x{width:40px;height:40px;border-radius:50%;border:0;background:var(--lilac);cursor:pointer;display:grid;place-items:center;color:var(--ink)}
+.x svg{width:18px;height:18px}
+.ckb{padding:18px}
+.prog{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--mute);margin:2px 2px 16px}
+.prog span{display:flex;align-items:center;gap:7px}
+.prog i{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--line);color:var(--mute);font-style:normal;font-size:12px}
+.prog .on{color:var(--ink)}.prog .on i{background:var(--ink);color:#fff}
+.prog .done i{background:var(--ok);color:#fff}
+.prog hr{flex:1;border:0;height:2px;background:var(--line);margin:0}
+.blk{background:#fff;border-radius:18px;padding:16px;box-shadow:0 0 0 1px var(--line);margin-bottom:12px}
+.prod{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center}
+.prod img{width:64px;border-radius:8px;box-shadow:0 6px 14px -8px #1f1d3688}
+.prod b{display:block;font-size:15.5px;line-height:1.3}
+.prod small{display:flex;align-items:center;gap:5px;color:var(--ok);font-weight:700;font-size:12.5px;margin-top:4px}
+.prod small svg{width:14px;height:14px}
+.prod .val{text-align:right;font-weight:800;font-size:20px;letter-spacing:-.02em;white-space:nowrap}
+.blk h4{margin:0 0 12px;font-size:15px}
+.fld{position:relative;margin-bottom:12px}
+.fld label{display:block;font-size:13.5px;font-weight:700;margin-bottom:6px;color:var(--soft)}
+.fld input{width:100%;height:52px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px 0 44px;font:600 16px "Plus Jakarta Sans",sans-serif;color:var(--ink);background:#fff;transition:border-color .15s,box-shadow .15s}
+.fld input:focus{outline:0;border-color:#7c6cf2;box-shadow:0 0 0 4px #7c6cf222}
+.fld input.bad{border-color:#e5486b;box-shadow:0 0 0 4px #e5486b1a}
+.fld svg{position:absolute;left:14px;bottom:16px;width:19px;height:19px;color:var(--mute)}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.meth{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;border:1.5px solid var(--line);border-radius:14px;padding:14px;cursor:pointer;text-decoration:none;color:var(--ink);background:#fff}
+.opt.sel{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.opt .dot{width:20px;height:20px;border-radius:50%;border:2px solid #c9c5d8;flex:none;display:grid;place-items:center}
+.opt.sel .dot{border-color:var(--ink)}.opt.sel .dot::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--ink)}
+.opt b{display:block;font-size:15px}
+.opt small{color:var(--mute);font-weight:600;font-size:12.5px}
+.opt .badge{margin-left:auto;font-size:12px;font-weight:800;color:var(--ok);background:#ddf6ea;border-radius:8px;padding:4px 8px;white-space:nowrap}
+.opt .ext{margin-left:auto;width:18px;height:18px;color:var(--mute)}
+.err{color:#d43a5f;font-size:14px;font-weight:600;min-height:0;margin:4px 2px 10px}
+.err:empty{display:none}
+.seals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.seals div{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;font-size:12px;font-weight:700;color:var(--soft);line-height:1.25}
+.seals svg{width:22px;height:22px;color:var(--ink)}
+.by{text-align:center;font-size:12px;color:var(--mute);margin-top:14px}
+.demo{background:#fff6d9;border:1px solid #f4dd8c;color:#6b5512;border-radius:12px;padding:10px 12px;font-size:13.5px;font-weight:600;margin-bottom:12px}
+/* pix */
+.pixtop{text-align:center;padding:4px 6px 2px}
+.pixtop h3{font-size:22px}
+.pixtop p{color:var(--soft);font-size:15px;margin-top:6px}
+.qrbox{background:#fff;border-radius:20px;box-shadow:0 0 0 1px var(--line);padding:22px;margin:16px 0 12px;text-align:center}
+.qr{width:min(250px,68vw);aspect-ratio:1;margin:0 auto;display:grid;place-items:center}
 .qr svg{width:100%;height:100%}
-.code{font-size:12px;word-break:break-all;background:var(--bg);border:1px dashed var(--line);border-radius:12px;padding:10px;max-height:72px;overflow:hidden;color:var(--soft);margin-bottom:12px}
-.wait{display:flex;gap:10px;align-items:center;justify-content:center;color:var(--soft);font-size:15px;margin:16px 0 6px}
-.dot{width:10px;height:10px;border-radius:50%;background:#7cc9a3;animation:pulse 1.6s infinite}
-@keyframes pulse{50%{opacity:.3}}
-.alt{display:block;text-align:center;margin-top:16px;color:var(--soft);font-size:15px}
-.alt a{color:var(--ink);font-weight:800}
-.demo{background:#fff4d6;border-radius:12px;padding:10px 12px;font-size:14px;margin-bottom:14px}
-.ok{text-align:center;padding:10px 0}
-.ok .big{width:84px;height:84px;margin:0 auto 14px;border-radius:50%;background:#cdeedd;display:grid;place-items:center;font-size:40px;color:#1f7a52}
-.sec{display:flex;gap:8px;justify-content:center;font-size:13px;color:var(--soft);margin-top:14px}
+.qamt{margin-top:14px;font-size:14px;color:var(--soft);font-weight:600}
+.qamt b{display:block;font-size:30px;color:var(--ink);letter-spacing:-.02em}
+.copy{margin-top:10px}
+.code{margin-top:12px;font-size:12px;color:var(--mute);word-break:break-all;background:#f7f6fb;border-radius:10px;padding:10px;max-height:58px;overflow:hidden;text-align:left;font-family:ui-monospace,Menlo,monospace}
+.stat{display:flex;align-items:center;gap:12px;background:#fff8e6;border:1px solid #f6e2a6;border-radius:14px;padding:13px 14px;font-weight:700;font-size:14.5px;color:#7a5b00}
+.spin{width:20px;height:20px;border-radius:50%;border:3px solid #f2d27a;border-top-color:#b98700;animation:sp 1s linear infinite;flex:none}
+@keyframes sp{to{transform:rotate(360deg)}}
+.how2{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:10px}
+.how2 li{display:flex;gap:12px;font-size:14.5px;color:var(--soft);font-weight:600}
+.how2 li i{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--lilac);color:var(--ink);font-style:normal;font-size:12.5px;font-weight:800;flex:none}
+.ghost{display:block;width:100%;margin-top:10px;min-height:48px;border-radius:14px;border:1.5px solid var(--line);background:#fff;font:700 15px "Plus Jakarta Sans",sans-serif;color:var(--ink);cursor:pointer}
+/* sucesso */
+.okv{text-align:center;padding:14px 6px 6px}
+.okv .big{width:84px;height:84px;margin:0 auto 18px;border-radius:50%;background:var(--ok);display:grid;place-items:center;color:#fff;box-shadow:0 0 0 10px #14a36b22}
+.okv .big svg{width:40px;height:40px}
+.okv h3{font-size:24px}
+.okv p{color:var(--soft);margin-top:8px}
+.okv .btn{margin-top:20px}
 [hidden]{display:none!important}
 
-@media(max-width:860px){
-  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:8px}
-  .fan{order:-1;height:min(400px,92vw);max-width:380px}
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-  .ba{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-  .ba>div:last-child{grid-column:1/-1}
-  .steps ol,.bon{grid-template-columns:minmax(0,1fr)}
+@media(max-width:900px){
+  section{padding:64px 0}
+  .hero{padding:26px 0 56px}
+  .hero .w{grid-template-columns:minmax(0,1fr);gap:8px}
+  .hero .shot{order:2;margin:6px -6px 10px}
+  .hero .txt{display:contents}
+  .hero .t-a{order:1}.hero .t-b{order:3}
+  .how .grid,.box{grid-template-columns:minmax(0,1fr)}
+  .box .l{padding:26px 26px 6px}
+  .box .r{padding:26px}
+  .nums .w{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}
+  .who,.cat{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bon{grid-template-columns:minmax(0,1fr)}
+  .card{flex-basis:62%}
   .dock{display:flex}
-  section{padding:52px 0}
+  nav .btn{display:none}
 }
-@media(max-width:560px){
-  .row{grid-template-columns:minmax(0,1fr) 2.6em;row-gap:6px}
-  .row .bar{grid-column:1/-1;grid-row:2}
-  .bon article{grid-template-columns:minmax(0,110px) minmax(0,1fr)}
-  .guar .wrap{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}
+@media(max-width:600px){
+  body{font-size:16px}
+  .ck.on{align-items:stretch}
+  .pane{max-width:none;max-height:none;height:100%;border-radius:0}
+  .who{grid-template-columns:minmax(0,1fr)}
+  .bon article{grid-template-columns:minmax(0,100px) minmax(0,1fr);padding:20px;gap:18px}
+  .guar .w{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}
+  .tag{font-size:12.5px;padding:8px 11px}
+  .tag.t1{left:0;bottom:6%}
+  .buy-wrap .btn{width:100%}
+  .trust{gap:8px 16px}
+  .amt b{font-size:52px}
 }
 </style>
 </head>
 <body>
-<header><div class="wrap"><a class="logo" href="#topo">Kit Capa <span>Fácil</span></a><a class="mini" href="#preco">Ver o preço</a></div></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".15"/><path d="M7.5 12.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-tick" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10.5V8a4 4 0 018 0v2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6L12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4.5 7l7.5 6 7.5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6L13 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4.5 20.5c1.2-3.8 4-5.5 7.5-5.5s6.3 1.7 7.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 18h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-id" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8.5" cy="11" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6 15.5c.6-1.2 1.5-1.8 2.5-1.8s1.9.6 2.5 1.8M14 10h4M14 13.5h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M7 15h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-pix" viewBox="0 0 24 24"><path d="M12 3.2l3.3 3.3-3.3 3.3-3.3-3.3L12 3.2zM12 14.2l3.3 3.3-3.3 3.3-3.3-3.3 3.3-3.3zM3.2 12l3.3-3.3 3.3 3.3-3.3 3.3L3.2 12zM14.2 12l3.3-3.3 3.3 3.3-3.3 3.3-3.3-3.3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 8.5V6a2.5 2.5 0 00-2.5-2.5H6A2.5 2.5 0 003.5 6v7A2.5 2.5 0 006 15.5h2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v15H6.5A2.5 2.5 0 004 20.5v-15zM4 20.5A2.5 2.5 0 006.5 23H20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" transform="translate(0 -1)"/></symbol>
+  <symbol id="i-printer" viewBox="0 0 24 24"><path d="M7 9V3.5h10V9M7 17.5H4.5v-7A1.5 1.5 0 016 9h12a1.5 1.5 0 011.5 1.5v7H17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><rect x="7" y="14" width="10" height="6.5" rx="1" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0112 7.3a4.3 4.3 0 017.5 2.5C19.5 15.4 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="8.5" width="17" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 12.5v8h14v-8M12 8.5v12M12 8.5S10.5 4 8 4.5 7 8.5 12 8.5zm0 0s1.5-4.5 4-4 1 4-4 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20l1-4.5L15.5 5a2.1 2.1 0 013 3L8 18.5 4 20zM13.5 7l3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+</svg>
 
-<section class="hero" id="topo"><div class="wrap">
-  <div>
-    <h1>Capas de caderno lindas, prontas em minutos</h1>
-    <p class="lead">314 capas para imprimir em casa com o nome do seu filho. Você digita o nome no próprio PDF, imprime e encapa.</p>
-    <ul class="ticks">
-      <li>Bichinhos, aesthetic, adolescentes e capas por matéria</li>
-      <li>Sem Canva e sem programa: o nome vai direto no PDF</li>
-      <li>De bônus, etiquetas escolares e horário de aulas</li>
-    </ul>
-    <button class="btn buy" type="button">Quero o kit por <span class="pr"></span></button>
-    <p class="note lock">Pagamento por Pix aqui mesmo na página. O acesso chega no seu e-mail.</p>
+<div class="top">Volta às aulas 2027 · <b>acesso na hora</b>, direto no seu e-mail</div>
+<nav><div class="w"><a class="logo" href="#topo"><span><svg><use href="#i-pencil"/></svg></span>Kit Capa Fácil</a><button class="btn buy" type="button">Quero o kit · <span class="pr"></span></button></div></nav>
+
+<header class="hero" id="topo"><div class="w">
+  <div class="txt">
+    <div class="t-a">
+      <span class="kicker"><i></i>Kit digital para imprimir em casa</span>
+      <h1>Os cadernos com o <span class="mark">nome do seu filho</span>, prontos ainda hoje</h1>
+    </div>
+    <div class="t-b">
+      <p class="lead">314 capas lindas para você digitar o nome no próprio PDF, imprimir e encapar. Sem Canva, sem programa e sem gastar com capa personalizada.</p>
+      <ul class="ticks">
+        <li><svg><use href="#i-check"/></svg>Bichinhos, aesthetic, gamer e capas por matéria</li>
+        <li><svg><use href="#i-check"/></svg>Do maternal ao ensino médio</li>
+        <li><svg><use href="#i-check"/></svg>Etiquetas e horário de aulas de bônus</li>
+      </ul>
+      <div class="buy-wrap">
+        <button class="btn buy" type="button">Quero o Kit Capa Fácil<svg><use href="#i-arrow"/></svg></button>
+        <div class="price-inline"><b class="pr"></b><small>pagamento único · Pix ou cartão</small></div>
+      </div>
+      <div class="trust">
+        <span><svg><use href="#i-shield"/></svg>Garantia de 7 dias</span>
+        <span><svg><use href="#i-mail"/></svg>Chega no e-mail</span>
+        <span><svg><use href="#i-lock"/></svg>Compra segura</span>
+      </div>
+    </div>
   </div>
-  <div class="fan" aria-hidden="true">
-    <img src="img/f76.webp" alt="" width="560" height="792">
-    <img src="img/f247.webp" alt="" width="560" height="792">
-    <img src="img/f6.webp" alt="" width="560" height="792">
+  <div class="shot">
+    <img src="img/hero.webp" alt="Três cadernos encapados com as capas do kit, com os nomes Laura, Maria Clara e Pedro, e uma folha de etiquetas" width="1200" height="910" fetchpriority="high">
+    <div class="tag t1"><em><svg><use href="#i-tick"/></svg></em>Nome digitado no PDF</div>
+    <div class="tag t2"><em><svg><use href="#i-tick"/></svg></em>Folha A4</div>
+  </div>
+</div></header>
+
+<div class="nums"><div class="w">
+  <div><b>314</b><span>capas prontas</span></div>
+  <div><b>63</b><span>personagens originais</span></div>
+  <div><b>20</b><span>matérias</span></div>
+  <div><b>4</b><span>estilos por matéria</span></div>
+</div></div>
+
+<section id="capas"><div class="w">
+  <div class="head">
+    <h2>Veja um pouco do que você vai receber</h2>
+    <p class="lead">Capas reais do kit, com nomes de exemplo. Escolha o estilo que tem a cara do seu filho.</p>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Estilos de capa" id="tabs"></div>
+  <div class="rail" id="rail" aria-live="polite"></div>
+  <div class="railnav">
+    <p class="fine">Arraste para o lado para ver mais</p>
+    <div class="arrows"><button type="button" id="prev" aria-label="Capas anteriores"><svg><use href="#i-left"/></svg></button><button type="button" id="next" aria-label="Próximas capas"><svg><use href="#i-right"/></svg></button></div>
   </div>
 </div></section>
 
-<section class="gal" id="capas"><div class="wrap">
-  <h2>Veja um pouco do que você vai receber</h2>
-  <p class="lead">Estas são capas reais do kit, já com nomes de exemplo. Cada uma sai em folha A4, pronta para imprimir.</p>
-  <div class="chips" role="group" aria-label="Filtrar capas"></div>
-  <div class="grid" id="grid"></div>
+<section class="how" id="como"><div class="w"><div class="grid">
+  <div>
+    <div class="ba">
+      <div><img src="img/blank21.webp" alt="Capa do robô com os campos vazios" width="640" height="906" loading="lazy"><small>Como vem</small></div>
+      <div class="arrow"><svg><use href="#i-arrow"/></svg></div>
+      <div><img src="img/f21.webp" alt="A mesma capa com o nome Theo, Ciências e 1º ano A" width="640" height="906" loading="lazy"><small>Depois de digitar</small></div>
+    </div>
+  </div>
+  <div>
+    <h2>É só digitar o nome e imprimir</h2>
+    <ol class="steps">
+      <li><b>1</b><div><h3>Receba no e-mail</h3><p>Assim que o pagamento é aprovado, o link para baixar o kit chega no seu e-mail.</p></div></li>
+      <li><b>2</b><div><h3>Digite o nome</h3><p>Abra o PDF no celular ou no computador e escreva o nome, a matéria e a turma. O texto já fica centralizado.</p></div></li>
+      <li><b>3</b><div><h3>Imprima e encape</h3><p>Imprima em folha A4, em casa ou na papelaria, e encape com plástico transparente.</p></div></li>
+    </ol>
+  </div>
+</div></div></section>
 
-  <div class="ba">
-    <div><img src="img/blank21.webp" alt="Capa do robô com os campos em branco" width="560" height="792" loading="lazy"><small>Como vem</small></div>
-    <div><img src="img/f21.webp" alt="A mesma capa com o nome Theo, a matéria Ciências e a turma preenchidos" width="560" height="792" loading="lazy"><small>Depois de digitar</small></div>
-    <div>
-      <h3>Você só digita o nome</h3>
-      <p>Cada capa tem campos de nome, matéria e turma. Você toca no campo, escreve, e o texto já fica centralizado e bonito. Dá para imprimir a mesma capa com nomes diferentes para cada filho.</p>
-      <button class="btn buy" type="button">Quero as capas</button>
+<section id="todas"><div class="w">
+  <div class="head">
+    <h2>As 314 capas, uma por uma</h2>
+    <p class="lead">O kit tem um catálogo em miniatura de cada coleção. Toque para ver maior.</p>
+  </div>
+  <div class="cat" id="cat"></div>
+</div></section>
+
+<section class="bonus" id="bonus"><div class="w">
+  <div class="head"><h2>E ainda vem de presente</h2></div>
+  <div class="bon">
+    <article><img src="img/etq.webp" alt="Folha de etiquetas com o nome Maria Clara" width="640" height="906" loading="lazy"><div><span class="free">Bônus 1 · incluso</span><h3>Etiquetas escolares</h3><p>12 folhas com 14 etiquetas cada, nos bichinhos das capas. Você digita o nome uma vez e a folha inteira se preenche.</p></div></article>
+    <article><img src="img/hor.webp" alt="Horário de aulas com o nome Maria Clara" width="640" height="906" loading="lazy"><div><span class="free">Bônus 2 · incluso</span><h3>Horário de aulas</h3><p>3 modelos de horário semanal para preencher, colar na geladeira ou na primeira página do caderno.</p></div></article>
+  </div>
+</div></section>
+
+<section id="para"><div class="w">
+  <div class="head"><h2>Feito para quem quer resolver isso rápido</h2></div>
+  <div class="who">
+    <div><svg><use href="#i-heart"/></svg><h3>Mães e pais</h3><p>Que querem cadernos com o nome do filho sem pagar caro por capa personalizada.</p></div>
+    <div><svg><use href="#i-book"/></svg><h3>Crianças e adolescentes</h3><p>Tem capa fofa para os pequenos e capa gamer, neon e aesthetic para os maiores.</p></div>
+    <div><svg><use href="#i-printer"/></svg><h3>Quem imprime em casa</h3><p>Ou leva o PDF numa papelaria. Serve para quantos cadernos e filhos você tiver.</p></div>
+  </div>
+</div></section>
+
+<section class="offer" id="preco"><div class="w">
+  <div class="head center" style="text-align:center"><h2>Tudo o que vem no Kit Capa Fácil</h2></div>
+  <div class="box">
+    <div class="l"><img src="img/nb-mat.webp" alt="Caderno com a capa de Matemática e o nome Pedro" width="690" height="858" loading="lazy"></div>
+    <div class="r">
+      <ul>
+        <li><svg><use href="#i-check"/></svg><div>314 capas com nome editável<small>bichinhos, nome em destaque, colorir, aesthetic e adolescentes</small></div></li>
+        <li><svg><use href="#i-check"/></svg><div>80 capas por matéria<small>20 matérias em 4 estilos</small></div></li>
+        <li><svg><use href="#i-check"/></svg><div>Bônus: 12 folhas de etiquetas</div></li>
+        <li><svg><use href="#i-check"/></svg><div>Bônus: 3 horários de aulas</div></li>
+        <li><svg><use href="#i-check"/></svg><div>Imprima quantas vezes quiser</div></li>
+      </ul>
+      <div class="amt"><b class="pr"></b><span>à vista</span></div>
+      <p class="per">Pagamento único. Dá menos de 5 centavos por capa.</p>
+      <button class="btn full buy" type="button">Quero o kit agora<svg><use href="#i-arrow"/></svg></button>
+      <div class="pays"><span><svg><use href="#i-pix"/></svg>Pix na hora</span><span><svg><use href="#i-card"/></svg>Cartão</span><span><svg><use href="#i-mail"/></svg>Acesso por e-mail</span></div>
     </div>
   </div>
 </div></section>
 
-<section class="steps" id="como"><div class="wrap">
-  <h2>Como funciona</h2>
-  <ol>
-    <li><h3>Pague e receba</h3><p>Pague o Pix aqui na página. O acesso ao kit chega no seu e-mail assim que o pagamento é confirmado.</p></li>
-    <li><h3>Digite o nome</h3><p>Abra o PDF no computador ou no celular e escreva o nome, a matéria e a turma nos campos da capa.</p></li>
-    <li><h3>Imprima e encape</h3><p>Imprima em folha A4, na sua impressora ou numa papelaria, e encape com plástico transparente.</p></li>
-  </ol>
-</div></section>
-
-<section id="kit"><div class="wrap">
-  <h2>O que vem no kit</h2>
-  <p class="lead">Capas para todas as idades, da educação infantil ao ensino médio.</p>
-  <div class="rows" id="rows"></div>
-  <div class="total"><strong>314</strong><span>capas de caderno, todas com nome editável</span></div>
-  <p class="extras">As capas por matéria vêm em 20 matérias, cada uma em 4 estilos: colorida, com bichinho, delicada e neon. Todos os personagens são desenhos originais do kit.</p>
-</div></section>
-
-<section class="bonus" id="bonus"><div class="wrap">
-  <h2>Bônus que vêm junto</h2>
-  <div class="bon">
-    <article><img src="img/etq.webp" alt="Folha de etiquetas escolares com o nome Maria Clara" width="560" height="792" loading="lazy"><div><span class="tag">Bônus 1</span><h3>Etiquetas escolares</h3><p>12 folhas com 14 etiquetas cada, nos mesmos bichinhos das capas. Você digita o nome uma vez e a folha inteira se preenche.</p></div></article>
-    <article><img src="img/hor.webp" alt="Horário de aulas com o nome Maria Clara" width="560" height="792" loading="lazy"><div><span class="tag">Bônus 2</span><h3>Horário de aulas</h3><p>3 modelos de horário semanal para preencher e colar na geladeira ou dentro do caderno.</p></div></article>
-  </div>
-</div></section>
-
-<section class="price" id="preco"><div class="wrap">
-  <h2>Tudo isso por um valor pequeno</h2>
-  <div class="pbox">
-    <ul>
-      <li>314 capas de caderno com nome editável</li>
-      <li>80 capas por matéria em 4 estilos</li>
-      <li>12 folhas de etiquetas escolares</li>
-      <li>3 modelos de horário de aulas</li>
-      <li>Imprima quantas vezes quiser</li>
-    </ul>
-    <div class="amount"><small>R$</small><span id="amt"></span></div>
-    <p class="per">Pagamento único. Dá menos de 5 centavos por capa.</p>
-    <button class="btn wide buy" type="button">Quero o kit agora</button>
-    <div class="pay"><span>Pix na hora</span><span>·</span><span>Cartão também</span><span>·</span><span>Acesso por e-mail</span></div>
-  </div>
-</div></section>
-
-<section class="guar"><div class="wrap">
+<section class="guar"><div class="w">
   <div class="seal"><div><b>7</b>dias de<br>garantia</div></div>
-  <div>
-    <h2>Se não gostar, devolvemos seu dinheiro</h2>
-    <p>Você tem 7 dias para olhar todas as capas com calma. Se achar que o kit não é para você, é só pedir o reembolso, sem precisar explicar nada.</p>
-  </div>
+  <div><h2>Não gostou? Seu dinheiro volta</h2><p>Você tem 7 dias para olhar todas as capas com calma. Se achar que o kit não é para você, peça o reembolso e devolvemos o valor, sem precisar explicar nada.</p></div>
 </div></section>
 
-<section class="faq" id="duvidas"><div class="wrap">
-  <h2>Perguntas frequentes</h2>
+<section class="faq" id="duvidas"><div class="w">
+  <div class="head"><h2>Perguntas frequentes</h2></div>
   <div id="faq"></div>
 </div></section>
 
-<section class="end"><div class="wrap">
+<section class="final"><div class="w">
   <h2>Cadernos prontos antes da volta às aulas</h2>
-  <p class="lead" style="margin:0 auto 24px">Uma tarde tranquila, uma impressora e os cadernos ficam com a cara do seu filho.</p>
-  <button class="btn buy" type="button">Quero o kit por <span class="pr"></span></button>
+  <div class="shot"><img src="img/nb-gamer.webp" alt="Caderno com capa gamer e o nome Gabriel" width="693" height="857" loading="lazy" style="max-width:340px;margin:0 auto"></div>
+  <button class="btn buy" type="button">Quero o Kit Capa Fácil · <span class="pr"></span></button>
+  <p class="fine" style="margin-top:14px">Garantia de 7 dias · Acesso na hora no seu e-mail</p>
 </div></section>
 
-<footer><div class="wrap">Kit Capa Fácil · Produto digital, nenhum item físico é enviado.</div></footer>
+<footer><div class="w">Kit Capa Fácil · Produto digital. Nenhum item físico é enviado.<br>Os personagens são desenhos originais do kit.</div></footer>
 
-<div class="dock" id="dock"><div><b class="pr"></b><br>314 capas + bônus</div><button class="btn buy" type="button">Quero o kit</button></div>
+<div class="dock" id="dock"><div><b class="pr"></b><small>314 capas + bônus</small></div><button class="btn buy" type="button">Quero o kit</button></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Catálogo ampliado"><button type="button" id="lbx" aria-label="Fechar">×</button><img id="lbi" alt=""></div>
 
-<!-- checkout na própria página -->
-<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="ckt">
-  <div class="sheet">
-    <div class="sh"><h3 id="ckt" style="margin:0">Finalizar pedido</h3><button class="x" id="close" type="button" aria-label="Fechar">×</button></div>
-    <div class="sum"><img src="img/f6.webp" alt="" width="560" height="792"><div>Kit Capa Fácil<br><small>314 capas + etiquetas + horários</small></div><strong class="pr"></strong></div>
-    
-    <form id="s1" novalidate>
-      <label for="nm">Seu nome</label><input id="nm" name="name" autocomplete="name" required>
-      <label for="em">E-mail para receber o kit</label><input id="em" name="email" type="email" inputmode="email" autocomplete="email" required>
-      <label for="ph">WhatsApp</label><input id="ph" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 98765-4321" required>
-      <label for="cpf">CPF</label><input id="cpf" name="cpf" inputmode="numeric" placeholder="000.000.000-00" required>
-      <p class="hint">O CPF é pedido pelo banco para gerar o Pix.</p>
-      <p class="err" id="e1" role="alert"></p>
-      <button class="btn wide" id="go" type="submit">Gerar Pix de <span class="pr"></span></button>
-      <p class="sec">Pagamento seguro processado pela Cakto</p>
-    </form>
-    <div id="s2" hidden>
-      <p style="text-align:center;margin:0 0 4px;font-weight:700">Abra o app do seu banco e pague com o QR Code</p>
-      <div class="qr" id="qr"></div>
-      <div class="code" id="code"></div>
-      <button class="btn wide" id="copy" type="button">Copiar código Pix</button>
-      <div class="wait"><span class="dot"></span>Esperando o pagamento. Pode pagar com calma.</div>
-      <p class="hint" style="text-align:center">Esta tela atualiza sozinha quando o Pix for pago.</p>
-      
+<!-- ===== checkout ===== -->
+<div class="ck" id="ck" role="dialog" aria-modal="true" aria-labelledby="cktitle">
+  <div class="pane">
+    <div class="ckh">
+      <span class="logo" id="cktitle"><span><svg><use href="#i-pencil"/></svg></span>Kit Capa Fácil</span>
+      <span class="secure"><svg><use href="#i-lock"/></svg>Pagamento seguro</span>
+      <button class="x" id="ckx" type="button" aria-label="Fechar"><svg><use href="#i-x"/></svg></button>
     </div>
-    <div id="s3" class="ok" hidden>
-      <div class="big">✓</div>
-      <h3>Pagamento confirmado</h3>
-      <p>O acesso ao Kit Capa Fácil foi enviado para <b id="mail"></b>. Se não aparecer em alguns minutos, olhe também a caixa de spam ou promoções.</p>
+    <div class="ckb">
+      <div class="prog" id="prog"><span class="on" id="p1"><i>1</i>Seus dados</span><hr><span id="p2"><i>2</i>Pagamento</span></div>
+      <div class="demo" id="demo" hidden>Prévia para revisão: nenhum Pix de verdade é gerado e nada é cobrado.</div>
+
+      <div class="blk prod"><img src="img/f6.webp" alt="" width="640" height="906"><div><b>Kit Capa Fácil: 314 capas + bônus</b><small><svg><use href="#i-bolt"/></svg>Acesso imediato no e-mail</small></div><div class="val pr"></div></div>
+
+      <form id="s1" novalidate>
+        <div class="blk">
+          <h4>Seus dados</h4>
+          <div class="fld"><label for="nm">Nome completo</label><input id="nm" autocomplete="name" placeholder="Maria Souza"><svg><use href="#i-user"/></svg></div>
+          <div class="fld"><label for="em">E-mail para receber o kit</label><input id="em" type="email" inputmode="email" autocomplete="email" placeholder="voce@email.com"><svg><use href="#i-mail"/></svg></div>
+          <div class="row2">
+            <div class="fld"><label for="ph">Celular</label><input id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 98765-4321"><svg><use href="#i-phone"/></svg></div>
+            <div class="fld"><label for="cpf">CPF</label><input id="cpf" inputmode="numeric" placeholder="000.000.000-00"><svg><use href="#i-id"/></svg></div>
+          </div>
+        </div>
+        <div class="blk">
+          <h4>Forma de pagamento</h4>
+          <div class="meth">
+            <div class="opt sel" role="radio" aria-checked="true" tabindex="0"><span class="dot"></span><svg class="ic"><use href="#i-pix"/></svg><div><b>Pix</b><small>Aprovação na hora</small></div><span class="badge">Recomendado</span></div>
+            <a class="opt" id="card" href="#" target="_blank" rel="noopener"><span class="dot"></span><svg class="ic"><use href="#i-card"/></svg><div><b>Cartão de crédito</b><small>Abre o checkout seguro da Kiwify</small></div><svg class="ext"><use href="#i-ext"/></svg></a>
+          </div>
+        </div>
+        <p class="err" id="e1" role="alert"></p>
+        <button class="btn full" id="go" type="submit"><svg><use href="#i-lock"/></svg><span id="golbl">Gerar Pix de <span class="pr"></span></span></button>
+        <div class="seals">
+          <div><svg><use href="#i-lock"/></svg>Compra 100% segura</div>
+          <div><svg><use href="#i-shield"/></svg>Dados protegidos</div>
+          <div><svg><use href="#i-check"/></svg>Garantia de 7 dias</div>
+        </div>
+        <p class="by">Pagamento processado pela Cakto</p>
+      </form>
+
+      <div id="s2" hidden>
+        <div class="pixtop"><h3>Seu Pix está pronto</h3><p>Pague no app do seu banco para liberar o kit.</p></div>
+        <div class="qrbox">
+          <div class="qr" id="qr"></div>
+          <div class="qamt">Valor<b class="pr"></b></div>
+          <button class="btn full copy" id="copy" type="button"><svg><use href="#i-copy"/></svg><span>Copiar código Pix</span></button>
+          <div class="code" id="code"></div>
+        </div>
+        <div class="stat" id="stat"><span class="spin"></span><div>Aguardando pagamento<br><small style="font-weight:600">A tela muda sozinha quando o Pix for pago.</small></div></div>
+        <div class="blk" style="margin-top:12px">
+          <h4>Como pagar</h4>
+          <ol class="how2">
+            <li><i>1</i>Abra o app do seu banco e entre na área Pix.</li>
+            <li><i>2</i>Escolha ler QR Code ou Pix copia e cola.</li>
+            <li><i>3</i>Confira o valor e confirme. O código vale por 1 hora.</li>
+          </ol>
+        </div>
+        <button class="ghost" id="check" type="button">Já paguei</button>
+        <button class="ghost" id="sim" type="button" hidden>Simular pagamento aprovado (só na prévia)</button>
+      </div>
+
+      <div id="s3" class="okv" hidden>
+        <div class="big"><svg><use href="#i-tick"/></svg></div>
+        <h3>Pagamento aprovado!</h3>
+        <p>Enviamos o acesso para <b id="mail"></b>. Se não aparecer em alguns minutos, olhe o spam ou a aba promoções.</p>
+        <a class="btn full" id="dl" href="#" hidden>Baixar meu kit agora<svg><use href="#i-arrow"/></svg></a>
+      </div>
     </div>
-    <p class="alt" id="altw">Prefere cartão de crédito? <a id="card" href="#">Pagar com cartão</a></p>
   </div>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
 <script>
 {
-const CONFIG = {
-  price: 12.90,            // mesmo preço do produto no checkout
-  api: "/api",            // "/api" no site no ar; null = prévia sem cobrança
-  cardUrl: "https://pay.kiwify.com.br/N0rlZnC",     // checkout de cartão (abre em outra aba)
-  pixelId: ""              // ID do Pixel da Meta, ex.: "1234567890"
+const LIVE_HOST="kit-capa-facil.vercel.app";
+const DEMO=location.hostname!==LIVE_HOST;
+const CONFIG={
+  price:12.90,
+  api:DEMO?null:"/api",
+  cardUrl:"https://pay.kiwify.com.br/N0rlZnC",
+  pixelId:""
 };
-const brl = v => v.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
+const $=id=>document.getElementById(id);
+const brl=v=>v.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
 document.querySelectorAll(".pr").forEach(e=>e.textContent="R$ "+brl(CONFIG.price));
-document.getElementById("amt").textContent=brl(CONFIG.price);
-document.getElementById("card").href=CONFIG.cardUrl;
-document.getElementById("card").target="_blank";
-document.getElementById("card").rel="noopener";
+if(DEMO){$("demo").hidden=false;$("sim").hidden=false}
 
 /* galeria */
-const CAPAS=[
- ["f6","Bichinhos","Gatinho"],["f11","Bichinhos","Unicórnio"],["f13","Bichinhos","Foguete"],["f55","Bichinhos","Astronauta"],
- ["f71","Nome em destaque","Gatinha com laço"],["f76","Nome em destaque","Unicórnio"],["f104","Nome em destaque","Tubarão"],
- ["f139","Para colorir","Unicórnio para pintar"],
- ["f186","Aesthetic","Noite estrelada"],["f195","Aesthetic","Bolinhas"],["f204","Aesthetic","Delicada"],
- ["f218","Adolescentes","Player 1"],["f232","Adolescentes","Pôr do sol"],["f240","Adolescentes","Lua"],
- ["f247","Matérias","Português colorida"],["f268","Matérias","Matemática com bichinho"],["f290","Matérias","História delicada"],["f312","Matérias","Inglês neon"]
-];
-const cats=["Todas",...new Set(CAPAS.map(c=>c[1]))];
-const chips=document.querySelector(".chips"),grid=document.getElementById("grid");
-chips.innerHTML=cats.map((c,i)=>`<button type="button" aria-pressed="${i===0}">${c}</button>`).join("");
-const draw=cat=>{grid.innerHTML=CAPAS.filter(c=>cat==="Todas"||c[1]===cat).map(c=>`<figure><img src="img/${c[0]}.webp" alt="Capa ${c[2]}" width="560" height="792" loading="lazy"><figcaption>${c[1]} · ${c[2]}</figcaption></figure>`).join("")};
-draw("Todas");
-chips.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;chips.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw(b.textContent)});
+const CAPAS={
+ "Bichinhos":[["f6","Gatinho"],["f11","Unicórnio"],["f13","Foguete"],["f55","Astronauta"],["f139","Para colorir"]],
+ "Nome em destaque":[["f71","Gatinha"],["f76","Unicórnio"],["f104","Tubarão"]],
+ "Matérias":[["f247","Português"],["f268","Matemática"],["f290","História delicada"],["f312","Inglês neon"]],
+ "Aesthetic":[["f186","Noite estrelada"],["f195","Bolinhas"],["f204","Delicada"]],
+ "Adolescentes":[["f218","Player 1"],["f232","Pôr do sol"],["f240","Lua"]]
+};
+const tabs=$("tabs"),rail=$("rail"),names=Object.keys(CAPAS);
+tabs.innerHTML=names.map((n,i)=>`<button type="button" role="tab" aria-selected="${i===0}">${n}</button>`).join("");
+const draw=n=>{rail.innerHTML=CAPAS[n].map(c=>`<figure class="card"><img src="img/${c[0]}.webp" alt="Capa ${c[1]}" width="640" height="906" loading="lazy"><figcaption>${c[1]}</figcaption></figure>`).join("");rail.scrollTo({left:0})};
+draw(names[0]);
+tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;tabs.querySelectorAll("button").forEach(x=>x.setAttribute("aria-selected",x===b));draw(b.textContent)});
+const step=()=>rail.clientWidth*.8;
+$("prev").addEventListener("click",()=>rail.scrollBy({left:-step(),behavior:"smooth"}));
+$("next").addEventListener("click",()=>rail.scrollBy({left:step(),behavior:"smooth"}));
 
-/* o que vem */
-const ROWS=[["Bichinhos e personagens",63,"#f4a7bb"],["Nome em destaque",63,"#a9c8f2"],["Por matéria",80,"#f6c48a"],["Para colorir",42,"#c9c3d6"],["Aesthetic e delicadas",38,"#b9e0c9"],["Adolescentes",28,"#b3a6ee"]];
-document.getElementById("rows").innerHTML=ROWS.map(r=>`<div class="row"><b>${r[0]}</b><div class="bar"><i style="width:${r[1]/80*100}%;--c:${r[2]}"></i></div><span>${r[1]}</span></div>`).join("");
+/* catálogo */
+const CAT=[["cat4","Bichinhos e personagens","63 capas"],["cat69","Nome em destaque","63 capas"],["cat245","Por matéria","80 capas"],["cat134","Para colorir","42 capas"],["cat177","Aesthetic","38 capas"],["cat216","Adolescentes","28 capas"]];
+$("cat").innerHTML=CAT.map(c=>`<button type="button" data-src="img/${c[0]}.webp"><img src="img/${c[0]}.webp" alt="Catálogo ${c[1]}" width="720" height="1019" loading="lazy"><span>${c[1]} <small>· ${c[2]}</small></span></button>`).join("");
+const lb=$("lb");
+$("cat").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$("lbi").src=b.dataset.src;lb.classList.add("on")});
+$("lbx").addEventListener("click",()=>lb.classList.remove("on"));
+lb.addEventListener("click",e=>{if(e.target===lb)lb.classList.remove("on")});
 
 /* faq */
 const FAQ=[
- ["Preciso de Canva ou de algum programa?","Não. O nome é digitado direto no PDF. No computador, abre no navegador ou no Adobe Acrobat Reader. No celular, use o app gratuito Adobe Acrobat Reader para os campos funcionarem melhor."],
- ["Como recebo o kit?","Assim que o Pix é confirmado, o acesso chega no e-mail que você informou no pedido. É só baixar os arquivos."],
+ ["Preciso de Canva ou de algum programa?","Não. O nome é digitado direto no PDF. No computador abre no navegador ou no Adobe Acrobat Reader. No celular, use o app gratuito Adobe Acrobat Reader."],
+ ["Como recebo o kit?","Assim que o pagamento é aprovado, o link para baixar chega no e-mail que você informou. No Pix, a própria página também mostra o botão para baixar."],
  ["Posso imprimir quantas vezes quiser?","Sim. Imprima para todos os cadernos, para cada filho e de novo no ano que vem, para uso da sua família."],
- ["Que tamanho tem cada capa?","Folha A4, o tamanho comum de impressora. Serve para caderno universitário e para caderno pequeno, é só recortar a margem."],
- ["Tem personagens de desenho famoso?","Não. Todos os bichinhos e personagens foram desenhados para o kit, então você pode usar sem preocupação."],
+ ["Qual o tamanho das capas?","Folha A4, o tamanho comum de impressora. Serve para caderno universitário e, recortando a margem, para caderno pequeno."],
+ ["Tem personagem de desenho famoso?","Não. Todos os bichinhos e personagens foram desenhados para o kit, então você usa sem preocupação."],
  ["Que papel devo usar?","Sulfite comum já fica bonito. Papel fotográfico ou couché deixa as cores mais vivas. Depois é só encapar com plástico transparente."],
  ["E se eu não gostar?","Você tem 7 dias de garantia. Peça o reembolso e devolvemos o valor pago."]
 ];
-document.getElementById("faq").innerHTML=FAQ.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
+$("faq").innerHTML=FAQ.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
 
 /* barra fixa */
-const dock=document.getElementById("dock"),hero=document.querySelector(".hero");
-const io=new IntersectionObserver(es=>dock.classList.toggle("on",!es[0].isIntersecting));io.observe(hero);
+const io=new IntersectionObserver(es=>$("dock").classList.toggle("on",!es[0].isIntersecting));io.observe(document.querySelector(".hero"));
 
-/* pixel da Meta (só carrega com ID) */
+/* pixel */
 let fbq=()=>{};
-if(CONFIG.pixelId){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');window.fbq('init',CONFIG.pixelId);window.fbq('track','PageView');fbq=(...a)=>window.fbq(...a)}
+if(CONFIG.pixelId&&!DEMO){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');window.fbq('init',CONFIG.pixelId);window.fbq('track','PageView');fbq=(...a)=>window.fbq(...a)}
 const val={value:CONFIG.price,currency:"BRL",content_name:"Kit Capa Fácil"};
 
 /* utm */
 const qs=new URLSearchParams(location.search),utm={};
 ["utm_source","utm_medium","utm_campaign","utm_term","utm_content","sck"].forEach(k=>{if(qs.get(k))utm[k]=qs.get(k)});
-if(CONFIG.cardUrl&&Object.keys(utm).length){const u=new URL(CONFIG.cardUrl);Object.entries(utm).forEach(([k,v])=>u.searchParams.set(k,v));document.getElementById("card").href=u.toString()}
+const cu=new URL(CONFIG.cardUrl);Object.entries(utm).forEach(([k,v])=>cu.searchParams.set(k,v));$("card").href=cu.toString();
 
 /* checkout */
-const ov=document.getElementById("ov"),s1=document.getElementById("s1"),s2=document.getElementById("s2"),s3=document.getElementById("s3"),e1=document.getElementById("e1"),go=document.getElementById("go");
-let order=null,timer=null,opened=false;
-const show=n=>{s1.hidden=n!==1;s2.hidden=n!==2;s3.hidden=n!==3;document.getElementById("altw").hidden=n===3};
-const open=()=>{ov.classList.add("on");document.body.style.overflow="hidden";if(!opened){fbq("track","InitiateCheckout",val);opened=true}if(!order)setTimeout(()=>document.getElementById("nm").focus(),250)};
-const close=()=>{ov.classList.remove("on");document.body.style.overflow=""};
+const ck=$("ck");let order=null,timer=null,opened=false;
+const show=n=>{$("s1").hidden=n!==1;$("s2").hidden=n!==2;$("s3").hidden=n!==3;$("p1").className=n===1?"on":"done";$("p2").className=n===1?"":n===2?"on":"done";$("prog").hidden=n===3;ck.querySelector(".pane").scrollTop=0};
+const open=()=>{ck.classList.add("on");document.body.style.overflow="hidden";if(!opened){fbq("track","InitiateCheckout",val);opened=true}if(!order)setTimeout(()=>$("nm").focus({preventScroll:true}),260)};
+const close=()=>{ck.classList.remove("on");document.body.style.overflow=""};
 document.querySelectorAll(".buy").forEach(b=>b.addEventListener("click",open));
-document.getElementById("close").addEventListener("click",close);
-ov.addEventListener("click",e=>{if(e.target===ov)close()});
-addEventListener("keydown",e=>{if(e.key==="Escape")close()});
+$("ckx").addEventListener("click",close);
+ck.addEventListener("click",e=>{if(e.target===ck)close()});
+addEventListener("keydown",e=>{if(e.key==="Escape"){close();lb.classList.remove("on")}});
 
 const only=s=>s.replace(/\D/g,"");
-const mask=(el,f)=>el.addEventListener("input",()=>{el.value=f(only(el.value))});
-mask(document.getElementById("cpf"),d=>{d=d.slice(0,11);return d.replace(/(\d{3})(\d)/,"$1.$2").replace(/(\d{3})\.(\d{3})(\d)/,"$1.$2.$3").replace(/(\d{3})\.(\d{3})\.(\d{3})(\d)/,"$1.$2.$3-$4")});
-mask(document.getElementById("ph"),d=>{d=d.slice(0,11);if(d.length<3)return d;return "("+d.slice(0,2)+") "+(d.length>7?d.slice(2,d.length-4)+"-"+d.slice(-4):d.slice(2))});
-const cpfOk=c=>{if(c.length!==11||/^(\d)\1+$/.test(c))return false;const dv=n=>{let s=0;for(let i=0;i<n;i++)s+=+c[i]*(n+1-i);const r=s*10%11%10;return r};return dv(9)==+c[9]&&dv(10)==+c[10]};
-
+const mask=(el,f)=>el.addEventListener("input",()=>{el.value=f(only(el.value));el.classList.remove("bad")});
+mask($("cpf"),d=>{d=d.slice(0,11);return d.replace(/(\d{3})(\d)/,"$1.$2").replace(/(\d{3})\.(\d{3})(\d)/,"$1.$2.$3").replace(/(\d{3})\.(\d{3})\.(\d{3})(\d)/,"$1.$2.$3-$4")});
+mask($("ph"),d=>{d=d.slice(0,11);if(d.length<3)return d;return "("+d.slice(0,2)+") "+(d.length>7?d.slice(2,d.length-4)+"-"+d.slice(-4):d.slice(2))});
+["nm","em"].forEach(i=>$(i).addEventListener("input",()=>$(i).classList.remove("bad")));
+const cpfOk=c=>{if(c.length!==11||/^(\d)\1+$/.test(c))return false;const dv=n=>{let s=0;for(let i=0;i<n;i++)s+=+c[i]*(n+1-i);return s*10%11%10};return dv(9)==+c[9]&&dv(10)==+c[10]};
 const fp=(()=>{try{let v=localStorage.getItem("kcf_fp");if(!v){v="fp_"+(crypto.randomUUID?crypto.randomUUID():Date.now()+"_"+Math.random());localStorage.setItem("kcf_fp",v)}return v}catch(e){return "fp_"+Date.now()}})();
+const drawQR=t=>{const q=qrcode(0,"M");q.addData(t);q.make();$("qr").innerHTML=q.createSvgTag({cellSize:4,margin:0,scalable:true});$("code").textContent=t};
+const paid=link=>{clearInterval(timer);show(3);if(link){$("dl").href=link;$("dl").hidden=false}try{const k="kcf_paid_"+order.id;if(!localStorage.getItem(k)){fbq("track","Purchase",val);localStorage.setItem(k,"1")}}catch(e){fbq("track","Purchase",val)}};
+const poll=async()=>{if(!CONFIG.api||!order)return;try{const r=await fetch(CONFIG.api+"/status?id="+encodeURIComponent(order.id),{cache:"no-store"});const j=await r.json();if(j.status==="paid")paid(j.download)}catch(e){}};
+const fail=(id,msg)=>{$(id).classList.add("bad");$(id).focus();$("e1").textContent=msg};
 
-const drawQR=txt=>{const q=qrcode(0,"M");q.addData(txt);q.make();document.getElementById("qr").innerHTML=q.createSvgTag({cellSize:4,margin:0,scalable:true});document.getElementById("code").textContent=txt};
-
-const paid=()=>{clearInterval(timer);show(3);try{const k="kcf_paid_"+order.id;if(!localStorage.getItem(k)){fbq("track","Purchase",val);localStorage.setItem(k,"1")}}catch(e){fbq("track","Purchase",val)}};
-
-s1.addEventListener("submit",async e=>{
-  e.preventDefault();e1.textContent="";
-  const g=i=>document.getElementById(i).value;const d={name:g("nm").trim(),email:g("em").trim(),phone:only(g("ph")),cpf:only(g("cpf"))};
-  if(d.name.length<3)return e1.textContent="Escreva seu nome completo.";
-  if(!/^\S+@\S+\.\S+$/.test(d.email))return e1.textContent="Confira o e-mail, é para ele que o kit vai.";
-  if(d.phone.length<10)return e1.textContent="Confira o WhatsApp com DDD.";
-  if(!cpfOk(d.cpf))return e1.textContent="Esse CPF não parece certo. Pode conferir?";
-  document.getElementById("mail").textContent=d.email;
-  go.disabled=true;go.textContent="Gerando o Pix…";
+$("s1").addEventListener("submit",async e=>{
+  e.preventDefault();$("e1").textContent="";
+  const d={name:$("nm").value.trim(),email:$("em").value.trim(),phone:only($("ph").value),cpf:only($("cpf").value)};
+  if(d.name.split(/\s+/).length<2)return fail("nm","Escreva seu nome e sobrenome.");
+  if(!/^\S+@\S+\.\S+$/.test(d.email))return fail("em","Confira o e-mail. É para ele que o kit vai.");
+  if(d.phone.length<10)return fail("ph","Confira o celular com DDD.");
+  if(!cpfOk(d.cpf))return fail("cpf","Esse CPF não parece certo. Pode conferir?");
+  $("mail").textContent=d.email;
+  const go=$("go");go.disabled=true;$("golbl").textContent="Gerando seu Pix…";
   try{
-    if(!CONFIG.api){order={id:"previa",qrCode:"PREVIA-KIT-CAPA-FACIL-SEM-COBRANCA"}}
+    if(!CONFIG.api){await new Promise(r=>setTimeout(r,700));order={id:"previa",qrCode:"00020126580014BR.GOV.BCB.PIX0136PREVIA-KIT-CAPA-FACIL-SEM-COBRANCA5204000053039865406"+CONFIG.price.toFixed(2)+"5802BR6304ABCD"}}
     else{
-      const key=(crypto.randomUUID?crypto.randomUUID():String(Date.now()));
+      const key=crypto.randomUUID?crypto.randomUUID():String(Date.now());
       const r=await fetch(CONFIG.api+"/pix",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...d,utm,fingerprint:fp,key})});
       if(!r.ok)throw new Error(r.status);
       order=await r.json();
     }
     drawQR(order.qrCode);show(2);fbq("track","AddPaymentInfo",val);
-    if(CONFIG.api){timer=setInterval(async()=>{try{const r=await fetch(CONFIG.api+"/status?id="+encodeURIComponent(order.id),{cache:"no-store"});const j=await r.json();if(j.status==="paid")paid()}catch(e){}},4000)}
+    if(CONFIG.api)timer=setInterval(poll,4000);
   }catch(err){
-    e1.innerHTML='Não conseguimos gerar o Pix agora. Tente de novo em instantes ou <a href="'+CONFIG.cardUrl+'" target="_blank" rel="noopener">pague por aqui</a>.';
-  }finally{go.disabled=false;go.innerHTML='Gerar Pix de <span class="pr">R$ '+brl(CONFIG.price)+'</span>'}
+    $("e1").innerHTML='Não conseguimos gerar o Pix agora. Tente de novo em instantes ou <a href="'+$("card").href+'" target="_blank" rel="noopener">pague com cartão</a>.';
+  }finally{go.disabled=false;$("golbl").innerHTML='Gerar Pix de <span class="pr">R$ '+brl(CONFIG.price)+'</span>'}
 });
-document.getElementById("copy").addEventListener("click",async()=>{const b=document.getElementById("copy");try{await navigator.clipboard.writeText(order.qrCode);b.textContent="Código copiado"}catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById("code"));getSelection().removeAllRanges();getSelection().addRange(r);b.textContent="Selecionado, é só copiar"}setTimeout(()=>b.textContent="Copiar código Pix",2500)});
-const sim=document.getElementById("sim");if(sim)sim.addEventListener("click",paid);
+$("copy").addEventListener("click",async()=>{const s=$("copy").querySelector("span");try{await navigator.clipboard.writeText(order.qrCode);s.textContent="Código copiado!"}catch(e){const r=document.createRange();r.selectNodeContents($("code"));getSelection().removeAllRanges();getSelection().addRange(r);s.textContent="Código selecionado, é só copiar"}setTimeout(()=>s.textContent="Copiar código Pix",2600)});
+$("check").addEventListener("click",async()=>{const b=$("check");b.textContent="Conferindo…";await poll();setTimeout(()=>b.textContent="Já paguei",1200)});
+$("sim").addEventListener("click",()=>paid("#"));
 }
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#nm,#em,#ph').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
