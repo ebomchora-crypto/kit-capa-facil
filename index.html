@@ -49,7 +49,6 @@ section{padding:56px 0}
 .tbar svg{width:14px;height:14px;color:#8ff0c4}
 @keyframes tk{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.tbar .tk{animation:none}}
-.brand{display:flex;justify-content:center;padding:16px 0 4px}
 .logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:17px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
 .logo span{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--pink);color:#fff}
 .logo svg{width:17px;height:17px}
@@ -200,6 +199,60 @@ body.ckopen .dock{transform:translateY(140%)}
 .ck.on{align-items:stretch}
 .pane{max-width:480px;max-height:none;height:100%;border-radius:0}
 #go{position:sticky;bottom:12px;z-index:3}
+
+/* ===== visual sóbrio de loja ===== */
+body{font-size:15.5px;line-height:1.55}
+h1,h2,h3{font-weight:700;letter-spacing:-.015em;line-height:1.22}
+h1{font-size:26px}
+h2{font-size:21px}
+section{padding:40px 0}
+.btn{min-height:50px;padding:0 22px;border-radius:10px;font:700 16px/1 "Plus Jakarta Sans",sans-serif;box-shadow:none;background:#e5446d}
+.btn:hover{background:#d13a62}
+.btn svg{width:18px;height:18px}
+.tbar{background:#f6f5f9;color:var(--soft);font-size:12.5px;font-weight:600;height:34px;justify-content:center;gap:6px;border-bottom:1px solid var(--line)}
+.tbar svg{width:13px;height:13px;color:var(--ok)}
+.hdr{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:1px solid var(--line)}
+.logo{font-size:16px;font-weight:700;gap:8px}
+.logo span{width:26px;height:26px;border-radius:7px}
+.logo svg{width:15px;height:15px}
+.safe{display:flex;align-items:center;gap:5px;font-size:12.5px;font-weight:600;color:var(--soft)}
+.safe svg{width:14px;height:14px;color:var(--ok)}
+.hero{padding:22px 0 32px}
+.hero h1{margin:0 0 10px}
+.hero .sub{font-size:16px}
+.hero .shot{margin:18px 0 16px}.hero .shot img{border-radius:12px;box-shadow:none;border:1px solid var(--line)}
+.hero .micro{font-size:12.5px;margin-top:10px}
+.lead{font-size:15.5px}
+.sec-h{margin-bottom:16px}.sec-h p{font-size:14.5px;margin-top:6px}
+.dor .card{border-radius:12px;padding:20px 18px;background:#fbf8fa;border:1px solid var(--line)}
+.dor h2{margin-bottom:8px}
+.mq{padding:8px 0 20px}
+.mq figure{width:min(40vw,180px);transform:none}
+.mq figcaption{font-size:12.5px;font-weight:600}
+.ba small{font-size:12.5px;font-weight:600}
+.steps li{border-radius:10px;padding:11px 12px;font-size:14.5px;border:1px solid var(--line)}
+.steps b{width:24px;height:24px;font-size:12.5px}
+.offer .box{border-radius:14px;box-shadow:none;border:1px solid var(--line);padding:18px}
+.offer .box img{width:calc(100% + 36px);margin:-18px -18px 14px;border-radius:14px 14px 0 0}
+.offer li{font-size:14.5px}.offer li small{font-size:13px}
+.amt b{font-size:30px}
+.amt span{font-size:14px}
+.per{font-size:13.5px;margin:4px 0 14px}
+.guar{border-radius:10px;padding:11px 12px;font-size:13.5px}
+.guar svg{width:22px;height:22px}
+.faq summary{font-size:15px;font-weight:600;padding:14px 26px 14px 0}
+.faq details p{font-size:14.5px}
+footer{border-top:1px solid var(--line);font-size:12.5px;line-height:1.7}
+.dock{border-radius:14px;padding:6px 6px 6px 10px;box-shadow:0 8px 24px -12px #1f1d3655,0 0 0 1px #1f1d3612}
+.dock img{width:36px;height:40px}
+.dock b{font-size:16px}.dock small{font-size:11.5px}
+.dock .btn{min-height:44px;font-size:15px;border-radius:9px}
+.ckh .logo{font-size:15px}
+.fld input{height:46px;border-radius:10px;font-size:15.5px}
+.seg{border-radius:10px;padding:4px}.seg button{min-height:40px;border-radius:8px;font-size:14.5px}
+.bump{border-radius:10px}
+.tot b{font-size:19px}
+.prod{border-radius:10px}
 </style>
 </head>
 <body>
@@ -230,11 +283,11 @@ body.ckopen .dock{transform:translateY(140%)}
   <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20l1-4.5L15.5 5a2.1 2.1 0 013 3L8 18.5 4 20zM13.5 7l3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
 </svg>
 
-<div class="tbar" aria-label="Volta às aulas 2027"><div class="tk"><span><svg><use href="#i-tick"/></svg>Acesso na hora no seu e-mail</span><span><svg><use href="#i-tick"/></svg>Pix ou cartão aqui mesmo, sem sair da página</span><span><svg><use href="#i-tick"/></svg>Garantia de 7 dias</span><span><svg><use href="#i-tick"/></svg>314 capas com o nome do seu filho</span><span aria-hidden="true"></span><span aria-hidden="true"><svg><use href="#i-tick"/></svg>Acesso na hora no seu e-mail</span><span aria-hidden="true"><svg><use href="#i-tick"/></svg>Pix ou cartão aqui mesmo, sem sair da página</span><span aria-hidden="true"><svg><use href="#i-tick"/></svg>Garantia de 7 dias</span><span aria-hidden="true"><svg><use href="#i-tick"/></svg>314 capas com o nome do seu filho</span></div></div>
-<div class="brand"><a class="logo" href="#topo"><span><svg><use href="#i-pencil"/></svg></span>Kit Capa Fácil</a></div>
+<div class="tbar"><svg><use href="#i-lock"/></svg>Pix ou cartão aqui mesmo · Acesso na hora · Garantia de 7 dias</div>
+<header class="hdr"><a class="logo" href="#topo"><span><svg><use href="#i-pencil"/></svg></span>Kit Capa Fácil</a><span class="safe"><svg><use href="#i-shield"/></svg>Compra segura</span></header>
 
 <header class="hero" id="topo"><div class="w">
-  <h1>Capa de caderno não precisa <span class="mark">pesar no orçamento</span></h1>
+  <h1>Capa de caderno não precisa pesar no orçamento</h1>
   <p class="sub">Você baixa, digita o nome do seu filho e imprime em casa.</p>
   <div class="shot"><img src="img/hero2.webp" alt="Três cadernos encapados com as capas do kit, com os nomes Laura, Maria Clara e Gabriel, ao lado de lápis e régua" width="1080" height="960" fetchpriority="high"></div>
   <button class="btn buy" type="button">Quero minhas capas<svg><use href="#i-arrow"/></svg></button>
