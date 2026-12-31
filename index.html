@@ -30,6 +30,7 @@ section{padding:84px 0}
 .head{max-width:720px;margin-bottom:40px}
 .head p{margin-top:14px}
 .center{text-align:center;margin-left:auto;margin-right:auto}
+.btn .px{background:#ffffff2e;border-radius:9px;padding:6px 9px;font-size:16px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:0 32px;border:0;border-radius:16px;background:var(--pink);color:#fff;font:800 18px/1 "Plus Jakarta Sans",sans-serif;cursor:pointer;text-decoration:none;box-shadow:0 14px 30px -14px #ff4f7bcc,inset 0 -3px 0 #0000001f;transition:transform .15s,background .15s}
 .btn:hover{background:var(--pinkd)}.btn:active{transform:translateY(1px)}
 .btn svg{width:20px;height:20px}
@@ -39,8 +40,8 @@ section{padding:84px 0}
 .ic{width:20px;height:20px;flex:none}
 
 /* barra de topo */
-.top{background:var(--ink);color:#fff;font-size:14px;font-weight:600;text-align:center;padding:9px 16px}
-.top b{color:var(--hi)}
+.top{background:var(--lilac);color:var(--soft);font-size:13.5px;font-weight:600;text-align:center;padding:8px 16px}
+.top b{color:var(--ink)}
 nav{position:sticky;top:0;z-index:30;background:#ffffffe8;backdrop-filter:saturate(1.6) blur(10px);border-bottom:1px solid var(--line)}
 nav .w{display:flex;align-items:center;justify-content:space-between;height:64px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
@@ -49,7 +50,7 @@ nav .w{display:flex;align-items:center;justify-content:space-between;height:64px
 nav .btn{min-height:44px;padding:0 18px;font-size:15px;border-radius:12px;box-shadow:none}
 
 /* hero */
-.hero{padding:44px 0 72px;background:radial-gradient(900px 520px at 85% 30%,#ffe3ec 0,transparent 65%),radial-gradient(700px 500px at 0% 100%,#ece6ff 0,transparent 60%)}
+.hero{padding:40px 0 64px;background:radial-gradient(900px 520px at 85% 30%,#ffe3ec 0,transparent 65%),radial-gradient(700px 500px at 0% 100%,#ece6ff 0,transparent 60%)}
 .hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center}
 .hero h1{margin:18px 0 18px}
 .hero .lead{margin-bottom:26px}
@@ -57,6 +58,7 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px;border-radius:12px;box-sh
 .ticks li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
 .ticks svg{width:22px;height:22px;flex:none;color:var(--ok);margin-top:1px}
 .buy-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
+.under{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:14px;font-weight:600;color:var(--mute)}.under svg{width:16px;height:16px;color:var(--ok)}
 .price-inline{line-height:1.25}
 .price-inline b{font-size:26px;letter-spacing:-.02em}
 .price-inline small{display:block;color:var(--mute);font-size:13.5px;font-weight:600}
@@ -78,6 +80,15 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px;border-radius:12px;box-sh
 .nums b{display:block;font-size:clamp(30px,4vw,40px);letter-spacing:-.03em;line-height:1}
 .nums span{color:var(--soft);font-size:14.5px;font-weight:600}
 
+/* carrossel infinito */
+.mq{position:relative;overflow:hidden;padding:30px 0 46px;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq .trk{display:flex;gap:28px;width:max-content;animation:mq 38s linear infinite}
+.mq:hover .trk{animation-play-state:paused}
+.mq figure{margin:0;flex:none;width:clamp(200px,22vw,270px)}
+.mq img{width:100%;aspect-ratio:595/842;object-fit:cover;border-radius:16px;box-shadow:0 28px 40px -22px #2b1f5a70,0 10px 16px -10px #2b1f5a40,0 0 0 1px #1f1d360a;transform:rotate(var(--rt,0deg))}
+.mq figcaption{margin-top:14px;text-align:center;font-size:14px;font-weight:700;color:var(--soft)}
+@keyframes mq{to{transform:translateX(calc(-50% - 14px))}}
+@media (prefers-reduced-motion:reduce){.mq{overflow-x:auto}}
 /* galeria */
 .tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 6px;margin:0 -2px 22px}
 .tabs::-webkit-scrollbar{display:none}
@@ -108,7 +119,7 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px;border-radius:12px;box-sh
 .steps li p{color:var(--soft);font-size:15.5px;margin-top:3px}
 
 /* catálogo */
-.cat{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.cat{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
 .cat button{padding:0;border:0;background:none;cursor:zoom-in;text-align:left;font:inherit;color:inherit}
 .cat img{border-radius:14px;box-shadow:0 0 0 1px var(--line),0 16px 30px -22px #1f1d3666;aspect-ratio:595/842;object-fit:cover;width:100%;background:#fff}
 .cat span{display:block;margin-top:9px;font-weight:700;font-size:14.5px}
@@ -166,10 +177,12 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px;border-radius:12px;box-sh
 footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);font-size:14px;text-align:center}
 
 /* barra fixa celular */
-.dock{position:fixed;inset:auto 0 0 0;z-index:35;display:none;gap:14px;align-items:center;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -10px 30px -18px #1f1d3655;transform:translateY(110%);transition:transform .3s}
+.dock{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:35;display:none;gap:12px;align-items:center;padding:8px 8px 8px 10px;background:#ffffffeb;backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-radius:22px;box-shadow:0 18px 40px -16px #1f1d3666,0 0 0 1px #1f1d3610;transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.9,.3,1)}
 .dock.on{transform:none}
-.dock div{line-height:1.2}.dock b{font-size:20px;letter-spacing:-.02em}.dock small{display:block;color:var(--mute);font-weight:600;font-size:12.5px}
-.dock .btn{flex:1;min-height:54px;font-size:17px}
+.dock img{width:42px;height:42px;object-fit:cover;object-position:top;border-radius:10px;flex:none}
+.dock div{line-height:1.15;flex:none}.dock b{font-size:18px;letter-spacing:-.02em}.dock small{display:block;color:var(--mute);font-weight:600;font-size:12px}
+.dock .btn{flex:1;min-height:52px;font-size:16.5px;border-radius:16px;padding:0 16px}
+body.ckopen .dock{transform:translateY(140%)}
 
 /* lightbox */
 .lb{position:fixed;inset:0;z-index:60;background:#14122acc;display:none;place-items:center;padding:20px}
@@ -180,7 +193,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
 /* ===== checkout ===== */
 .ck{position:fixed;inset:0;z-index:50;display:none;background:#14122a99;backdrop-filter:blur(3px)}
 .ck.on{display:flex;align-items:center;justify-content:center}
-.pane{background:#f7f6fb;width:100%;max-width:460px;max-height:min(94vh,900px);overflow:auto;border-radius:24px;box-shadow:0 40px 90px -30px #000a;animation:pop .25s ease-out}
+.pane{background:#f6f4fb;width:100%;max-width:460px;max-height:min(94vh,900px);overflow:auto;border-radius:24px;box-shadow:0 40px 90px -30px #000a;animation:pop .25s ease-out}
 @keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}}
 .ckh{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
 .ckh .logo{font-size:16px}.ckh .logo span{width:28px;height:28px;border-radius:8px}.ckh .logo svg{width:15px;height:15px}
@@ -196,12 +209,14 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
 .prog .done i{background:var(--ok);color:#fff}
 .prog hr{flex:1;border:0;height:2px;background:var(--line);margin:0}
 .blk{background:#fff;border-radius:18px;padding:16px;box-shadow:0 0 0 1px var(--line);margin-bottom:12px}
-.prod{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center}
-.prod img{width:64px;border-radius:8px;box-shadow:0 6px 14px -8px #1f1d3688}
-.prod b{display:block;font-size:15.5px;line-height:1.3}
-.prod small{display:flex;align-items:center;gap:5px;color:var(--ok);font-weight:700;font-size:12.5px;margin-top:4px}
-.prod small svg{width:14px;height:14px}
-.prod .val{text-align:right;font-weight:800;font-size:20px;letter-spacing:-.02em;white-space:nowrap}
+.prod{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;align-items:center;background:linear-gradient(135deg,#ffe8ef 0,#efe9ff 100%);box-shadow:none;padding:16px 18px;overflow:hidden}
+.prod img{width:84px;transform:rotate(-6deg);filter:drop-shadow(0 10px 14px #2b1f5a40)}
+.prod b{display:block;font-size:16px;line-height:1.3}
+.prod .val{display:flex;align-items:baseline;gap:8px;margin-top:6px}
+.prod .val strong{font-size:28px;letter-spacing:-.03em;line-height:1}
+.prod .val span{font-size:12.5px;font-weight:700;color:var(--soft)}
+.prod ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;font-weight:700;color:var(--soft)}
+.prod li{display:flex;align-items:center;gap:4px}.prod li svg{width:14px;height:14px;color:var(--ok)}
 .blk h4{margin:0 0 12px;font-size:15px}
 .fld{position:relative;margin-bottom:12px}
 .fld label{display:block;font-size:13.5px;font-weight:700;margin-bottom:6px;color:var(--soft)}
@@ -210,6 +225,13 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
 .fld input.bad{border-color:#e5486b;box-shadow:0 0 0 4px #e5486b1a}
 .fld svg{position:absolute;left:14px;bottom:16px;width:19px;height:19px;color:var(--mute)}
 .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#f1eef8;border-radius:14px;padding:5px}
+.seg button{min-height:46px;border:0;border-radius:10px;background:none;font:700 15px "Plus Jakarta Sans",sans-serif;color:var(--soft);display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer}
+.seg button svg{width:18px;height:18px}
+.seg button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 4px 12px -6px #1f1d3640}
+.pm{margin-top:12px;display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--soft);font-weight:600;background:#f0fbf5;border-radius:12px;padding:12px}
+.pm svg{width:18px;height:18px;color:var(--ok);flex:none;margin-top:1px}
+.btn.dark{background:var(--ink);box-shadow:0 14px 30px -14px #1f1d36aa}
 .meth{display:grid;gap:10px}
 .opt{display:flex;align-items:center;gap:12px;border:1.5px solid var(--line);border-radius:14px;padding:14px;cursor:pointer;text-decoration:none;color:var(--ink);background:#fff}
 .opt.sel{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
@@ -228,10 +250,12 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
 .demo{background:#fff6d9;border:1px solid #f4dd8c;color:#6b5512;border-radius:12px;padding:10px 12px;font-size:13.5px;font-weight:600;margin-bottom:12px}
 /* pix */
 .pixtop{text-align:center;padding:4px 6px 2px}
+.pixtop .chip{display:inline-flex;align-items:center;gap:6px;background:#ddf6ea;color:var(--ok);font-weight:800;font-size:13px;border-radius:99px;padding:6px 12px;margin-bottom:10px}.pixtop .chip svg{width:15px;height:15px}
 .pixtop h3{font-size:22px}
 .pixtop p{color:var(--soft);font-size:15px;margin-top:6px}
-.qrbox{background:#fff;border-radius:20px;box-shadow:0 0 0 1px var(--line);padding:22px;margin:16px 0 12px;text-align:center}
-.qr{width:min(250px,68vw);aspect-ratio:1;margin:0 auto;display:grid;place-items:center}
+.qrbox{background:#fff;border-radius:22px;box-shadow:0 0 0 1px var(--line),0 24px 40px -30px #1f1d3666;padding:22px;margin:16px 0 12px;text-align:center}
+.qrf{position:relative;width:min(250px,66vw);margin:0 auto;padding:14px;border-radius:18px;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#ff4f7b,#7c6cf2) border-box;border:3px solid transparent}
+.qr{width:100%;aspect-ratio:1;display:grid;place-items:center}
 .qr svg{width:100%;height:100%}
 .qamt{margin-top:14px;font-size:14px;color:var(--soft);font-weight:600}
 .qamt b{display:block;font-size:30px;color:var(--ink);letter-spacing:-.02em}
@@ -266,7 +290,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
   .nums .w{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}
   .who{grid-template-columns:repeat(2,minmax(0,1fr))}.cat{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.cat span{font-size:13px}.cat small{display:block}
   .bon{grid-template-columns:minmax(0,1fr)}
-  .card{flex-basis:62%}
+  
   .dock{display:flex}
   nav .btn{display:none}
 }
@@ -279,6 +303,9 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
   .guar .w{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}
   .tag{font-size:12.5px;padding:8px 11px}
   .tag.t1{left:0;bottom:6%}
+  .mq .trk{gap:18px;animation-duration:30s}
+  .mq figure{width:52vw}
+  @keyframes mq{to{transform:translateX(calc(-50% - 9px))}}
   .buy-wrap .btn{width:100%}
   .trust{gap:8px 16px}
   .amt b{font-size:52px}
@@ -318,19 +345,19 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
   <div class="txt">
     <div class="t-a">
       <span class="kicker"><i></i>Kit digital para imprimir em casa</span>
-      <h1>Os cadernos com o <span class="mark">nome do seu filho,</span> prontos ainda hoje</h1>
+      <h1>Capas de caderno com o <span class="mark">nome do seu filho</span></h1>
     </div>
     <div class="t-b">
-      <p class="lead">314 capas lindas para você digitar o nome no próprio PDF, imprimir e encapar. Sem Canva, sem programa e sem gastar com capa personalizada.</p>
+      <p class="lead">314 capas prontas. Você digita o nome no próprio PDF, imprime e encapa. Sem Canva e sem programa.</p>
       <ul class="ticks">
         <li><svg><use href="#i-check"/></svg>Bichinhos, aesthetic, gamer e capas por matéria</li>
         <li><svg><use href="#i-check"/></svg>Do maternal ao ensino médio</li>
         <li><svg><use href="#i-check"/></svg>Etiquetas e horário de aulas de bônus</li>
       </ul>
       <div class="buy-wrap">
-        <button class="btn buy" type="button">Quero o Kit Capa Fácil<svg><use href="#i-arrow"/></svg></button>
-        <div class="price-inline"><b class="pr"></b><small>pagamento único · Pix ou cartão</small></div>
+        <button class="btn buy" type="button">Quero o kit <span class="px pr"></span></button>
       </div>
+      <p class="under"><svg><use href="#i-bolt"/></svg>Pagamento único. Chega no seu e-mail em minutos.</p>
       <div class="trust">
         <span><svg><use href="#i-shield"/></svg>Garantia de 7 dias</span>
         <span><svg><use href="#i-mail"/></svg>Chega no e-mail</span>
@@ -352,18 +379,14 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
   <div><b>4</b><span>estilos por matéria</span></div>
 </div></div>
 
-<section id="capas"><div class="w">
-  <div class="head">
+<section id="capas" style="padding-bottom:40px"><div class="w">
+  <div class="head center" style="text-align:center">
     <h2>Veja um pouco do que você vai receber</h2>
-    <p class="lead">Capas reais do kit, com nomes de exemplo. Escolha o estilo que tem a cara do seu filho.</p>
+    <p class="lead center">Capas reais do kit, com nomes de exemplo.</p>
   </div>
-  <div class="tabs" role="tablist" aria-label="Estilos de capa" id="tabs"></div>
-  <div class="rail" id="rail" aria-live="polite"></div>
-  <div class="railnav">
-    <p class="fine">Arraste para o lado para ver mais</p>
-    <div class="arrows"><button type="button" id="prev" aria-label="Capas anteriores"><svg><use href="#i-left"/></svg></button><button type="button" id="next" aria-label="Próximas capas"><svg><use href="#i-right"/></svg></button></div>
-  </div>
-</div></section>
+</div>
+<div class="mq" aria-label="Exemplos de capas do kit"><div class="trk" id="trk"></div></div>
+</section>
 
 <section class="how" id="como"><div class="w"><div class="grid">
   <div>
@@ -386,7 +409,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
 <section id="todas"><div class="w">
   <div class="head">
     <h2>As 314 capas, uma por uma</h2>
-    <p class="lead">O kit tem um catálogo em miniatura de cada coleção. Toque para ver maior.</p>
+    <p class="lead">Um catálogo de cada coleção vem junto no kit. Toque para ver maior.</p>
   </div>
   <div class="cat" id="cat"></div>
 </div></section>
@@ -399,14 +422,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
   </div>
 </div></section>
 
-<section id="para"><div class="w">
-  <div class="head"><h2>Feito para quem quer resolver isso rápido</h2></div>
-  <div class="who">
-    <div><svg><use href="#i-heart"/></svg><h3>Mães e pais</h3><p>Que querem cadernos com o nome do filho sem pagar caro por capa personalizada.</p></div>
-    <div><svg><use href="#i-book"/></svg><h3>Crianças e adolescentes</h3><p>Tem capa fofa para os pequenos e capa gamer, neon e aesthetic para os maiores.</p></div>
-    <div><svg><use href="#i-printer"/></svg><h3>Quem imprime em casa</h3><p>Ou leva o PDF numa papelaria. Serve para quantos cadernos e filhos você tiver.</p></div>
-  </div>
-</div></section>
+
 
 <section class="offer" id="preco"><div class="w">
   <div class="head center" style="text-align:center"><h2>Tudo o que vem no Kit Capa Fácil</h2></div>
@@ -447,7 +463,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
 
 <footer><div class="w">Kit Capa Fácil · Produto digital. Nenhum item físico é enviado.<br>Os personagens são desenhos originais do kit.</div></footer>
 
-<div class="dock" id="dock"><div><b class="pr"></b><small>314 capas + bônus</small></div><button class="btn buy" type="button">Quero o kit</button></div>
+<div class="dock" id="dock"><img src="img/f6.webp" alt="" width="640" height="906"><div><b class="pr"></b><small>314 capas + bônus</small></div><button class="btn buy" type="button">Quero o kit</button></div>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Catálogo ampliado"><button type="button" id="lbx" aria-label="Fechar">×</button><img id="lbi" alt=""></div>
 
 <!-- ===== checkout ===== -->
@@ -462,7 +478,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
       <div class="prog" id="prog"><span class="on" id="p1"><i>1</i>Seus dados</span><hr><span id="p2"><i>2</i>Pagamento</span></div>
       <div class="demo" id="demo" hidden>Prévia para revisão: nenhum Pix de verdade é gerado e nada é cobrado.</div>
 
-      <div class="blk prod" id="prod"><img src="img/f6.webp" alt="" width="640" height="906"><div><b>Kit Capa Fácil: 314 capas + bônus</b><small><svg><use href="#i-bolt"/></svg>Acesso imediato no e-mail</small></div><div class="val pr"></div></div>
+      <div class="blk prod" id="prod"><img src="img/nb-ck.webp" alt="" width="581" height="725"><div><b>Kit Capa Fácil</b><div class="val"><strong class="pr"></strong><span>pagamento único</span></div><ul><li><svg><use href="#i-tick"/></svg>314 capas + 2 bônus</li><li><svg><use href="#i-tick"/></svg>Acesso imediato</li><li><svg><use href="#i-tick"/></svg>Garantia de 7 dias</li></ul></div></div>
 
       <form id="s1" novalidate>
         <div class="blk">
@@ -476,13 +492,13 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
         </div>
         <div class="blk">
           <h4>Forma de pagamento</h4>
-          <div class="meth">
-            <div class="opt sel" role="radio" aria-checked="true" tabindex="0"><span class="dot"></span><svg class="ic"><use href="#i-pix"/></svg><div><b>Pix</b><small>Aprovação na hora</small></div><span class="badge">Recomendado</span></div>
-            <a class="opt" id="card" href="#" target="_blank" rel="noopener"><span class="dot"></span><svg class="ic"><use href="#i-card"/></svg><div><b>Cartão de crédito</b><small>Abre o checkout seguro da Kiwify</small></div><svg class="ext"><use href="#i-ext"/></svg></a>
-          </div>
+          <div class="seg" role="group" aria-label="Forma de pagamento"><button type="button" id="mPix" aria-pressed="true"><svg><use href="#i-pix"/></svg>Pix</button><button type="button" id="mCard" aria-pressed="false"><svg><use href="#i-card"/></svg>Cartão</button></div>
+          <div class="pm" id="pmPix"><svg><use href="#i-bolt"/></svg><span>Aprovação na hora. O kit chega no seu e-mail assim que você pagar.</span></div>
+          <div class="pm" id="pmCard" hidden><svg><use href="#i-lock"/></svg><span>No cartão, o pagamento é feito no checkout seguro da Kiwify, em até 12x. Ele abre numa nova aba.</span></div>
         </div>
         <p class="err" id="e1" role="alert"></p>
         <button class="btn full" id="go" type="submit"><svg><use href="#i-lock"/></svg><span id="golbl">Gerar Pix de <span class="pr"></span></span></button>
+        <a class="btn full dark" id="card" href="#" target="_blank" rel="noopener" hidden><svg><use href="#i-card"/></svg>Pagar com cartão<svg><use href="#i-ext"/></svg></a>
         <div class="seals">
           <div><svg><use href="#i-lock"/></svg>Compra 100% segura</div>
           <div><svg><use href="#i-id"/></svg>Dados protegidos</div>
@@ -492,9 +508,9 @@ footer{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--mute);f
       </form>
 
       <div id="s2" hidden>
-        <div class="pixtop"><h3>Seu Pix está pronto</h3><p>Pague no app do seu banco para liberar o kit.</p></div>
+        <div class="pixtop"><span class="chip"><svg><use href="#i-tick"/></svg>Pix gerado</span><h3>Falta só pagar</h3><p>Pague no app do seu banco para liberar o kit.</p></div>
         <div class="qrbox">
-          <div class="qr" id="qr"></div>
+          <div class="qrf"><div class="qr" id="qr"></div></div>
           <div class="qamt">Valor<b class="pr"></b></div>
           <button class="btn full copy" id="copy" type="button"><svg><use href="#i-copy"/></svg><span>Copiar código Pix</span></button>
           <div class="code" id="code"></div>
@@ -538,22 +554,11 @@ const brl=v=>v.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDi
 document.querySelectorAll(".pr").forEach(e=>e.textContent="R$ "+brl(CONFIG.price));
 if(DEMO){$("demo").hidden=false;$("sim").hidden=false}
 
-/* galeria */
-const CAPAS={
- "Bichinhos":[["f6","Gatinho"],["f11","Unicórnio"],["f13","Foguete"],["f55","Astronauta"],["f139","Para colorir"]],
- "Nome em destaque":[["f71","Gatinha"],["f76","Unicórnio"],["f104","Tubarão"]],
- "Matérias":[["f247","Português"],["f268","Matemática"],["f290","História delicada"],["f312","Inglês neon"]],
- "Aesthetic":[["f186","Noite estrelada"],["f195","Bolinhas"],["f204","Delicada"]],
- "Adolescentes":[["f218","Player 1"],["f232","Pôr do sol"],["f240","Lua"]]
-};
-const tabs=$("tabs"),rail=$("rail"),names=Object.keys(CAPAS);
-tabs.innerHTML=names.map((n,i)=>`<button type="button" role="tab" aria-selected="${i===0}">${n}</button>`).join("");
-const draw=n=>{rail.innerHTML=CAPAS[n].map(c=>`<figure class="card"><img src="img/${c[0]}.webp" alt="Capa ${c[1]}" width="640" height="906" loading="lazy"><figcaption>${c[1]}</figcaption></figure>`).join("");rail.scrollTo({left:0})};
-draw(names[0]);
-tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;tabs.querySelectorAll("button").forEach(x=>x.setAttribute("aria-selected",x===b));draw(b.textContent)});
-const step=()=>rail.clientWidth*.8;
-$("prev").addEventListener("click",()=>rail.scrollBy({left:-step(),behavior:"smooth"}));
-$("next").addEventListener("click",()=>rail.scrollBy({left:step(),behavior:"smooth"}));
+/* carrossel infinito */
+const SIX=[["f76","Unicórnio"],["f247","Português"],["f218","Gamer"],["f71","Nome em destaque"],["f13","Foguete"],["f290","História delicada"]];
+const rot=[-2,1.5,-1,2,-1.5,1];
+const one=SIX.map((c,i)=>`<figure style="--rt:${rot[i]}deg"><img src="img/${c[0]}.webp" alt="Capa ${c[1]}" width="640" height="906"><figcaption>${c[1]}</figcaption></figure>`).join("");
+$("trk").innerHTML=one+one.replace(/alt="[^"]*"/g,'alt="" aria-hidden="true"');
 
 /* catálogo */
 const CAT=[["cat4","Bichinhos e personagens","63 capas"],["cat69","Nome em destaque","63 capas"],["cat245","Por matéria","80 capas"],["cat134","Para colorir","42 capas"],["cat177","Aesthetic","38 capas"],["cat216","Adolescentes","28 capas"]];
@@ -591,8 +596,8 @@ const cu=new URL(CONFIG.cardUrl);Object.entries(utm).forEach(([k,v])=>cu.searchP
 /* checkout */
 const ck=$("ck");let order=null,timer=null,opened=false;
 const show=n=>{$("s1").hidden=n!==1;$("s2").hidden=n!==2;$("s3").hidden=n!==3;$("p1").className=n===1?"on":"done";$("p2").className=n===1?"":n===2?"on":"done";$("prog").hidden=n===3;$("prod").hidden=n!==1;$("demo").hidden=!DEMO||n!==1;ck.querySelector(".pane").scrollTop=0};
-const open=()=>{ck.classList.add("on");document.body.style.overflow="hidden";if(!opened){fbq("track","InitiateCheckout",val);opened=true}if(!order)setTimeout(()=>$("nm").focus({preventScroll:true}),260)};
-const close=()=>{ck.classList.remove("on");document.body.style.overflow=""};
+const open=()=>{ck.classList.add("on");document.body.classList.add("ckopen");document.body.style.overflow="hidden";if(!opened){fbq("track","InitiateCheckout",val);opened=true}if(!order)setTimeout(()=>$("nm").focus({preventScroll:true}),260)};
+const close=()=>{ck.classList.remove("on");document.body.classList.remove("ckopen");document.body.style.overflow=""};
 document.querySelectorAll(".buy").forEach(b=>b.addEventListener("click",open));
 $("ckx").addEventListener("click",close);
 ck.addEventListener("click",e=>{if(e.target===ck)close()});
@@ -636,6 +641,8 @@ $("s1").addEventListener("submit",async e=>{
 $("copy").addEventListener("click",async()=>{const s=$("copy").querySelector("span");try{await navigator.clipboard.writeText(order.qrCode);s.textContent="Código copiado!"}catch(e){const r=document.createRange();r.selectNodeContents($("code"));getSelection().removeAllRanges();getSelection().addRange(r);s.textContent="Código selecionado, é só copiar"}setTimeout(()=>s.textContent="Copiar código Pix",2600)});
 $("check").addEventListener("click",async()=>{const b=$("check");b.textContent="Conferindo…";await poll();setTimeout(()=>b.textContent="Já paguei",1200)});
 $("sim").addEventListener("click",()=>paid("#"));
+const setM=card=>{$("mPix").setAttribute("aria-pressed",!card);$("mCard").setAttribute("aria-pressed",card);$("pmPix").hidden=card;$("pmCard").hidden=!card;$("go").hidden=card;$("card").hidden=!card;$("e1").textContent=""};
+$("mPix").addEventListener("click",()=>setM(false));$("mCard").addEventListener("click",()=>setM(true));
 }
 </script>
 </body>
