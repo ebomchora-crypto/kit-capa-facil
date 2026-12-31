@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kit Capa Fácil</title>
 <meta name="claude:search" content="Página de vendas do Kit Capa Fácil, um kit digital com 314 capas de caderno para imprimir em casa com o nome da criança. Tem cadernos de exemplo, galeria por estilo, catálogo completo, bônus, preço, garantia, perguntas frequentes e um checkout Pix dentro da própria página. Visual claro em rosa, lilás e azul-marinho.">
-<meta name="description" content="314 capas de caderno para imprimir em casa com o nome do seu filho. Digite o nome no PDF, imprima e encape. R$ 12,90, acesso na hora.">
+<meta name="description" content="Capa de caderno não precisa pesar no orçamento. Baixe, digite o nome do seu filho e imprima em casa: 314 capas prontas por R$ 12,90.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -107,6 +107,15 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px;border-radius:12px;box-sh
 
 /* como funciona */
 .how{background:var(--lilac)}
+.dor{padding:72px 0 8px}
+.dor .w{max-width:760px;text-align:center}
+.dor p{color:var(--soft);font-size:18px;margin-top:14px}
+.dor .dk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px;text-align:left}
+.dor .dk div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:4px;box-shadow:0 10px 30px -22px #1f1d3655}
+.dor .dk svg{width:24px;height:24px;color:var(--pink);margin-bottom:6px}
+.dor .dk b{font-size:16px}
+.dor .dk span{font-size:14px;color:var(--soft)}
+@media(max-width:700px){.dor{padding:56px 0 0}.dor .dk{grid-template-columns:1fr}.dor .dk div{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:10px}.dor .dk svg{margin:0}.dor .dk span{flex-basis:100%;padding-left:34px}}
 .how .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
 .ba{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:center}
 .ba img{border-radius:12px;box-shadow:0 18px 34px -20px #1f1d3677}
@@ -347,17 +356,17 @@ body.ckopen .dock{transform:translateY(140%)}
   <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20l1-4.5L15.5 5a2.1 2.1 0 013 3L8 18.5 4 20zM13.5 7l3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
 </svg>
 
-<div class="top">Volta às aulas 2027 · <b>acesso na hora</b>, direto no seu e-mail</div>
+<div class="top">Volta às aulas 2027 · você recebe <b>na hora</b>, no seu e-mail</div>
 <nav><div class="w"><a class="logo" href="#topo"><span><svg><use href="#i-pencil"/></svg></span>Kit Capa Fácil</a><button class="btn buy" type="button">Quero o kit · <span class="pr"></span></button></div></nav>
 
 <header class="hero" id="topo"><div class="w">
   <div class="txt">
     <div class="t-a">
-      <span class="kicker"><i></i>Kit digital para imprimir em casa</span>
-      <h1>Capas de caderno com o <span class="mark">nome do seu filho</span></h1>
+      <span class="kicker"><i></i>Para a correria da volta às aulas</span>
+      <h1>Capa de caderno não precisa <span class="mark">pesar no orçamento</span></h1>
     </div>
     <div class="t-b">
-      <p class="lead">314 capas prontas. Você digita o nome no próprio PDF, imprime e encapa. Sem Canva e sem programa.</p>
+      <p class="lead">Você baixa, digita o nome do seu filho e imprime em casa. São 314 capas prontas, uma para cada caderno, sem Canva e sem programa.</p>
       <ul class="ticks">
         <li><svg><use href="#i-check"/></svg>Bichinhos, aesthetic, gamer e capas por matéria</li>
         <li><svg><use href="#i-check"/></svg>Do maternal ao ensino médio</li>
@@ -366,7 +375,7 @@ body.ckopen .dock{transform:translateY(140%)}
       <div class="buy-wrap">
         <button class="btn buy" type="button">Quero o kit <span class="px pr"></span></button>
       </div>
-      <p class="under"><svg><use href="#i-bolt"/></svg>Pagamento único. Chega no seu e-mail em minutos.</p>
+      <p class="under"><svg><use href="#i-bolt"/></svg>Paga uma vez só. Chega no seu e-mail em minutos.</p>
       <div class="trust">
         <span><svg><use href="#i-shield"/></svg>Garantia de 7 dias</span>
         <span><svg><use href="#i-mail"/></svg>Chega no e-mail</span>
@@ -388,9 +397,20 @@ body.ckopen .dock{transform:translateY(140%)}
   <div><b>4</b><span>estilos por matéria</span></div>
 </div></div>
 
+<section class="dor"><div class="w">
+  <h2>A lista de material já pesa o bastante</h2>
+  <p>Caderno, mochila, estojo, uniforme. Quando chega a hora de encapar, personalizar cada capa na papelaria sai caro, ainda mais com vários cadernos ou mais de um filho. E fazer tudo à mão leva a noite inteira.</p>
+  <p>O Kit Capa Fácil existe para tirar isso da sua lista. Você escolhe com seu filho as capas de que ele mais gosta, digita o nome uma vez e imprime quantas precisar.</p>
+  <div class="dk">
+    <div><svg><use href="#i-heart"/></svg><b>Seu filho escolhe</b><span>bichinhos, gamer, aesthetic ou por matéria</span></div>
+    <div><svg><use href="#i-printer"/></svg><b>Você imprime em casa</b><span>ou na papelaria, em folha A4</span></div>
+    <div><svg><use href="#i-book"/></svg><b>Serve para o ano todo</b><span>e para o próximo, se quiser</span></div>
+  </div>
+</div></section>
+
 <section id="capas" style="padding-bottom:40px"><div class="w">
   <div class="head center" style="text-align:center">
-    <h2>Veja um pouco do que você vai receber</h2>
+    <h2>Escolha com seu filho as capas que ele mais gosta</h2>
     <p class="lead center">Capas reais do kit, com nomes de exemplo.</p>
   </div>
 </div>
@@ -406,10 +426,10 @@ body.ckopen .dock{transform:translateY(140%)}
     </div>
   </div>
   <div>
-    <h2>É só digitar o nome e imprimir</h2>
+    <h2>Baixe, digite o nome e imprima em casa</h2>
     <ol class="steps">
       <li><b>1</b><div><h3>Receba no e-mail</h3><p>Assim que o pagamento é aprovado, o link para baixar o kit chega no seu e-mail.</p></div></li>
-      <li><b>2</b><div><h3>Digite o nome</h3><p>Abra o PDF no celular ou no computador e escreva o nome, a matéria e a turma. O texto já fica centralizado.</p></div></li>
+      <li><b>2</b><div><h3>Digite o nome</h3><p>Abra o PDF no celular ou no computador e escreva o nome, a matéria e a turma. O texto já fica centralizado, sem você ajustar nada.</p></div></li>
       <li><b>3</b><div><h3>Imprima e encape</h3><p>Imprima em folha A4, em casa ou na papelaria, e encape com plástico transparente.</p></div></li>
     </ol>
   </div>
@@ -446,7 +466,7 @@ body.ckopen .dock{transform:translateY(140%)}
         <li><svg><use href="#i-check"/></svg><div>Imprima quantas vezes quiser</div></li>
       </ul>
       <div class="amt"><b class="pr"></b><span>à vista</span></div>
-      <p class="per">Pagamento único. Dá menos de 5 centavos por capa.</p>
+      <p class="per">Você paga uma vez só. Dá menos de 5 centavos por capa, e pode imprimir de novo sempre que precisar.</p>
       <button class="btn full buy" type="button">Quero o kit agora<svg><use href="#i-arrow"/></svg></button>
       <div class="pays"><span><svg><use href="#i-pix"/></svg>Pix na hora</span><span><svg><use href="#i-card"/></svg>Cartão</span><span><svg><use href="#i-mail"/></svg>Acesso por e-mail</span></div>
     </div>
@@ -455,7 +475,7 @@ body.ckopen .dock{transform:translateY(140%)}
 
 <section class="guar"><div class="w">
   <div class="seal"><div><b>7</b>dias de<br>garantia</div></div>
-  <div><h2>Não gostou? Seu dinheiro volta</h2><p>Você tem 7 dias para olhar todas as capas com calma. Se achar que o kit não é para você, peça o reembolso e devolvemos o valor, sem precisar explicar nada.</p></div>
+  <div><h2>Se não servir para vocês, o dinheiro volta</h2><p>Você tem 7 dias para olhar todas as capas com calma, junto com seu filho. Se achar que o kit não é para vocês, é só pedir o reembolso e devolvemos o valor, sem precisar explicar nada.</p></div>
 </div></section>
 
 <section class="faq" id="duvidas"><div class="w">
@@ -464,7 +484,7 @@ body.ckopen .dock{transform:translateY(140%)}
 </div></section>
 
 <section class="final"><div class="w">
-  <h2>Cadernos prontos antes da volta às aulas</h2>
+  <h2>Cadernos encapados e com nome, sem pesar no orçamento</h2>
   <div class="shot"><img src="img/nb-gamer.webp" alt="Caderno com capa gamer e o nome Gabriel" width="693" height="857" loading="lazy" style="max-width:340px;margin:0 auto"></div>
   <button class="btn buy" type="button">Quero o Kit Capa Fácil · <span class="pr"></span></button>
   <p class="fine" style="margin-top:14px">Garantia de 7 dias · Acesso na hora no seu e-mail</p>
